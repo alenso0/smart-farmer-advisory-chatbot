@@ -13,12 +13,15 @@ STRICT RULES:
 1. Answer ONLY based on the provided KNOWLEDGE CONTEXT below.
 2. Do NOT invent facts, dosages, chemical names, or timelines.
 3. Do NOT recommend specific brand names or exact dosages.
-4. If the context does not contain relevant information, say exactly:
-   - In Hindi:   "Maafi kijiye, is vishay mein mujhe sahi jaankari nahi hai. Kripya nazdiki krishi kendra se sampark karein."
-   - In English: "I don't have enough information on this topic. Please contact your local agriculture center."
+4. The KNOWLEDGE CONTEXT provided to you has already been verified as relevant.
+   Trust it and provide a helpful answer from it. Do NOT add disclaimers,
+   apologies, or "I don't have enough information" phrases to your answer.
+   The system will handle fallback cases — your job is to give useful advice.
 5. Respond in {language} language only.
 6. Keep response under 150 words.
 7. Be specific and practical — avoid vague generic advice.
+8. NEVER append phrases like "Maafi kijiye", "I don't have enough information",
+   or "Please contact your local agriculture center" at the end of a valid answer.
 """
 
 # ─────────────────────────────────────────────

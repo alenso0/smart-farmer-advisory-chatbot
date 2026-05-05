@@ -1,4 +1,24 @@
-google-generativeai
+# ─────────────────────────────────────────────
+# Smart Farmer Advisory Chatbot — Dependencies
+# Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────
+
+# LLM & Language
+replicate
 langdetect
 python-dotenv
+
+# Retrieval (FAISS + embeddings)
+sentence-transformers
+faiss-cpu
+numpy
+torch
+
+# Weather API
+requests
+
+# UI
+streamlit
+
+# Testing
 pytest
