@@ -1,0 +1,713 @@
+--- PAGE 1 ---
+Journal of Wheat Research
+Review Article
+8(2):1-11
+Homepage: http://epubs.icar.org.in/ejournal/index.php/JWR
+Biological nitrogen fixation in cereals: An overview
+Pooja Sharma, Geeta Devi, Manisha Sharma, Harohalli Masthigowda Mamrutha, Karnam
+Venkatesh, Vinod Tiwari, Gyanendra Pratap Singh and Pradeep Sharma*
+ICAR-Indian Institute of Wheat and Barley Research, Karnal -132001 (Haryana)
+Article history Abstract
+Received: 05 August 2016 Cereals like rice, wheat, maize, sorghum and millets are the crops
+Revised : 14 October 2016
+with total annual yields of 2000 million tons whereas two-third
+Accepted: 08 December 2016
+population consumes only wheat worldwide. Demand for cereals is
+gradually increasing so there is a need to improve the agronomic
+Citation and molecular parameters to enhance the quality and productivity of
+cereals. Nitrogen is one of the essential nutrients required by plants;
+Sharma P, G Devi, M Sharma, HM
+however, cereals are unable to directly uptake nitrogen from the
+Mamrutha, K Venkatesh, V Tiwari,
+environment. The nitrogen content of soil is maintained either though
+GP Singh and P Sharma. 2016.
+Biological nitrogen fixation in cereals: fertilizer or organic farming. An excess use of nitrogen compounds
+An overview. Journal of Wheat Research, in any form like water, air, and soil wreaks havoc on the delicate
+8(2):1-11. rhizosphere. An alternative sustainable solution is the incorporation
+of biological nitrogen fixation into cereals that reduces the undesired
+effects of chemical nitrogen. In this review article we will discussing
+how the fertility of soil is maintained using diazotrophs and genetically
+*Corresponding author
+engineering in nitrogen fixing pathways in cereals.
+Email: neprads@yahoo.com
+Keywords: Diazotroph, rhizosphere, biological nitrogen fixation,
+cereal
+@ Society for Advancement of Wheat and Barley Research
+1. Introduction
+Agriculture covers nearly 40% of the world’s land surface via leaching, volatilization and denitrification. Due to these
+with 3.4 billion ha of pastures, 1.4 billion ha of arable land factors not only an annual economic loss of US$ 3 billion
+and 136 million ha of permanent crops. There is huge but also cause pollution to the environment(Westhoff,
+demand for cereals in the global market because it has 2009). However, the higher dependency on chemical
+become the foundation of world food security. Cereals based fertilizers leads to decline in the organic carbon
+include wheat, rice, maize, sorghum, millet and barley, level in soil, soil biodiversity and impaired soil fertility.
+with total annual yields of 2000 million tons compared with Therefore, chemical based fertilizers should be replaced
+about 700 million tons for root and tuber crops and about with ecofriendly alternative molecules that not only fix
+380 million tons for legumes and oilseeds. Wheat and the nitrogen naturally but also maintain the soil and
+rice are two main crops amongst cereals, which account agricultural sustainability. Some of the prokaryotes are
+for maximum production and widely consumed by two able to utilize the atmospheric nitrogen and convert it into
+third of the population worldwide. Global agriculture NH, required by plants is known as “Biological Nitrogen
+3
+relies on chemical fertilizers, which are ecologically as Fixation”. Currently more emphasis on use of biological
+well as economically expensive. In chemical fertilizer, nitrogen fixation and biofertilizers are being provided in
+nitrogen is one of the most essential nutrients required by agriculture worldwide. The most effective and peculiar
+plants; however, it is unable to directly uptake from the processes for nitrogen fixation involve symbiosis with
+environment. Only half of the applied fertilizer nitrogen the root nodule bacteria in legumes and in non-legumes.
+is used, while remaining is lost from the soil-plant system This occurs by various types of interaction between
+1
+
+--- PAGE 2 ---
+Journal of Wheat Research
+the host plant and bacterium (Oldroyd and Downie,
+2008). It is assumed that, about 20-25% of total nitrogen,
+requirements are fulfilled by nitrogen fixation in rice
+and maize crops (Montanez et al., 2012). For instance,
+Azospirillum spp., Azoarcus spp. and Herbaspirillum, develop
+associative or endophytic relationships with a wide variety
+of plant roots including cereals also. Another symbiosis
+process of nitrogen fixation takes place by cyanobacteria
+(e.g. Nostoc sp. etc) and colonizes different plant organs,
+either intracellularly or extracellularly(Wagner, 2012).
+Fig. 2 A general schematic overview of nitrogen uptake and
+assimilation in plant cell
+(Nitrate (NO-) uptake into plant cell is facilitated by nitrate transporters (NRTs). Then NO- converted in Nitrite
+(NO-) by nitr3ate reductase enzymes (NRD), these NO- transported in the plastid via nitrite3 transporters (NiRTs),
+wher2e it is reduced into Ammonium (NH4+) with the he2lp of ferredoxin dependent nitrite reductase (NRf+). NH4+
+derived from nitrate reduction or directly from environment to cytosol by Ammonium transporters (AMTs) are
+assimilated into Glutamine (Gln) by plastidial or cytosolic Glutamine sythases (GSt). Both plastidial or cytosolic
+glutamine 2-oxoglutarate amino transferase (GOGAT ) synthesize Gln into Glutamate (Glm), contributed in
+amino acid pool in which nitrogen is organically bound and used by further cellular process.)
+Nitrogen fixing bacteria present in plant roots that can ‘fix’
+atmospheric nitrogen (N) into nitrate known as diazotrophs.
+2
+Similarly, cyanobacteria, (blue green algae), also fix the
+atmospheric nitrogen. However, these are generally
+endemic to soil and their efficiency towards nitrogen in
+rhizosphere is based on behavior, concentrations of organic
+constituents of exudates secreted by plants as well as their
+Fig.1 Trends in global averages of fertilizer-nitrogen
+corresponding ability to utilize organic compounds as carbon
+application rates in maize, rice, and wheat (modified
+source(Florence et al., 2016). Therefore, cereals developed
+from Ladha et al., 2016).
+multiple solutions to associate and accommodate with
+diazotrophs in order to acquire atmospheric nitrogen. This
+No doubt there have been thorough research attempts to
+led to identifying the two broad categories within cereals,
+persuade cereals to fix N after the mid 1970s. However,
+based on the degree of intimacy, interdependency and how
+such efforts are still in debated. Diazotrophs also enhance
+they interact with roots of the plants:
+crop growth and development through other processes.
+3. Types of Nitrogen fixing diazotrophs
+Thus, it is a novel approach by which nitrogen could be
+fixed directly in soil with the help of microorganisms Free living nitrogen fixing diazotrophs associative and
+endophytic symbiotic nitrogen fixing diazotrophs
+and beneficial for ecosystem. Now days researchers have
+3.1 Free living nitrogen fixation
+a keen interest in introducing root nodule formation in
+cereals. But nodulation functioning in cereals is tedious Free-living diazotrophs are the bacteria in soil, which are
+task, still if succeeded will be a novel achievement in capable to survive and replicate without entering into a
+agricultural world. This review provides an overview of symbiotic relationship with plants. They are free from the
+biological nitrogen fixation, its mechanism and different direct influence of plant roots and do not involve in any
+approaches for improving biological nitrogen fixation in structural or morphological accommodation. They might
+cereals. be proven as an alternate source of chemical fertilizer
+within coming years as cereals plant system showing the
+2. Nitrogen fixing bacteria associated with
+cereals phenomena of symbiosis.
+In the last decades, the number of free-living diazotrphs in
+In an agriculture eco-system, microorganisms play a vital
+cereals has gained attention due to their nitrogen fixing and
+role in nitrogen fixation, solubilization and mobilization
+other growth promoting ability. Various species of bacteria
+or nutrient recycling. The use of nitrogen by plants
+involves several steps, including uptake, assimilation, and like, Azotobacter, Beijerinckia, Derxia and Clostridium have
+translocation. Schematic overview in plant cell shown in been studied. Crop yield in cereals had been increased by
+fig. 2.
+2
+
+--- PAGE 3 ---
+Biological nitrogen fixation in cereals
+inoculating these strains in many experiments (Bhattarai and free living. Two essential association exhibiits between
+and Hess 1993, Ozturk et al., 2003; Cakmakci et al., 2001). diazotrophs and cereals to improve the biological nitrogen
+In corn plants, it was observed that the concentration of fixation is discussed below:
+nitrogen in the above ground plant-parts increases with
+3.2.1 Associative symbiotic nitrogen fixing bacterium
+the addition of Azotobacter, Beijerinckia and Derxia strains.
+Bacterium, which forms a close association with the roots
+Moreover, it has been reported that Azotobacter can fix
+of cereal, not only lives in rhizosphere environment,
+annually approx. 0.26–20 kg N/ha and it may be used in
+but also fixes N from the atmosphere and contributes
+crop production as a substitute for a considerable amount 2
+passively to the plant growth. This mutualism type of
+of mineral nitrogen fertilizers (Govedarica et al., 1997). The
+association is known as associative symbiotic nitrogen
+dosages of chemical fertilizer for wheat production can be
+fixation. The bacterium grows in the rhizosphere in close
+significantly reduced by using Azotobacter and Pseudomonas
+contact with the roots; sometimes invade the outer cortical
+inoculums (Yousefi and Barzegarin, 2014). Azotobacter and
+regions of the roots for fixation of nitrogen. Associative
+Azospirillum sp. have increased the available nitrogen in
+nitrogen fixation can supply 20-25 % of total nitrogen
+the soil, which could enhance the grain number and grain
+requirements in rice and maize (Montanez et al., 2012).
+yield in wheat (Chaudhary et al., 2013; Lakshminarayana et
+The most common example exhibiting the associative
+al., 2000; Vessey, 2003). Different analogues of Azotobacter
+nitrogen fixation are the species of Azospirillum (Saikia and
+(Msx1, Msx27, Mal27, Mal30, Mac19 and Mac27) have
+Jain, 2007) persisting in nature with a wide diversity of
+increased grain yield, which is varying from 10 to 30%
+plants, including wheat, rice, sorghum, maize and several
+under field conditions. The percent of seed germination
+non-Poaceae plant species. Positive effect of Azospirillum sp.
+in rice, maize, wheat cv. Sonalika was stimulated when
+inoculums in wheat was observed in terms of assimilation
+treated with Azotobacter sps.
+of nitrogen and grain yield under field greenhouse
+A cyanobacterium, such as Blue Green Algae (BGA) is
+conditions (Naiman et al., 2009; Merten and Hess, 1984) .
+one of the major components of the free nitrogen-fixing
+3.2.2 Endophytic nitrogen fixing bacterium
+bacteria in paddy fields. Species of Nostoc, Anabaena,
+Tolypothrix, Aulosira, Cylindrospermum, Scytonema and aquatic Endophytic diazotrophs may have an advantage over
+fern (Azolla) found in rice fields have shown symbiotic associative symbiotic nitrogen fixing bacteria, as they
+relation with BGA and contribute significantly in soil colonize in the interior of plant roots and grew in less
+fertility or green manuring. Besides rice, other crops competitive zone and establish themselves in the region
+(wheat, sorghum, maize and sugarcane) also show good that provide more appropriate conditions for effective
+response against cyanobacterial biofertilizer. The co- nitrogen fixation (Reinhold-Hurek and Hurek, 2011; Sturz
+cultivation effect of Nostoc and Anabaena sp. showed the and Nowak, 2000). It has been known from previous
+significant enhancement of plant nitrogen, root and shoot studies that some nitrogen-fixing endophytic bacteria
+length in different wheat varieties (Obreht, 1993). Various are independently living in root differentiating structure
+efficient nitrogen-fixing strains (Nostoc linkia, Anabaena called nodules or paranodule with cereal crops (Stoltzfus
+variabilis, Aulosira fertilisima, Calothrix sp., Tolypothrix sp. et al., 1997). These nodules predominantly provide a
+and Scytonema sp.) were isolated from different agro- favorable environment for nitrogen fixation. Several
+ecological regions and utilized for rice cultivation (Prasad species of Rhizobium, Acetobacter, Klebsiella, Pseudomonas,
+and Prasad, 2001). Herbaspirillum, Gluconacetobacter, Burkholderia have been
+3.2 Associative and endophytic symbiotic nitrogen fixation reported as endophytes (Baldani and Baldani, 2005)
+(Table1). Wheat grain yield increased significantly
+It is well known that Rhizobium is one of the best examples
+with the addition of wheat-adapted rhizobial strains in
+of symbiotic interaction to fix the nitrogen in legumes
+field conditions; nevertheless, grain yield also depends
+(Oldroyd, 2013). However, true symbiosis does not exist
+upon potential of variety, inoculum and the site-specific
+in cereal crops. Some of the bacteria are known which
+environmental conditions. Recently it was evidenced
+grow in the rhizosphere in close contact with the roots
+that mixed inoculum contains multiple wheat-adapted
+and exert natural influence between the true symbionts
+rhizobium strains performed better than those inocula
+3
+
+--- PAGE 4 ---
+Journal of Wheat Research
+containing only a single strain . Rhizobium strains are in Poaceae family plants (rice, wheat, maize and sugarcane)
+potent in developing endophytic association in wheat (Monteiro et al., 2012; Roncato-Maccari et al., 2003).
+under natural conditions (Yanni et al., 2016). N-fixing Klebsiella pneumoniae342 (Kp342) is an another endophytic
+2
+R. leguminosarum bv. trifolii and clover nodulator forms diazotrophs reported in cereal and observed that it
+a natural endophytic association within rice rhizosphere relieved nitrogen deficiency in Trenton wheat cultured in
+and can successfully promote growth of rice seedlings the absence of N fertilizer. This nitrogen-fixing capable
+under genotobiotic conditions and significantly enhance Kp342 strain originally isolated from a nitrogen-efficient
+the grain production in field (Dazzo and Yanni 2006). It line of maize (Chelius and Triplett, 2000).
+was reported that the H. seropedicae colonizing specifically
+Table 1. Efficient Nitrogen fixing bacteria in the rhizosphere of cereals
+S. No. Host plant Nature of BNF Bacteria Reference
+1. Wheat Free -Living Azotobacter spp. Chaudhary et al., 2013,
+Lakshminarayana et al., 2000,
+Symbiotic Azospirillum sp. Saubidet et al,. 2002, Naiman et al.,
+2009
+Azospirillum brasilense Dobbelaere et al., 2001, Boddey and
+Dobereiner 1988
+Klebsiella pneumoniae 342 Chelius and Triplett 2000, Iniguez et
+al., 2004
+Herbaspirillum seropedicae Riggs et al., 2001, Komy et al., 2003
+Patil et al., 2012
+Rhizobium spp. Yanni et al., 2016, Yanni et al., 2016
+2. Rice Free –Living Azotobacter sp. Singh 2006,
+Symbiotic Azoarcus sp.
+Azospirillum brasilense Omar et al., 1989
+Blue Green algae Azolla Rodriguez et al., 2006, Saadatnia
+and Riahi 2009, Wilson 2006
+Burkholderia sp. Baldani et al., 2000
+Gluconacetobacter diazotrophicus Muthukumarasamy et al. 2007
+Herbaspirillum seropedicae Elbeltagy
+et al., 2001
+Enterobacter sp. Alam et al., 2001
+Rhizobium leguminosarum bv. trifolli
+3. Maize Free –Living Burkholderia sp. Riggs et al., 2001
+Symbiotic Azospirillum brasilense Riggs et al., 2001;; Ribaudo et al.,
+2001
+Azospirillum lipoferum Dobbelaere et al., 2001 Fages, 1994
+Herbaspirillum seropedicae Riggs et al., 2001
+4
+
+--- PAGE 5 ---
+Biological nitrogen fixation in cereals
+4. Signaling mechanism in biological nitrogen early infection markers(Smit et al., 2005) such as ENOD11
+fixation with spatial and temporal patterns as shown in Figure 3.
+One of the gene, NAD1 (Nodules with Activated Defense
+The induction of nodules harbouring nitrogen-fixing
+1) encodes a novel peptide with two trans-membrane
+bacteria is result of complex interaction between BNF
+domains was highly expressed in the maintenance of
+microorganism and plant. It involves several sets of
+rhizobial endosymbiosis in nodules (Cerri et al., 2012).
+genes and signals from both partners in a coordinated
+However the exact regulatory pathway, involved in
+expression(Madsen et al., 2010).
+increasing nutrient uptake yet to deciphered.
+Collectively it may be possible that NSP1/NSP2, NF-YA
+and ERN1 act in combination to regulate the expression of
+Fig. 3 Signaling cascade pathway essential for coordinating the expression of genes linked to rhizobial infection in the
+epidermis.
+5. Different approaches for improving cutivation of Rhizobium and associative diazotrophs on
+biological nitrogen fixation in crops legume nodulation could fix 600 kg of nitrogen ha-1 year-
+1 (Hungria et al., 2013). Similarly, in maize inoculated
+5.1 Conventional approach
+with A. caulinodans supplement with auxin had higher
+5.1.1 Efficient host genotypes and strains used as fertilizer NPK content in grains and stover (Saikia et al., 2006).
+In case of wheat when inoculated with Azospirillium sp.,
+Identification of diazotrophic bacterial population
+it was observed the nitrates uptake capacity improved
+such as Legume-Rhizobia, Parasponia-Bradyrhizobium and
+due to increases the root surface area. The Azospirillum
+Actinorhiza-Frankia symbiosis system is the fundamental
+sp. strain B510, isolated from a rice plant was shown
+key for efficient biological nitrogen fixation. However,
+to enhance rice growth as well as yield (Isawa et al.,
+rate of symbiotic N fixation is variable with plant
+2
+2010). Identification of a variety/genotype showing
+species/cultivar, growing season, and soil fertility.
+high compatibility with BNF strain is also a challenging
+In contrast, members of Poaceae do not have such
+task ahead. The ability of non-leguminous plants to
+type of symbiotic nitrogen-fixing associations as in
+stimulate N fixation in their rhizosphere is known as N
+legume(Perez-Montano et al., 2014). Parasponia and
+fixation supportive (NFS) trait. Genetic variability for
+Actinorhiza. However, Rhizobium has capability to
+NFS trait exists as heritable traits and can be used in
+induce at low frequency nodule-like structures on
+breeding cereals genotypes with high BNF. However,
+the roots of rice and wheat upon treatment with cell
+the genotypes with NFS traits can utilize N supply from
+wall degrading enzymes(Reddy et al., 1997). The co-
+the stimulated associative N fixation.
+5
+
+--- PAGE 6 ---
+Journal of Wheat Research
+5.2 Molecular approaches to explore the nitrogen fixing (Singh et al., 2006). Besides this, the 16S rRNA is a good
+genes sign of molecular marker due to its highly conserved
+function and ubiquitous distribution. The sequence
+The development of transgenic tobacco in the early 1800,
+of 16S rRNA varies from highly conserved to highly
+have opened a gateway for the development of transgenic
+variable region. By studying the 16S rRNA sequence
+crops with improved yield and stress tolerance. Golden
+of cyanobionts, a single coralloid root of Cycas revoluta
+rice and Bt-maize are potential example of transgenic
+harbor with more than two cyanobacterial strains and
+which revolutionize in the area of cereal. Engineering
+in multiple roots from a single plant diversity was also
+nitrogen-fixing symbiosis by adapting existing signaling
+observed (Gheringer et al., 2010; Yamada et al., 2012).
+and developmental mechanisms to facilitate a suitable
+environment for nitrogenase activity in the plant nodule 6. Genomic regions/QTL for nitrogen fixation
+would be proved best solutions (Oldroyd and Dixon, 2014;
+Important root architectural traits like root length,
+Rogers and Oldroyd, 2014).
+diameter, surface area and volume, presence of root
+5.2.1 Molecular markers in biological nitrogen fixation
+hairs and nodulation traits which play key role in BNF
+For nitrogen evaluation, nitrogenase biosynthesis and are known to be genetically controlled by multiple
+N fixation, both are cumbersome processes. Thus, the genes or genomic regions referred to as quantitative
+2
+expression of nif genes using molecular markers is the trait loci (QTLs). Even though few QTLs have been
+preliminary approach of validation (Schmid and Hartmall, reported to be playing a dominant effect on one trait,
+2007). Initially in cyano-bacterium, gene diversity was most have been found to have influence on many
+identified using nif gene probes and PCR fingerprinting traits. The identification of major QTLs for these key
+using RFLP marker (Plazinski et al., 1985). BNF influencing traits will be an important objective
+of genetic research and breeding programs aimed
+Recently Rai et al., 2014, demonstrated that 12 different
+at enhancing BNF in cereals. RIL population (157
+terminal restriction fragments (TRF) were isolated using
+F2:7) and 105 SSR markers have used to carry out a
+nifH-RFLP markers analysis from the soil samples.
+composite interval mapping and identified two QTLs
+Construction of library is an efficient way to reveal
+for shoot dry weight, three QTLs for nodule number
+the gene diversity of uncharacterized diazotrophs in
+and one QTL for nodule dry weight, all QTLs were
+rhizosphere. Ueda et al., (1995) identified diazotrophs
+found to have small effect explained 15.4%, 13.8% and
+in rice using PCR-amplified nif-H sequences. The major
+6.5% of total variation for these three traits respectively
+problem using RFLP is pattern of nif-H gene was different
+(Santos et al., 2013). In Lotus japonicas, using a RIL
+under cultivation and permanent pasture within same
+population 34 QTLs controlling key BNF traits such
+soil sample (Poly et al., 2001) which can be resolved
+as acetylene reduction activity (ARA) per plant, ARA
+using cluster analysis of nifH-RFLP profile. The study
+per nodule weight, ARA per nodule number, nodule
+could generate the data with a small variation in cluster
+number per plant, nodule weight per plant etc. were
+analysis of nifH-RFLP profile in soil community DNA of
+identified and mapped (Akiyoshi et al., 2012). A novel
+two species at four different stages of plant development
+nitrogen-dependent gene Ndhrl1 was isolated from
+that is correlated with the relative stability of microbial
+wheat and mapped it to the short arm of chromosome
+populations in marsh soil (Burke et al., 2002).
+2B which is associated with the lesion mimic trait. This
+Two novel endophytic rhizobial strains having dual putative gene was further delimited into an interval of
+symbiosis property (B. cepacia and R. leguminosorum) 8.1cM flanked by the CAPS/dCAPS markers 7hrC9
+were isolated from rice root using 16S rDNA sequences. and 7hr2dc14 (Li et al., 2016). Similar studies could
+They are capable to establish PGPR with rice plants and be of great importance in cereals, for identification of
+can stimulate nodules in common bean (P. vulgaris) roots. contrasting genotypes, which support BNF, is the first
+It is assumed that this rhizobium strain isolated from rice and foremost step in developing mapping populations
+transferred from the bean-nodulated rhizobium through and further mapping of QTLs.
+Horizontal Gene Transfer during the course of evolution
+6
+
+--- PAGE 7 ---
+Biological nitrogen fixation in cereals
+7. Engineering symbiotic nitrogen fixation • Lack of reliable techniques for measuring
+nitrogen fixation in the field is one of the major
+Replacing nitrogen fertilizer globally would require
+methodological constraints. If non-fixing genetic
+nitrogen fixation in cereals equivalent to the legumes,
+isolines or some kind of indicator plant are
+and it would be extremely challenging. To introduce a
+available, then nitrogen difference method could
+symbiosis system in cereals some essential genetic changes
+be easily captured.
+would be introduced such as recognition of Nod factors,
+organogenesis of the root nodule, and establishment of • Engineering nitrogen-fixing symbiosis in cereals,
+a suitable environment for nitrogenase activity inside either through transferring the legume-rhizobial
+the nodule (Curatti et al., 2014). One potential criticism interaction or by improving pre-existing associations
+to transfer the legume symbiosis into cereals is the in cereal roots. The nitrogenase enzyme itself could
+yield penalty associated with the increased demand on be introduced into organelles of plant cells to create
+photosynthesis required to support nitrogen fixation. a new nitrogen-fixing capability in cereals.
+There are multiple biotechnological approaches currently
+• Establishing highly efficient transformation
+being explored that could deliver fixed nitrogen to cereal
+procedures in cereals or finding ways to transiently
+crops (Oldroyd and Dixon, 2014; Beatty and Good, 2011).
+express gene constructs in cereals.
+Recently a key element that facilitates the movements
+• Indian Council of Agriculture Research (ICAR)
+of calcium in plants was identified which signals to the
+launched a combined programme with UK at
+nitrogen-fixing bacteria and stimulates the development
+ICAR-Indian Institute of Soil Science, Bhopal
+of nodules on roots (John et al., 2007). It has also been
+for development of nitrogen-fixation in cereals.
+reported that the Nod factors are similar to Myc factors
+The group is also working on rice, which would
+(mycorrhizal symbiosis) may leads to the activation of a
+be more dependent on BNF and reduces the
+common symbiosis signaling (SYM) pathway (Maillet
+chemical N fertilizer requirement as one of the
+et al., 2011). The direct transfer of nitrogen fixation (nif)
+main objective of this collaboration. The ICAR has
+genes into non-legumes has also become more feasible
+also taken initiative in this area in a coordinated
+especially six out of the numerous nif genes are required
+project mode involving 11 centers located all over
+for FeMo-Co biosynthesis and nitrogenase activity. Wheat
+India(Incentinizing Research Agriculture).
+plants inoculated with nif-H mutant of Klebsiella pneumonia
+grown in N-deficient media showed unhealthy plant Acknowledgement
+growth in comparison to wild type K. pheumonia-inoculated
+Authors acknowledge the grant received from "Incentinizing
+plants (Iniguez et al., 2004). Thus, nif-H gene play major
+Research in Agriculture- BNF" (No. 1007161) of Indian
+role in biological nitrogen fixation and this could be
+Council of Agricultural Research, New Delhi. This paper
+complemented if nif-H gene gets possibly transformed
+is ICAR-IIWBR contribution no. 138/26.
+in wheat.
+References
+8. Future prospects
+1. Akiyoshi T, G Takahiro, A Ryo, Z Shao-hui, A Susumu
+Biological nitrogen fixation has the potential to reduce
+and S Akihiro. 2012. Quantitative trait locus analysis
+chemical fertilizer use thereby greatly alleviating the
+of symbiotic nitrogen fixation activity in the model
+environmental impact. However, replacing chemical
+legume Lotus japonicus. Journal of Plant Research 125:
+fertilizer would require optimum levels of nitrogen
+(3) 395–406.
+fixation in cereals, which is extremely challenging.
+2. Alam S, ZJ Cui, T Yamagishi and R Ishii. 2001.
+• To improve the N -fixation capacity of the cereals
+2
+Grain yield and related physiological characteristics
+through selection and breeding. It would be better
+of rice plants (Oryza sativa L.) inoculated with
+if breeding for plant varieties, which are more
+free-living rhizobacteria. Plant Production Science
+successfully exploited by strains or already present
+4: 126-130.
+in soil used as inoculants (Streeter, 1988).
+7
+
+--- PAGE 8 ---
+Journal of Wheat Research
+3. Boddey RM and J Dobereiner. 1988. Nitrogen 14. Cerri MR, L Frances, T Laloum, MC Auriac, A
+fixation associated with grasses and cereals: recent Niebel, GE Oldroyd, DG Barker, J Fournier and
+results and perspective for future research. Plant F de Carvalho-Niebel. 2012. Medicago truncatula
+Soil 108: 53–65. ERN transcription factors: regulatory interplay
+with NSP1/NSP2 GRAS factors and expression
+4. Baldani JI and VLD Baldani. 2005. History
+dynamics throughout rhizobial infection. Journal of
+on the biological nitrogen fixation research
+Plant Physiology 160: 2155–2172.
+in graminaceous plants: special emphasis
+on the Brazilian experience. An Annals of the 15. Dazzo FB and YG Yanni. 2006. The natural
+Brazilian Academy of Sciences 77: 549–579. Rhizobium-cereal crop association as an example of
+plant–bacteria interaction. CRC Taylor and Francis,
+5. Beatty PH and AG Good. 2011. Future prospects for
+Boca Raton 109–127.
+cereals that fix nitrogen. Plant Science 333: 416–417.
+16. Dobbelaere S, J Vanderleyden and Y Okon. 2003.
+6. Baldani V, J Baldani and J Dobereiner. 2000.
+Plant growth promoting effects of diazotrophs in
+Inoculation of rice plants with the endophytic
+the rhizosphere. Critical Review in Plant Sciences 22:
+diazotrophs. Biology and Fertility of soils 30: 485-491.
+107-149.
+7. Bhattarai T and D Hess. 1993. Yield responses of
+17. Dobbelaere S, A Croonenborghs, A Thys, D Ptacek,
+Nepalese spring wheat (Triticum aestivum L.) cultivars
+J Vanderleyden, P Dutto, C Labandera-Gonzalez, J
+to inoculation with Azospirillum spp. of Nepalese
+Caballero-Mellado, JF Aguirre, Y Kapulnik, S Brener,
+origin. Plant Soil 151: 67–76.
+S Burdman, D Kadouri, S Sarig, and Y Okon. 2001.
+8. Burke DJ, EP Hamerlynck, D Hahn. 2002. Interactions Responses of agronomically important crops to
+among plant species and microorganisms in salt inoculation with Azospirillum. Australian Journal Plant
+marsh sediments. Applied and Enviornmental Micrbiology Physiology 28: 871–879.
+68: 1157-1164.
+18. Elbeltagy A, K Nishioka, T Sato and K Minamisawa.
+9. Chaudhary V, R Prasanna and AK Bhatnagar. 2001. Endophytic colonization and in plant nitrogen
+2013. Influence of phosphorus and pH on the fixation by a Herbaspirillum sp. isolated from wild
+fungicidal potential of Anabaena strains. Journal Basic rice Species. Applied and Environmental Microbiology
+Microbiology 53(3): 201-213. 67(11):5285-89.
+10. Chaudhary D, RC Anand and N Narula. 2011. 19. Florence M, BM Crook, K Garcia, AC Garcia, AG
+Isolation and characterization of salinity tolerant Barney, DK Evangelia, P Ponraj, R Min-Hyung,
+free living diazotrophs. Environmental Ecology 29: GED Oldroyd, PS Poole, MK Udvardi, CA Voigt,
+1138–1142. J-M Ane and JW Peters. 2016. Symbiotic nitrogen
+11. Curatti L and LM Rubio. 2014. Challenges to develop fixation and the challenges to its extension to
+nitrogen-fixing cereals by direct nif-gene transfer. nonlegumes. Applied and Environmental Microbiology
+Journal of Plant Science 225: 130-137. 82: 3698–3710.
+12. Chelius MK and EW Triplett. 2000. Immunolocalization 20. Fages J. 1994. Azospirillum inoculants and field
+of dinitrogenase reductase produced by Klebsiella experiments. In: Okon Y(ed) Azospirillum plant
+pneumoniae in association with Zea mays L. Applied and associations. CRC Press, Boca Raton, Florida pp 87-109.
+Environmental Microbiology 66: 783–787. 21. Gheringer MM, JJL Pengelly, WS Cuddy, PI Forster
+13. Cakmakci R, F Kantar and F Sahin. 2001. Effect of N- and BA Neilan. 2010. Host selection of symbiotic
+2
+fixing bacterial inoculations on yield of sugar beet and cyanobacteria in 31 species of the Australian cycad
+barley. Journal Plant Nutrient Soil Sciences 164: 527–531. genus: Macrozamia (Zamia). Molecular Plant Microbe
+Interactions 23: 811-822.
+8
+
+--- PAGE 9 ---
+Biological nitrogen fixation in cereals
+22. Govedarica M, N Milosevic, M Jarak, Z Jelicic and R 31. Montanez A, A Rodriguez Blanco, C Barlocco, M
+Protic. 1997. Diazotrophs and their activity in maize Beracochea and M Sicardi. 2012. Characterization
+and wheat. 11th Intern. Congress of Nitrogen Fixation of cultivable putative endophytic plant growth
+proceedings pp 408-409. promoting bacteria associated with maize cultivars
+(Zea mays L.) and their inoculation effects in vitro.
+23. Hungria M, MA Nogueira and RS Araujo. 2013.
+Applied Soil Ecology 58: 21-28.
+Co-inoculation of soybeans and common beans
+with rhizobia and azospirilla: strategies to improve 32. Monteiro RA, E Balsanelli, T Tuleski, H Faoro ,
+sustainability. Biology and Fertility of Soils 49: 791-801. LM Cruz, R Wassem, VA de Baura, MZT Sfeir,
+V Weiss, WD DaRocha, M Muller-Santos, LS
+24. Iniguez AL, Y Dong and EW Triplett. 2004. Nitrogen
+Chubatsu, LF Huergo, FO Pedrosa and EM
+fixation in wheat provided by Klebsiella pneumoniae
+de Souza. 2012. Genomic comparison of the
+342. Molecular Plant-Microbe Interactions 17: 1078-1085.
+endophyte Herbaspirillum seropedicae SmR1 and the
+25. Isawa T, M Yasuda, H Awazaki, K Minamisawa, S phytopathogen Herbaspirillum rubrisubalbicans M1
+Shinozaki and H Nakashita. 2010. Azospirillum sp. by suppressive subtractive hybridization and partial
+strain B510 enhances rice growth and yield. Microbes genome sequencing. FEMS Microbiology Ecology 80:
+Environment 25(1): 58-61. 441–451.
+26. John FM, RR Alexandra, MM Raka, B Lysiane, S 33. Muthukumarasamy R, UG Kang, KD Park, WT
+Jongho, E Alexis, RL Sharon, S Michael, R Pascal, Jeon, CY Park, YS Cho, SW Kwon, J Song, DH Roh
+and GED Oldroyd. 2007. Medicago truncatula and G Revathi. 2007. Enumeration, isolation and
+NIN is essential for Rhizobial-independent nodule identification of diazotrophs from Korean wetland
+organogenesis induced by autoactive calcium/ rice varieties grown with long-term application of N
+calmodulin-dependent protein kinase. Plant Physiology. and compost and their short-term inoculation effect
+144: 324–335. on rice plants. Journal of Applied Microbiology 102:
+27. Komy HM, OAO Saad and AMA Hetta. 2003. 981-991.
+Significance of Herbaspirillum seropedicae inoculation 34. Mertens T and D Hess. 1984. Yield increases in
+and/or straw amendment on growth and dinitrogen spring wheat (Triticum aestivum L.) inoculated with
+fixation of wheat using 15N dilution Method. Folia Azospirillum lipoferum under greenhouse and field
+Microbiology (Praha) 48(6): 787-793. conditions of a temperate region. Plant Soil 82: 87–89.
+28. Ladha JK, A Tirol-Padre, CK Reddy, KG Cassman, 35. Maillet F, V Poinsot, O André, V Puech-
+S Verma, DS Powlson, C van Kessel, Daniel de B. Pagès, A Haouy and M Gueunier. 2011. Fungal
+Richter, D Chakraborti and H Pathak. 2016. Global lipochitooligosaccharide symbiotic signals in
+nitrogen budgets in cereals: A 50-year assessment for arbuscular mycorrhiza. Nature 469: 58–63.
+maize, rice, and wheat production systems. Scientific
+36. Madsen LH, L Tirichine, A Jurkiewicz, JT Sullivan,
+Reports 6:19355
+AB Heckmann, AS Bek, CW Ronson, EK James and
+29. Lakshminarayana KR, B Shukla, SS Sindhu, P J Stougaard. 2010. The molecular network governing
+Kumari, N Narula and RK Sheoran. 2000. Analogue- nodule organogenesis and infection in the model
+resistant mutants of Azotobacter chroococcum derepressed legume Lotus japonicus. Nature Communication 1: 10.
+for nitrogenase activity and early ammonia excretion
+37. Naiman AD, A Latrónico and IE García de Salamone.
+having potential as inoculants for cereal crops. Indian
+2009. Inoculation of wheat with Azospirillum
+Journal of Experimental Biology 38: 373–378.
+brasilense and Pseudomonas fluorescens: Impact on
+30. Li L, X Shi, F Zheng, C Li, D Wu, G Bai, D Gao, J the production and culturable rhizosphere microflora.
+Wu and T Li. 2016. A novel nitrogen-dependent European Journal of Soil Biology 45(1): 44–51.
+gene associates with the lesion mimic trait in wheat.
+Theoretical and Applied Genetics 129(11): 2075-2084.
+9
+
+--- PAGE 10 ---
+Journal of Wheat Research
+38. Obreht Z, NW Kerby, M Gantar and P Rowell. 1993. 48. Plazinski J, RW Innes and BG Rolfe. 1985. Expression
+Effect of root-associated N-fixing cyanobacteria on of Rhizobium trifolii early nodulation genes on maize
+2
+the growth and nitrogen content of wheat (Triticum and rice plants. Journal of Bacteriology 163: 812-815.
+aestivum) seedlings. Biology and Fertility of Soils 15:
+49. Prasad RC and BN Prasad. 2001. Cyanobacteria as
+68-72.
+a source of biofertilizer for sustainable agriculture in
+39. Oldroyd GED and R Dixon. 2014. Biotechnological Nepal. Bot Orient 127-133.
+solutions to the nitrogen problem. Current Opinion in
+50. Rai S, DK Singh and K Annapurna 2014. Dynamics
+Biotechnology 26: 19-24.
+of soil diazotrophic community structure, diversity,
+40. Oldroyd GE and JA Downie. 2008. Coordinating
+and functioning during the cropping period of cotton
+nodule morphogenesis with rhizobial infection in
+(Gossypium hirsutum). Journal of Basic Microbiology 55(1):
+legumes. Annual Review of Plant Biology 59: 519–546.
+62-73.
+41. Oldroyd GE. 2013. Speak friend and enter: signalling
+51. Reinhold-Hurek B and T Hurek. 2011. Living inside
+systems that promote beneficial symbiotic associations
+plants: bacterial endophytes. Current Opinion in Plant
+in plants. Nature Review Microbiology 11: 252–263.
+Biology 14: 435-443.
+42. Omar N, O Berge, SN Shalaan, JL Hubert, T Heulin
+52. Reddy PM, JK Ladha, RB So, RJ Hernandez, MC
+and J Balandreau. 1992. Inoculation of rice with
+Ramos, OR Angeles, FB Dazzo, and FJ de Bruijn.
+Azospirillum brasilense in Egypt. Results of five
+1997. Rhizobial communication with rice roots:
+different trials between 1985 and 1990. Symbiosis
+induction of phenotypic changes, mode of invasion
+13: 281-89.
+and extent of colonization. Plant Soil 194: 81-98.
+43. Ozturk A, O Caglar and F Sahin. 2003. Yield
+response of wheat and barley to inoculation of plant 53. Ribaudo CM, DP Rondanini, JA Cura and AA
+growth promoting rhizobacteria at various levels Fraschina. 2001. Response of Zea mays to the
+of nitrogen fertilization. Journal Plant Nutrition Soil Inoculation with Azospirillum on nitrogen metabolism
+Sciences 166: 262–266. under greenhouse conditions. Biologia Plantarum 44:
+631–634.
+44. Patil N, P Gaikwad, S Shinde, H Sonawane, P Neha and
+K Balasaheb. 2012. Liquid formulations of Acetobacter 54. Riggs PJ, MK Chelius, AL Iniguez, SM Kaeppler
+diazotrophicus L1 and Herbaspirillum seropedicae J24 and EW Triplett. 2001. Enhanced maize productivity
+and their field trials on wheat. International Journal of by inoculation with diazotrophic bacteria. Australian
+Environmental Sciences 3: 1116-1129. Journal Plant Physiology 28: 829–36.
+45. Patil KR, L Roune and AC McHardy. 2012. The
+55. Rodriguez AA, AA Stella, MM Storni, G Zulpa
+PhyloPythiaS web server for taxonomic assignment
+and MC Zaccaro. 2006. Effects of cyanobacterial
+of metagenome sequences. PLoS ONE 7: e38581. doi:
+extracelular products and gibberellic acid on salinity
+10.1371/journal.pone.0038581.
+tolerance in Oryza sativa L. Saline System Journal 2: 7.
+46. Perez-Montano F, C Alias-Villegas, RA Bellogin, P del
+56. Roncato-Maccari LD, HJ Ramos, FO Pedrosa, Y
+Cerro, MR Espuny, I Jimenez-Guerrero, FJ Lopez-
+Alquini, LS Chubatsu, MG Yates, LU Rigo, MB
+Baena, FJ Ollero and T Cubo. 2014. Plant growth
+Steffens and EM Souza. 2003. Endophytic
+promotion in cereal and leguminous agricultural
+Herbaspirillum seropedicae expresses nif genes in
+important plants: From microorganism capacities
+gramineous plants. FEMS Microbiology Ecology 1:
+to crop production. Microbiological Research 169:
+45(1) 39-47.
+325–336.
+57. Rogers C and GED Oldroyd. 2014. Synthetic biology
+47. Poly F, L Ranjard, S Nazaret and F Gourbiere and
+approaches to engineering the nitrogen symbiosis in
+LJ Monrozier. 2001. Comparison of nif-H gene pools
+cereals. Journal of Experimental Botany 65: 1939-1946.
+in soils and soil microenviornments with contrasting
+properties. Applied Enviornmental Microbiology 67:
+2255-2262.
+10
+
+--- PAGE 11 ---
+Biological nitrogen fixation in cereals
+58. Saadatnia H and H Riahi. 2009. Cyanobacteria from 68. Sturz A and J Nowak. 2000. Endophytic communities
+paddy fields in Iran as a biofertilizer in rice plants. of rhizobacteria and the strategies required to create
+Plant, Soil and Environment 55: 207-212. yield enhancing associations with crops. Applied Soil
+Ecology 15: 183-190.
+59. Saikia SP and V Jain. 2007. Biological nitrogen
+fixation with non-legumes: an achievable target or a 69. Saikia SP, V Jain and GC Srivastava. 2006. Effect of
+dogma? Current Science 92: 317–322. 2, 4-D and inoculation with Azorhizobium caulinodans
+60. Schmid M and A Hartmann. 2007. Molecular
+on maize. Acta. Agronomica Hungarica 54: 121-125.
+phylogeny and ecology of root associated diazotrophic
+70. Ueda T, Y Suga, N Yahiro and T Matsuguchi. 1995.
+and Proteo-bacteria. In: Elmerich C, Newton WE
+Remarkable N-fixing bacterial diversity detected in
+(eds) Associative and endophytic nitrogen-fixing 2
+rice roots by molecular evolutionary analysis of nifH
+bacteria and cyanobacterial associations. Springer,
+gene sequences. Journal of Bacteriology 177: 1414–1417.
+Dordrecht, 41-71.
+71. Vessey JK. 2003. Plant growth promoting rhizobacteria
+61. Singh RK, PNR Mishra, HK Jaiswal, V Kumar
+as biofertilizers. Plant and soil 255: 571–586.
+and SP Pandey. 2006. Isolation and identification
+of natural endophytic rhizobia from rice 72. Westhoff P. 2009. The economics of biological
+(Oryza sativa L.) through rDNA PCR-RFLP and nitrogen fixation in the global economy. In: Emerich
+sequence analysis. Current Microbiology 52: 345-349. DW, Krishnan HB. eds. Nitrogen fixation in crop
+production. Agronomy Monograph No. 52. Madison,
+62. Singh MS. 2006. Cereal crops response to azotobacter
+WI: American Society of Agronomy 309–328.
+- a review. Agricultural Review 27: 229 – 231.
+63. Singh RK, RP Mishra, HK Jaiswal, V Kumar, SP 73. Wagner SC. 2012. Biological nitrogen fixation. Nature
+Pandey, SB Rao and K Annapurna. 2006. Isolation Education Knowledge 3(10): 15
+and identification of natural endophytic rhizobia from 74. Wilson LT. 2006. Cyanobacteria: A potential nitrogen
+rice (Oryza sativaL.) through rDNA PCR-RFLP and source in rice fields. Texas Rice 6: 9–10.
+sequence analysis. Current Microbiology 52: 345-349.
+75. Yamada S, S Ohkubo, H Miyashita and H Setoguchi.
+64. Saubidet MI, N Fatta and AJ Barneix. 2002. The effect 2012. Genetic diversity of symbiotic cyanobacteria in
+of inoculation with Azospirillum brasilense on growth Cycas revoluta (Cycadaceae). FEMS Microbiology Ecology
+and nitrogen utilization by wheat plants. Plant Soil 81: 696-706.
+245: 215–222.
+76. Yanni Youssef G, FB Dazzo, A Squartini, M Zanardo,
+65. Santos MA, IO Geraldi, AA Garcia, N Bortolatto, A MI Zidan and AEY Elsadany. 2016. Assessment of
+Schiavon and M Hungria. 2013. Mapping of QTLs the natural endophytic association between Rhizobium
+associated with biological nitrogen fixation traits in and wheat and its ability to increase wheat production
+soybean. Hereditas 150(2-3): 17-25. in the Nile delta. Plant and Soil 407(1): 367–383.
+66. Smit P, J Raedts, V Portyanko, F Debelle, C Gough, 77. Yousefi A and A Barzegar. 2014. Effect of Azotobacter
+T Bisseling and R Geurts. 2005. NSP1 of the GRAS and Pseudomonas bacteria inoculation on wheat
+protein family is essential for rhizobial Nod factor- yield under field condition. International Journal of
+induced transcription. Science 308: 1789–1791. Agricutural Crop Sciences 7(9): 616-619.
+67. Stoltzfus JR, R So, PP Malarvithi, JK Ladha and FJ
+de Bruijn. 1997. Isolation of endophytic bacteria from
+rice and assessment of their potential for supplying
+rice with biologically fixed nitrogen. Plant and Soil
+194: 25-36.
+11

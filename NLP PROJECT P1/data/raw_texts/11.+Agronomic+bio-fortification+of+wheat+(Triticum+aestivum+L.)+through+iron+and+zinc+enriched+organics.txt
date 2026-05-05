@@ -1,0 +1,476 @@
+--- PAGE 1 ---
+J. Wheat Res. 3(1) : 46-51 (2011)
+Agronomic bio-fortification of wheat (Triticum aestivum L.) through
+iron and zinc enriched organics
+R S Yadav1, A M Patel2, I N Dodia1, A V Aglodiya1, G A Patel1 and N Augustine1
+Abstract
+The short-term agricultural tools like agronomic bio-fortification of available nutrient resources as a complementary
+approach was initiated by applying iron and zinc as such as well as enriched with organics (FYM & Vermicompost)
+with two levels of recommended dose of nitrogen and phosphorus (RDNP). The RDNP with organics without iron
+and zinc (i.e. T) was treated as control. The soil under study was sandy loam having low organic carbon and medium
+1
+in fertility with neutral soil reaction. A significant impact of iron & zinc enriched organics were found on soil
+properties as well as wheat quality and production. However, both the organic sources were found at par towards
+all the parameters under study. The application effect of Fe-Zn enriched organics with RDNP were increased both
+grain as well as biomass yield of the wheat by 2.3 to 6.6% as compared to direct and by 5.6 to 10.3% as compared to
+no application of the micronutrients. Similarly, an appreciable improvement in SOC (28%), available nitrogen (5%)
+and available phosphorus (22%) was observed which are equivalent or better than control. Although, the application
+effect of Fe-Zn enriched organics with RDNP didn’t show any effect on nitrogen and phosphorus uptake by wheat.
+Therefore, these differences seem to be due to application of organics and RDNP. In contrary, the availability of Fe
+(5.9 to 18.4 %) & Zn (24.3 to 48.5 %) as well as their uptake (12.9 to 24.1 % for Fe and 13.4 to 28.8 % for Zn) by wheat
+were appreciably increased by application of Fe-Zn enriched organic as compared to direct and no application
+of these micronutrients. Further, it is interesting that availability (10 to 37%) as well as uptake (17 to 32%) of these
+micronutrients was considerably higher under 50% RDNP as compared to 100% RDNP possibly due to antagonistic
+effect of phosphorus. Hence, this approach would be able to conquer the micronutrient deficiency in the food and
+human.
+Keywords: Agronomic bio-fortification, Wheat, Iron, Zinc, Organics
+Received: 11 July 2011/ Accepted: 17 August 2011
+@ Society for Advancement of Wheat Research
+Introduction
+organic manures numerous compounds like humic acid and
+fulvic acid and biological substances like organic acid, amino
+Zinc (Zn) and iron (Fe) deficiencies are well-documented
+acid and polyphenols are produced which act as chelating
+public health issue affecting nearly half of the world
+agents that form stable complexes with native micronutrients
+population especially in developing countries like India.
+and also prevent added inorganic micronutrients from
+Zinc and Fe deficiencies are the common micronutrient
+precipitation, fixation, oxidation and leaching resulted in
+deficiencies in light textured soils of North Gujarat limiting
+improvement in efficiency of applied micronutrients. The
+both crop production and nutritional quality. Further, very
+enrichment of organics with micronutrients not only improve
+low concentrations and poor bioavailability of Zn and Fe
+the quality of organics but also reduced the quantity of both
+in the commonly used cereals aggravated the micronutrient
+inorganic chemicals and as well as quantity of organics.
+deficiencies. Breeding new cereal genotypes with high genetic
+It is reported that addition of enriched organics in lower
+capacity for grain accumulation of micronutrients is widely
+quantities had similar effects on soil properties to that of
+accepted and most sustainable solution to the problem.
+high quantity (without enrichment). The enriched organics
+However, the breeding approach is a long-term process
+are expected to provide beneficial effect on plant growth
+and may be affected from very low chemical solubility of
+for longer time. The information on Fe and Zn enriched
+Zn and Fe in soils due to high pH and low organic matter
+organics are lacking on Fe and Zn deficient soils of North
+(Cakmak, 2008). Therefore, agronomy-related approaches
+Gujarat where wheat crop is mainly grown as cereal crop.
+offer short-term and complementary solutions to the Zn and
+Keeping this in view this experiment is planned with
+Fe deficiency in crop production and human health. Soil
+following objectives.
+amendments contributing to solubility of Zn and Fe in soil
+solution, cereal-legume intercropping systems, and soil and • To study the combative efficiency of organics for
+foliar application of micronutrient-containing fertilizers are enrichment of Fe and Zn.
+well-documented agronomic tools which contribute to root
+• To study the effect of Fe and Zn enriched organics on
+uptake, shoot and grain accumulation of Fe and Zn. Addition
+yield and yield attributes.
+of organic material had beneficial effect on crop growth,
+productivity by sustaining soil health. Mixing inorganic • To reduce the requirement of inorganic N, P, Fe and
+salts of micronutrients with different organic materials can Zn fertilizers.
+enhance the efficacy of micronutrients. On decomposition of
+• To study the effect of Fe and Zn enriched organics on
+1Centre of Excellence for Research on Wheat, S.D.A.U., Vijapur-382 870 soil available nutrients at harvest.
+(Mehsana) 2 Directorare of Research Office, S.D.A.U., Sardarkrushinagar – 385
+506 (Gujarat) *Corresponding author: yadavrs2002@gmail.com
+46
+
+--- PAGE 2 ---
+Journal of Wheat Research Vol 3 (1): 2011
+Materials and Methods The treatments were applied as basal dressing during field
+preparation. Recommended dose of nitrogen i.e., 120 kg/ha
+A field experiment was conducted on sandy loam soils during (50% at the time of sowing and remaining 50% at first irrigation
+the winter (rabi) season of 2005-06 to 2007-08 at wheat research stage) and phosphorus i.e. 60 kg/ha (as basal dose at the time
+station, Vijapur (Gujarat). The soils had pH 8.03, EC 0.32 of sowing) through urea and DAP were applied. Bread wheat
+dS/m, organic carbon 0.315%, 178 kg/ha nitrogen, 42.51kg/ha (Triticum aestivum L.) variety GW 322 was sown in rows at 22.5
+phosphorus and 291kg/ha potash, DTPA extractable iron 5.6 cm apart using 120 kg/ha seed between 15th to 25th November
+& zinc 0.35 mg/kg. The ten treatment combinations namely every year. Representative soil samples were collected before
+T 1: RDNP* + FYM @ 5 t ha-1 (Control); T 2: RDNP + Fe @ 4 sowing. However, the soil as well as plant samples were collected
+Kg ha-1 + Zn @ 2 Kg ha-1 ; T 3: FYM @ 2.5 t ha-1 + RDNP + at harvest from each treatment plots. The soil samples were dried
+Fe-Zn Enrichment** No. 1; T 4: FYM @ 2.5 t ha-1 + RDNP + and sieved through 2 mm sieve before analysis. Similarly, the
+Fe-Zn Enrichment No.2, T 5: FYM @ 2.5 t ha-1 + RDNP + Fe- plant samples were ground and digested using di-acid mixture
+Z Enn r E icn hr mic eh nm t e Nn ot . N 4;o T. 3 7: ; F T Y6 M: F @YM 2. 5@ t 2 h. a5 - 1t +h a 5- 01 %+ R RD DN NP P + + F Fe e- -Z Zn n n(H itrN oO ge3 n: H wC asl O d4 e: t: e 9 rm : i4 n) e de x bc ye p nt i tf ro or g ea nn a al uy ts oi s a no af ln yzit er ro ug se in n. g Th die -
+E En nr ri ic ch hm me en nt
+t
+N No o.
+.
+1 2;
+;
+T T8:
+9
+:F FY YM
+M
+@
+@
+2 . 25
+.
+5t h
+t
+a h-1
+a
++
+-1
++50 5%
+0
+%R D RN DP
+N
++
+P
+F +e - FZ en
+-
+a anci dd t( iH
+tr2
+aS tO io4 n: H (SC ublO ba4: h: i9 a: 1 &) f Aor
+s
+ed ji jg ae
+,
+s 1t 9io 6n
+2
+)f .o Dllo iffw ee rd
+e
+nb ty pd ais rt ai mlla et ti eo rn
+s
+Zn Enrichment No. 3; T 10: FYM @ 2.5 t ha-1 + 50% RDNP + like pH, EC, available nitrogen, available P 2O 5, available K 2O,
+Fe-Zn Enrichment No. 4 were laid out in a randomized block in soil as well as plant samples were analyzed as described by
+design (RBD) with three replications. The enrichment no. 1 Jackson (1973). Available micronutrients (i.e., iron & zinc) were
+contains 500 kg/ha FYM with 1kg/ha ZnSO 4.7H 2O + 2 kg/ha determined by atomic absorption spectrophotometer using
+FeSO 4.5H 2O; enrichment no. 2 contains 500 kg/ha FYM with DTPA extractant as well as di-acid digestion for plant samples
+2kg/ha ZnSO 4.7H 2O + 4 kg/ha FeSO 4.5H 2O; enrichment no. 3 (Lindsay and Norvell, 1978).
+contain 500 kg/ha Vermicompost with 1kg/ha ZnSO.7HO +
+4 2
+2 kg/ha FeSO.5HO and enrichment no. 4 contain 500 kg/ha Results and Discussion
+4 2
+Vermicompost with 2 kg/ha ZnSO.7HO + 4 kg/ha FeSO.5HO.
+4 2 4 2 Effect on wheat yield
+The process of Fe-Zn enrichment with different organic sources
+was started about 45 days before their use. Required quantities The grain and biomass yield of the wheat were significantly
+of FYM/Vermicompost @ 500 Kg/ha was thoroughly mixed (p=0.05) influenced among different treatments of FYM,
+with the solution of ZnSO.7HO (For @ 1.00 & 2.00 Kg Zn/ RDNP & organic enriched Fe-Zn (Table 1). Although, the
+4 2
+ha) and FeSO.5HO (For @ 2.00 & 4.00 Kg Fe/ha) as described biomass yield of wheat was found non- significant during
+4 2
+in treatments. These mixtures were filled in the pre-dug 2005-06. The treatment T (i.e.100% RDNP along with 4
+4
+polyethylene lined pits of appropriate size. The pits were covered kg Fe + 2 Kg Zn/ha in 500 kg FYM/ha with pre-sowing
+with polyethylene sheets and allowed for decomposition. The application of 2.5 t FYM/ha) and T (same to T except
+6 4
+mixture was turned weekly and moisture loss was maintained. 4KgFe+2KgZn in 500Kg Vermicompost) were gave highest
+The enrichment was completed within 5-6 weeks. grain & biomass yield of wheat, respectively.
+Table 1 Response of wheat yield to Iron and Zinc enriched with different organic sources.
+Grain Yield (q/ha) Biomass Yield (q/ha)
+Treats.
+2005-06 2006-07 2007-08 Pooled 2005-06 2006-07 2007-08 Pooled
+T 47.08 37.45 41.85 42.13 2005-06 2006-07 2007-08 95.11
+1
+T 49.71 35.85 41.72 42.43 102.36 77.90 105.07 97.22
+2
+T 49.55 36.01 48.44 44.67 110.51 79.71 101.45 104.17
+3
+T 51.25 35.85 51.49 46.20 104.17 88.77 119.57 102.96
+4
+T 42.70 38.08 50.29 43.69 103.26 82.43 123.19 105.74
+5
+T 39.96 37.86 52.36 43.39 105.98 90.58 120.65 106.58
+6
+T 42.64 34.89 42.08 39.87 106.88 57.86 125.00 98.31
+7
+T 45.56 31.34 45.40 40.77 111.41 76.65 106.88 99.03
+8
+T 44.18 34.95 43.03 40.72 110.51 70.65 115.94 99.09
+9
+T 40.36 31.50 46.45 39.44 108.70 78.80 109.78 98.01
+10
+CD(0.05) 5.72 4.36 7.30 3.58 103.26 73.37 117.39 6.53
+SEm + 1.92 1.85 2.46 1.26 NS 4.06 11.28 2.30
+C.V.% 7.36 11.86 9.19 8.95 2.98 15.21 3.80 6.86
+Y X T - - - S 4.83 10.92 5.74 S
+The other treatment combinations of 100 % RDNP with treatment T & T. However, the application of 50% RDNP
+4 6
+and without Fe-Zn application were seems to be at par to with different levels of organic enriched Fe-Zn (i.e. T,T,T
+7 8 9
+47
+
+--- PAGE 3 ---
+Journal of Wheat Research Vol 3 (1): 2011
+& T ) were found significant to treatment combinations establishment and twofold higher grain yields than the wheat
+10
+of 100% RDNP both for grain as well as biomass yield of plants that emerged from seeds containing only 0.4 μg Zn
+the wheat (Pooled results). Therefore, it is evident from the per seed (Yilmaz et al. 1998).
+results that irrespective of the organic sources, application of
+Effect on ancillary characters
+organic enriched micronutrients were increased both grain
+as well as biomass yield of the wheat as compared to direct All the ancillary characters except plant stand observed
+or no application of the micronutrients. under this study like test weight, No. of tillers/m, plant height
+& grains per earhead (GPE) were significantly altered among
+Under rainfed conditions, wheat plants derived from
+different treatments during individual as well as in pooled
+seeds containing 1.5 μg Zn per seed had better seedling
+analysis (Table 2).
+Table 2 Response of ancillary characters of wheat to Iron and Zinc enriched with different organic sources
+(Pooled Results).
+Ancillary characters
+Treats.
+Plant stand Test wt.(g) Tillers/m Plant ht (cm) Grain /Ear head
+T 57.67 42.27 84.11 78.78 54.33
+1
+T 58.00 41.64 68.11 78.44 53.33
+2
+T 59.44 41.67 78.33 75.44 53.67
+3
+T 59.11 41.68 76.78 76.33 53.56
+4
+T 58.44 42.83 79.89 78.78 54.44
+5
+T 61.33 42.33 81.56 81.78 53.56
+6
+T 54.44 42.25 65.89 73.33 48.11
+7
+T 59.56 42.06 68.44 69.56 48.56
+8
+T 58.44 42.72 67.89 74.11 48.44
+9
+T 53.28 43.66 57.72 67.06 47.84
+10
+CD (5%) NS 0.62 6.90 3.46 2.76
+SEm + 1.50 0.22 2.43 1.22 0.97
+C.V.% 7.78 1.54 10.01 4.85 5.66
+Y X T NS S NS NS NS
+A non- significant difference among different treatments treatment (100%RDNP + 5t FYM/ha) followed by T, T, T
+3 4 5
+was observed for number of tillers/m during 2006-07 only. & T (i.e. organic enriched Fe-Zn with 2.5t FYM/ha) which
+6
+However, the application effect of organic enriched Fe-Zn were at par to each other. However, a significant decrease
+was observed mainly on plant height, GPE & number of in SOC was observed under application of 50% RDNP plus
+tillers/m. These effects were mostly at par to 100% RDNP organic enriched Fe-Zn with 2.5t FYM/ha with lowest SOC
+application and significant to application of 50% RDNP. under no application of FYM (i.e. T). Similarly, significant
+2
+Similar to results obtained in the field, Rengel and Graham effect of different treatments on available soil nitrogen was
+(1995) showed in pot experiments that increasing seed- observed in pooled analysis. The treatment T, T, T, T &
+1 3 4 5
+Zn contents from 0.25 μg per seed to 0.70 μg per seed T was found at par to each other with highest available N
+6
+significantly improved root and shoot growth of wheat plants under T. Which were statistically significant to rest of the
+5
+under Zn deficiency, and concluded that high seed-Zn acts treatments (i.e. T, T, T, T & T ) as under organic carbon.
+2 7 8 9 10
+similarly to a starter-fertilizer effect. Recently, we found Further, the effect of different treatment on available soil
+that during seed germination Zn concentration of newly phosphorus was found significant. The highest available P
+developed radicle and coleoptile is extremely high (up to was observed under T treatment. However, the treatments
+3
+200 mg kg−1), indicating critical physiological roles of Zn T, T, T, T, T & T were found at par to each other and
+1 3 4 5 6 7
+during early seedling development (Ozturk et al. 2006). significant to treatment no.T, T, T, T & T .
+2 7 8 9 10
+Effect on soil properties and nutrient uptake by wheat The total nitrogen and phosphorus uptake (kg/ha) by the
+plants was higher under application of 100% RDNP which
+The results presented in table 3 indicated that soil organic
+were statistically significant to 50% RDNP. The application
+carbon (SOC) significantly influenced by application of
+effect of Fe-Zn enriched organics did not show any effect
+different treatments in individual as well as in pooled
+on nitrogen and phosphorus uptake. The difference among
+analysis. Highest organic carbon was observed under T
+1 different treatments seems to be due to application of FYM.
+48
+
+--- PAGE 4 ---
+Journal of Wheat Research Vol 3 (1): 2011
+Table 3 Effect of Iron and Zinc enriched with different organic sources on soil chemical properties under
+irrigated wheat (Pooled results)
+Soil Organic Available N (kg/ Available P O N - uptake P O uptake
+Treatments 2 5 2 5
+carbon (%) ha) (kg/ha) (kg/ha) (kg/ha)
+T 0.37 189.89 40.74 168.01 33.61
+1
+T 0.28 182.00 35.01 161.20 29.93
+2
+T 0.36 187.44 43.82 168.09 32.39
+3
+T 0.35 190.44 43.78 155.14 33.65
+4
+T 0.36 194.67 40.23 160.81 34.17
+5
+T 0.36 191.33 42.84 163.55 33.49
+6
+T 0.30 176.89 38.94 121.65 24.25
+7
+T 0.29 179.33 42.96 123.62 24.29
+8
+T 0.29 181.11 36.40 128.79 24.15
+9
+T 0.30 183.67 36.79 123.75 23.76
+10
+CD (5%) 0.03 6.91 2.83 7.26 2.05
+SEm + 0.01 2.43 1.00 2.56 0.72
+C.V.% 8.20 3.93 7.46 5.20 7.37
+Y X T NS NS NS NS NS
+Effect on availability of iron and zinc and their Uptake The application effect of different micronutrients (i.e. Fe &
+by wheat Zn) enriched in organics was clearly evidenced on Fe & Zn
+uptake by plants which were statistically significant during
+The highest availability of both the micronutrients (i.e. Fe
+individual as well as in pooled analysis (Table 4 & 5). The
+& Zn) was observed under treatments number T during all
+8 uptake of iron & zinc was higher under application of FYM
+the years as well as in pooled analysis followed by T, T &
+4 10 enriched micronutrients as compared to Vermicompost
+T (Table 4 & 5). An appreciable increase in available Fe &
+6 enriched Fe & Zn. However, this difference was statistically
+Zn was observed under application of these micronutrients
+at par to each other. The treatment number T (i.e. 2.5t FYM
+as compared to no application (i.e. 100% RDNP). However, 8
++ 50% RDNP + FYM enriched 4 Kg Fe + 2 Kg Zn/ha) was
+these responses were higher under application of organic
+found best in terms of uptake of these micronutrients by
+enriched micronutrients (i.e. T to T ) as compared to direct
+3 10 the plants.
+application of micronutrients (i.e. T).
+2
+Table 4 Effect of Iron and Zinc enriched with different organic sources on availability of DTPA extractable
+Zn and its uptake by wheat plants
+Available Zn (mg/kg) DTPA -Zn Uptake (g/ha)
+Treatments
+2005-06 2006-07 2007-08 Pooled 2005-06 2006-07 2007-08 Pooled
+T 0.58 0.69 0.69 0.66 145.60 117.20 188.33 130.38
+1
+T 0.70 0.74 0.77 0.74 155.02 128.70 147.00 143.24
+2
+T 0.82 0.88 0.85 0.85 172.62 141.83 157.71 157.38
+3
+T 0.99 1.05 1.03 1.02 175.56 151.49 174.00 167.02
+4
+T 0.83 0.88 0.77 0.86 172.30 140.70 163.66 158.89
+5
+T 0.94 0.95 0.97 0.96 179.74 150.62 168.93 166.43
+6
+T 0.87 0.88 0.93 0.89 178.06 143.08 164.92 162.02
+7
+T 1.02 1.06 1.05 1.04 179.00 159.67 179.40 176.02
+8
+T 0.91 0.96 0.95 0.94 177.04 141.99 167.94 162.32
+9
+T 0.99 1.04 1.03 1.02 183.64 154.73 174.33 171.57
+10
+CD (5%) 0.04 0.05 0.03 0.02 15.53 9.51 11.81 6.91
+SEm + 0.01 0.02 0.01 0.01 5.23 3.20 3.97 2.43
+C.V.% 2.99 3.25 2.09 2.82 5.24 3.88 4.23 4.58
+Y X T - - - NS - - - NS
+49
+
+--- PAGE 5 ---
+Journal of Wheat Research Vol 3 (1): 2011
+Increasing number of evidence is available showing that increasing yield, but the fertilizers with Zn blending were
+soil and especially foliar application of Zn fertilizers results more effective in increasing plant Zn concentration, most
+in impressive enhancements in grain Zn concentration. probably due to less reactions of the blended Zn with
+In contrast, soil and foliar application of Fe fertilizers is the NPK fertilizer and/or soil constituents (Mortvedt and
+not effective in increasing grain Fe concentration. Little Gilkes 1993). Increasing number of evidence is available
+information is available in the literature about the effectiveness showing that soil and especially foliar application of Zn
+of various iron and zinc supplemented compound fertilizers/ fertilizers results in impressive enhancements in grain
+organics and the type of their supplementation process (e.g., Zn concentration and increasing plant growth and yield
+incorporation, coating or bulk-blending) on uptake and (Martens and Westermann 1991; Mortvedt and Gilkes 1993;
+accumulation of these micronutrients in plants. Iron & zinc Rengel et al. 1999, Yilmaz et al. 1997, Ozturk et al. 2006)).
+can be directly applied to soil as both organic and inorganic In contrast, soil and foliar application of Fe fertilizers is not
+compounds. All type of these supplementation procedures effective in increasing grain Fe concentration.
+(e.g., agronomic biofortification) were equally effective in
+Table 5 Effect of Iron and Zinc enriched with different organic sources on availability of DTPA extractable
+Fe and its uptake by wheat plants
+Available Fe (mg/kg) DTPA - Fe Uptake (g/ha)
+Treatments
+2005-06 2006-07 2007-08 Pooled 2005-06 2006-07 2007-08 Pooled
+T 3.94 4.09 4.03 4.02 1074.33 755.74 992.94 941.67
+1
+T 4.32 4.66 4.32 4.43 1090.53 798.49 1105.14 998.05
+2
+T 4.64 4.81 4.65 4.70 1178.00 854.25 1168.50 1066.91
+3
+T 4.74 4.93 4.77 4.82 1336.42 963.15 1267.12 1188.90
+4
+T 4.43 4.62 4.41 4.49 1227.67 864.64 1146.81 1079.71
+5
+T 4.79 4.89 4.71 4.76 1308.80 930.20 1274.15 1171.05
+6
+T 4.48 4.79 4.56 4.61 1265.12 891.19 1203.11 1119.81
+7
+T 4.89 5.05 4.89 4.67 1365.00 970.71 1324.22 1219.98
+8
+T 4.59 4.80 4.61 4.80 1288.33 924.94 1212.00 1141.74
+9
+T 4.75 4.90 4.75 0.70 1344.67 963.30 1266.03 1191.33
+10
+CD (5%) 0.30 0.38 0.26 0.03 50.72 47.03 65.92 30.41
+SEm + 0.10 0.13 0.09 3.96 27.07 15.83 22.18 10.72
+C.V.% 3.78 4.60 3.34 NS 2.37 3.07 3.21 2.89
+Y X T NS NS
+Economics FYM/ha (Treatment T) recorded highest net realization (Rs.
+4
+30,426.00 per hectare with BCR 1.78) which was followed
+The results presented in table 6 on economics of different
+by application of 100% RDNP + 4.00kg Fe & 2.00Kg Zn/
+treatments indicated that an application of 2.5t ha-1 FYM
+ha (i.e. treatment T) earned net realization of Rs. 29,458.00
++ 100% RDNP + 4 kg Fe & 2 Kg Zn enriched with 500 kg 2
+with BCR value of 1.88.
+Table 6 Economics of Iron and Zinc enriched with different organic sources supplied to irrigated wheat
+Seed yield Straw yield Gross- realization Cost of Net
+Treat. BCR
+(q/ha) (q/ha) (Rs./ha) cultivation realization
+T1 42.13 52.98 14779 19656 25037 1.46
+T2 42.43 54.79 45169 15669 29458 1.88
+T3 44.67 59.50 47645 18291 29268 1.74
+T4 46.20 56.76 49038 18562 30426 1.78
+T5 43.69 62.05 46793 19391 27315 1.41
+T6 43.39 63.19 46550 19662 26838 1.36
+T7 39.87 58.44 42792 17140 25567 1.49
+T8 40.77 58.26 43683 17417 26223 1.51
+T9 40.72 58.37 43639 18240 25314 1.39
+T10 39.44 58.57 42369 18517 23809 1.29
+50
+
+--- PAGE 6 ---
+Journal of Wheat Research Vol 3 (1): 2011
+Conclusion 5. Mortvedt JJ, Gilkes RJ (1993) Zinc fertilizers. In: Robson
+AD (ed) Zinc in soils and plants. Kluwer, Dordrecht, The
+Agronomic practice mentioned (i.e. combination of
+Netherlands pp 33–44
+inorganic and organic source of nutrients) is simple and
+easy in application with high correction of micronutrient 6. Ozturk L, Yazici MA, Yucel C, Torun A, Cekic C,
+deficiencies. The results available indicate high potential Bagci A, Ozkan H, Braun H-J, Sayers Z, Cakmak I
+of this agronomic approach for improving grain Zn and (2006) Concentration and localization of zinc during
+Fe concentrations. The farmers of north Gujarat growing seed development and germination in wheat. Physiol
+irrigated wheat (cv. GW 322) on light soils deficient in Plant 128: 144–152
+available iron and zinc are advised to apply Fe @ 4kg and
+7. Rengel Z, Graham RD (1995) Importance of seed
+Zn @ 2kg in the form of enriched FYM (500 kg) along with
+zinc content for wheat growth on zinc-deficient soil. I.
+recommended dose of fertilizer (120-60-40kg NPK /ha)
+Vegetative growth. Plant Soil 173: 259–266
+and 2.5t FYM/ha to get higher yield and economic return.
+The enrichment could be done before 45 days of sowing by 8. Rengel Z, Batten GD, Crowley DE (1999) Agronomic
+composting of 4.0kg Fe/ha as FeSO4 (19% Fe) and 2.0kg Zn/ approaches for improving the micronutrient density in
+ha as ZnSO4 (21% Zn) in 500kg FYM/ha. edible portions of field crops. Field Crops Res 60:27–40
+9. Subbiah, B. V. and Asija, G. L. (1956) Current Sci 25: 259.
+References
+10. Yilmaz A, Ekiz H, Torun B, Gultekin I, Karanlik S, Bagci
+1. Ismail Cakmak (2008) Enrichment of cereal grains with
+SA, Cakmak I (1997) Effect of different zinc application
+zinc: Agronomic or genetic biofortification. Plant Soil
+methods on grain yield and zinc concentration in wheat
+302: 1-17
+grown on zinc-deficient calcareous soils in Central
+2. Jackson, M. L. (1967) Soil Chemical Analysis, Prentice Anatolia. J Plant Nutr 20: 461–471
+Hall of India Pvt. Ltd., New Delhi
+11. Yilmaz A, Ekiz H, Gültekin I, Torun B, Barut H,
+3. Lindsay, W. L. and Norvell, W. A. (1978) Development Karanlik S, Cakmak I (1998) Effect of seed zinc content
+of a DTPA soil test for zinc, iron, manganese, and on grain yield and zinc concentration of wheat grown
+copper. Soil Sci Soc Am J 42: 421-48 in zinc-deficient calcareous soils. J Plant Nutr 21:
+2257–2264
+4. Martens DC, Westermann DT (1991) Fertilizer
+applications for correcting micronutrient deficiencies.
+In: Mortvedt JJ, Cox FR, Shuman LM, Welch RM (eds)
+Micronutrients in Agriculture. SSSA Book Series No. 4.
+Madison, WI. pp. 549–592
+51

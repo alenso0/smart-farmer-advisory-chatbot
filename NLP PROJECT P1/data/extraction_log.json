@@ -1,0 +1,92 @@
+[
+  {
+    "crop": "general",
+    "category": "research",
+    "language": "en",
+    "stem": "11+Abstracts-4th-IGM",
+    "filename": "11+Abstracts-4th-IGM.pdf",
+    "word_count": 53226,
+    "status": "success"
+  },
+  {
+    "crop": "unknown",
+    "category": "general",
+    "language": "en",
+    "stem": "11.+Agronomic+bio-fortification+of+wheat+(Triticum+aestivum+L.)+through+iron+and+zinc+enriched+organics",
+    "filename": "11.+Agronomic+bio-fortification+of+wheat+(Triticum+aestivum+L.)+through+iron+and+zinc+enriched+organics.pdf",
+    "word_count": 4182,
+    "status": "success"
+  },
+  {
+    "crop": "rice",
+    "category": "general",
+    "language": "en",
+    "stem": "Article_No._V02I01.01",
+    "filename": "Article_No._V02I01.01.pdf",
+    "word_count": 2048,
+    "status": "success"
+  },
+  {
+    "crop": "maize",
+    "category": "general",
+    "language": "en",
+    "stem": "Maize",
+    "filename": "Maize.pdf",
+    "word_count": 12392,
+    "status": "success"
+  },
+  {
+    "crop": "maize",
+    "category": "disease",
+    "language": "en",
+    "stem": "Review+Article+1",
+    "filename": "Review+Article+1.pdf",
+    "word_count": 6417,
+    "status": "success"
+  },
+  {
+    "crop": "wheat",
+    "category": "pest",
+    "language": "en",
+    "stem": "Review+Article+2 (1)",
+    "filename": "Review+Article+2 (1).pdf",
+    "word_count": 8410,
+    "status": "success"
+  },
+  {
+    "crop": "rice",
+    "category": "pest",
+    "language": "en",
+    "stem": "Review+Article+2",
+    "filename": "Review+Article+2.pdf",
+    "word_count": 5871,
+    "status": "success"
+  },
+  {
+    "crop": "maize",
+    "category": "pest",
+    "language": "en",
+    "stem": "Review+Arttical+1",
+    "filename": "Review+Arttical+1.pdf",
+    "word_count": 3372,
+    "status": "success"
+  },
+  {
+    "crop": "rice",
+    "category": "general",
+    "language": "en",
+    "stem": "Rice",
+    "filename": "Rice.pdf",
+    "word_count": 13249,
+    "status": "success"
+  },
+  {
+    "crop": "wheat",
+    "category": "disease",
+    "language": "en",
+    "stem": "SKSinghIJGPB2014.742",
+    "filename": "SKSinghIJGPB2014.742.pdf",
+    "word_count": 21241,
+    "status": "success"
+  }
+]
