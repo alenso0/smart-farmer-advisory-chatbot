@@ -1,4 +1,4 @@
-# 🌾 Smart Farmer Advisory Chatbot
+# Smart Farmer Advisory Chatbot
 
 > **RAG-Based Multilingual Agricultural Advisory System**
 >
@@ -6,7 +6,7 @@
 
 ---
 
-## 📖 Executive Summary
+## Executive Summary
 
 A Retrieval-Augmented Generation (RAG) powered advisory chatbot designed for Indian farmers speaking Hindi, Hinglish, and English.
 
@@ -21,7 +21,7 @@ The result is grounded, actionable advice for crop health, pest management, irri
 
 ---
 
-## 🚀 What This Solves
+## What This Solves
 
 | Problem | Why It Happens | Our Approach |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ The result is grounded, actionable advice for crop health, pest management, irri
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 1. **Query Processing**
    - Detects Hindi, English, or Hinglish.
@@ -55,7 +55,7 @@ The result is grounded, actionable advice for crop health, pest management, irri
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - Python 3.10+
 - Embeddings: `intfloat/multilingual-e5-base`
@@ -70,22 +70,22 @@ The result is grounded, actionable advice for crop health, pest management, irri
 
 ---
 
-## 👥 Team Responsibilities
+## Team Responsibilities
 
-### 🧠 Person 1: Retrieval & Knowledge Engineer
+### Person 1: Retrieval & Knowledge Engineer
 - Build the knowledge retrieval engine.
 - Collect and preprocess documents from ICAR, KVK, and government sources.
 - Chunk text intelligently with 300–400 token spans and overlap.
 - Create embeddings and FAISS indexes.
 - Target: Recall@5 > 0.70.
 
-### 🗣️ Person 2: LLM & Multilingual Engineer
+### Person 2: LLM & Multilingual Engineer
 - Design prompts and assemble multilingual context.
 - Normalize Hinglish and support English/Hindi responses.
 - Integrate LLM APIs and optimize prompts.
 - Target: > 80% correct or partially correct answers.
 
-### 🛡️ Person 3: Weather, Safety & Integration Engineer
+### Person 3: Weather, Safety & Integration Engineer
 - Integrate real-time weather data.
 - Implement multi-layer hallucination control.
 - Orchestrate the ingestion-to-response pipeline.
@@ -94,7 +94,7 @@ The result is grounded, actionable advice for crop health, pest management, irri
 
 ---
 
-## 📚 Data Strategy
+## Data Strategy
 
 - Sources:
   - ICAR publications (English)
@@ -108,15 +108,15 @@ The result is grounded, actionable advice for crop health, pest management, irri
 
 ---
 
-## 🎯 Scope Boundaries
+## Scope Boundaries
 
-### ✅ In Scope
+### In Scope
 - Text queries in Hindi, English, and Hinglish
 - Single-turn advisory conversations
 - City-level weather-aware recommendations
 - 5 target crops and 4 advisory categories
 
-### ❌ Out of Scope (Phase 1)
+### Out of Scope (Phase 1)
 - Image-based disease detection
 - Voice input / speech-to-text
 - Exact chemical dosages or brand recommendations
