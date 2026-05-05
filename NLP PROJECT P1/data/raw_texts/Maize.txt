@@ -1,0 +1,2099 @@
+--- PAGE 2 ---
+iv
+
+--- PAGE 3 ---
+INTEGRATED PEST MANAGEMENT PACKAGE
+FOR
+MAIZE
+Sangit Kumar
+Pradyumn Kumar
+Jugal Kishor Bana
+M Shekhar
+S N Sushil
+A K Sinha
+Ram Asre
+K S Kapoor
+O P Sharma
+S Bhagat
+M Sehgal
+T Boopathi
+N Amaresan
+C Chattopadhyay
+K Satyagopal
+P Jeyakumar
+National Centre for Integrated Pest Management
+LBS Building, IARI Campus, New Delhi – 110 012
+Directorate of Plant Protection, National Institute of Plant Health
+Quarantine & Storage (DPPQ&S) Management (NIPHM)
+CGO Complex, NH IV, Faridabad DAC, Min of Agri., Rajendranagar,
+Haryana- 121001 Hyderabad- 500030
+
+--- PAGE 4 ---
+© 2014 Directorate of Plant Protection, Quarantine & Storage
+CGO Complex, NH IV, Faridabad- 121001
+Citation : Sangit Kumar, Pradyumn Kumar, Jugal Kishor Bana, M Shekhar, S N Sushil,
+A K Sinha, Ram Asre, K S Kapoor, O P Sharma, S Bhagat, M Sehgal, T Boopathi,
+N Amaresan, C Chattopadhyay, K Satyagopal and P Jeyakumar. 2014. Integrated Pest
+Management Package for Maize. Pp. 44.
+Cover picture : Healthy Cob
+Compiled by : Sangit Kumar1, Pradyumn Kumar1, Jugal Kishor Bana1, M Shekhar, S N Sushil,
+A K Sinha2, Ram Asre2, K S Kapoor2, O P Sharma, S Bhagat, M Sehgal, T Boopathi,
+N Amaresan, C C hattopadhyay, K Satyagopal3 and P Jeyakumar3.
+National Centre for Integrated Pest Management, LBS Building, IARI Campus,
+Pusa, New Delhi-110 012
+1 Directorate of Maize Research, New Delhi, India
+2 Directorate of Plant Protection, Quarantine & Storage, Faridabad- 121001
+3 National Institute of Plant Health Management, Rajendranagar, Hyderabad 500030
+Technical help : Kamlesh Kumar
+Published by : Director
+National Centre for Integrated Pest Management, LBS Building, IARI Campus
+New Delhi 110 012 on behalf of Directorate of Plant Protection, Quarantine &
+Storage, CGO Complex, NH IV, Faridabad Haryana- 121 001
+Year : 2014
+Copies : 500
+Printed by:
+M/s. Royal Offset Printers, A-89/1, Naraina Industrial Area, Phase-I, New Delhi-110028
+ii
+
+--- PAGE 5 ---
+iii
+
+--- PAGE 6 ---
+iv
+
+--- PAGE 7 ---
+PREFACE
+Pests are major biotic constraints to achieve self sufficiency in ensuring food security.
+Losses due to pest vary range 10-30% depending upon the genetic constituent of crop,
+its health and the governing environment. General national estimate of annual crop
+losses due to pest amounts to ` 260000 million per year. However, negligence of endemic
+areas can result in complete crop failures. In view of inefficacy of chemical pesticides and
+environmental problems thereof, Integrated Pest Management (IPM) has been accepted
+as a cardinal principle of Plant Protection in the overall Crop Protection Programme
+under the National Agricultural Policy of the Govt. of India. IPM being an eco-friendly
+approach, socially acceptable and economically viable has been widely accepted across
+the country. The IPM package encompasses various management strategies for pest and
+disease problems. Pest monitoring is also one of the important components of IPM to take
+proper decision to manage any pest problem. It can be done through Agro-Ecosystem
+Analysis (AESA), field scouting, light, pheromone, sticky/yellow pan traps. The economic
+threshold level (ETL) of important pests and diseases are also given in the package to
+activate appropriate control measures on standing crops.
+The existing package and practices was developed way back in 2001-02 by DPPQ & S,
+Faridabad catering the need of extension personals in extending IPM tactics to farmers.
+Though these were useful, there is a need to update them in view of changing climate and
+its impact on pests and their protection measures.
+A National Workshop on IPM for harmonization of Package of Practices was organized at
+the National Centre for Integrated Pest Management, New Delhi, during 25-26th Feb., 2013
+with a view to provide technical knowledge to the extension functionaries and farmers
+in the States. The IPM package has been developed with the technical inputs from the
+experts from the PI (AICRIP), Indian Council of Agricultural Research (NCIPM), State
+Agricultural Universities, and DPPQ & S, Faridabad.
+It will also be useful in reducing the pesticide residues in exportable agricultural
+commodities and would also help in the management of pests/diseases/weeds/nematodes,
+which may get inadvertently introduced in the country. These packages will be useful for
+the researchers, extension workers and farmers alike who are engaged in the agricultural
+practices.
+Editors
+v
+
+--- PAGE 8 ---
+vi
+
+--- PAGE 9 ---
+CONTENTS
+Title Page No.
+1. Introduction ...................................................................................................................................... 1
+2. Biotic Constraints ............................................................................................................................. 1
+2.1 Major Insect Pests of National Significance ................................................................. 1
+2.2 Major Insect Pests of Regional Significance ................................................................ 1
+2.3 Major Diseases of National Significance ....................................................................... 2
+2.4 Major Diseases of Regional Significance ....................................................................... 2
+2.5 Major Nematodes of National and Regional Significance ......................................... 2
+2.6 Major Weeds of National and Regional Significance ................................................. 2
+2.7 Major Vertebrate Pests of National and Regional Significance ................................. 2
+3. Integrated Pest Management Approach ........................................................................................ 2
+3.1 Monitoring ........................................................................................................................ 4
+3.1.1 Agro Ecosystem Analysis (AESA) Methodology .............................................. 5
+3.2 Management Practice for insect pests ........................................................................... 9
+3.2.1 Cultural Practices ................................................................................................... 9
+3.2.2 Genetic Management ............................................................................................. 9
+3.2.3 Mechanical Practices ............................................................................................. 9
+3.2.4 Biopesticides ........................................................................................................... 9
+3.2.5 Biological Control ................................................................................................. 9
+3.2.6 Chemical Control ................................................................................................. 15
+3.3 Management Practices for diseases ............................................................................... 15
+3.3.1 Cultural Practices ................................................................................................... 15
+3.3.2 Genetic Management.............................................................................................. 15
+3.3.3 Mechanical Practices .............................................................................................. 16
+3.3.4 Biological Control ................................................................................................... 16
+3.3.5 Chemical Control ................................................................................................... 16
+4. Weed Management Practices .......................................................................................................... 17
+5. Rodent Management Practices ....................................................................................................... 17
+6. Crop Stage wise Integrated Pest Management Practices ............................................................. 18
+vii
+
+--- PAGE 10 ---
+CONTENTS
+Annexure
+I List of recommended pesticides for maize ............................................................................. 21
+II Basic information about pesticides ......................................................................................... 22
+III General guideline for management of resistance .................................................................. 24
+IV Safety parameters for pesticides use ........................................................................................ 25
+V Basic precautions in pesticide usage ....................................................................................... 27
+VI Do’s and don’t in IPM ................................................................................................................ 30
+VII Operational, calibration and maintenance guidelines in brief ............................................ 31
+VIII Method for calculation of pesticides for application ............................................................ 33
+IX Symptoms of poisoning and the treatment of
+poisoning for different pesticides ............................................................................................ 35
+X Pesticides / formulations banned in India (As on 1st Jan, 2014) ......................................... 38
+XI Pesticides restricted for use in the Country (As on 1st Jan, 2014) ....................................... 40
+Plates
+I Insect Pests of Maize ................................................................................................................. 41
+II Diseases of Maize ...................................................................................................................... 42
+III Cyst Nematode of Maize .......................................................................................................... 44
+viii
+
+--- PAGE 11 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+1. INTRODUCTION
+Maize (Zea mays L.) occupies an important place in world agriculture. It is estimated that by the year
+2020, demand for maize in developing countries will surpass demand for both wheat and rice. Maize in
+India ranks fifth in total area and third in total production and productivity. This level of production has
+to be substantially raised to meet growing demand of maize for human food, animal and poultry feed, as
+well as industrial processing by the wet and dry millers to produce value added products. Maize can
+be successfully grown in rainy (kharif), winter (rabi) and summer spring (zaid) crop seasons. Because
+of its divergent types, it is grown over a wide range of climatic conditions, ranging from near sea-level to
+several thousand meters above sea-level (2,700 m msl). Maize can be grown in tropical, subtropical and
+temperate climates, however tropical and sub-tropical occupy a higher percentage of corn production. It
+can also be grown in all types of soils ranging from sandy to heavy clay. Deep heavy soils are considered
+more suitable in view of their better water holding capacity. Saline and alkaline soils should be avoided
+since these adversely affect crop growth and development. The requirement of fertilizers depends upon the
+status of the soil, previous cropping history and duration of the variety to be grown. However, a balanced
+application of 60-120 kg N, 40-60 kg P and 40 kg K is recommended for various ecosystems. A population
+of 65,000-70,000 plants/ha is optimum for realizing high maximum yield.
+Among the factors adversely affecting productivity, ubiquitous prevalence of diseases and insect pests
+in the pre harvest stage are prominent. The total economic loss of the crop in India due to insect pests and
+diseases has been estimated to be of the order of 13.2%. Since there is practically no possibility of increasing
+maize area, the productivity can only be raised by providing seed of improved cultivars, better agronomic
+practices and protection against diseases and pests. Hence, this document aimed to provide comprehensive
+integrated pest management practices to reduce crop losses caused by diseases and insect pests of maize.
+2. Biotic Constraints
+2.1 Major Insect Pests of National Significance
+1. Maize stem borer (Chilo partellus Swinhoe)
+2. Pink stem borer (Sesamia inferens Walker)
+3. Shoot fly (Atherigona spp.)
+2.2 Major Insect Pests of Regional Significance
+1. White grub (Holotrichia consanguinea Blanch.)
+2. Cut Worm (Agrotis ipsilon Hufnagal)
+3. Hairy caterpillar (Amsacta albistriga Walker)
+4. Aphid (Rhopalosiphum maidis Fitch.)
+5. Army worm (Mythimna separata Walker)
+6. Pyrilla (Pyrilla perpusilla Walker)
+7. Thrips (Anaphothrips sudanensis Trybom)
+8. Termites (Microtermes obesi Holmgren)
+9. Chafer beetle (Chiloloba acuta Wiedmann)
+1
+
+--- PAGE 12 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+2.3 Major Diseases of National Significance
+1. Turcicum leaf blight (TLB): Exserohilum turcicum (Pass) leon. & Sugs.
+2. Maydis leaf blight (MLB): Drechslera maydis Niskado Syn. H. Maydis
+3. Post flowering stalk rots
+i. Fusarium stalk rot: Fusarium moniliforme Sheld.
+ii. Charcoal rot: Macrophomina phaseolina (Goid) Tassi
+4. Banded leaf and sheath blight: Rhizoctonia solani f. sp. sasakii Exner
+5. Common rust: Puccinia sorghi Schw.
+2.4 Major Diseases of Regional Significance
+1. Polysora rust (Puccinia polysora Underw) in Karnataka and Coastal areas of A.P.
+2. Brown stripe downy mildew (Sclerophthora rayssiae var. zeae Payak and Renfro) in foothills
+of H. P. Uttarakhand and Punjab
+3. Sorghum downy mildew (Peronosclerospora sorghi Weston & Uppal Shaw.) in Karnataka
+and Tamil Nadu
+4. Rajasthan downy mildew (Peronosclerospora hetropogoni Siradhana et.al) in Rajasthan
+5. Post flowering stalk rot (PFSR) - Late wilt (Cephalosporium maydis Samara, Sabeti & Hingorani)
+in Andhra Pradesh and Rajasthan
+2.5 Major Nematodes of National and Regional Significance
+1. Cyst nematode (Heterodera zeae Koshy et al.,) in Himachal Pradesh, Rajasthan, Gujarat, Andhra
+Pradesh and Bihar
+2.6 Major Weeds of National and Regional Significance
+1. Dactyloctenium aegyptium (Willd.)
+2. Eleusine indica (L.) Gaertn.
+3. Celosia argentea L.
+4. Portulaca oleracea L.
+5. Digera arvensis Forsk.
+6. Euphorbia sp.
+2.7 Major Vertebrate Pests of National and Regional Significance
+1. Rodent
+2. Parrot
+3. Integrated Pest Management Approach
+There are over sixty seven (67) definitions of IPM, issued by governments, research organizations,
+NGOs, and universities (Bajwa and Kogan, 2002). Some assume that IPM will eliminate the use of crop
+protection products specially the chemical pesticides, which is most unlikely. Extreme views equating IPM
+with “pest free” farming will become increasingly marginalised and more balanced views will prevail. There
+is no reason not to support IPM as defined by the FAO International Code of Conduct on the Distribution
+and Use of Pesticides (Article 2): Integrated Pest Management (IPM) means a pest management system
+that, in the context of the associated environment and the population dynamics of the pest
+species, utilizes all suitable techniques and methods in as compatible a manner as possible and
+2
+
+--- PAGE 13 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+maintains the pest populations at levels below those causing economically unacceptable damage
+or loss (FAO,1967). Thus, IPM is the best combination of cultural, biological and chemical measures that
+provides the most cost effective, environmentally sound and socially acceptable method of managing
+diseases, insects, weeds and other pests.
+IPM is a knowledge intensive sustainable approach for managing pests by combining compatible cultural,
+biological, chemical, and physical tools in a way that minimizes economic, health, and environmental risks
+with the help of pest scouts. IPM relies heavily on knowledge of pests and crop interaction to choose the best
+combination of locally available pest management tools (Fig. 1). Therefore, IPM is not a single product that
+can be stored on shelves like pesticide, and it does not rely on single method to solve all our pest problems.
+Pests also co-evolve and adapt very quickly to single control tactics through natural selection, and that
+multiple methods used simultaneously, or an “integrated” approach, is the most effective for long-term,
+sustainable management programs.
+Fig. 1. Diagrammatic sketch of IPM systems.
+IPM is neither organic nor it rely solely on biological control to achieve the desired sustainable outcomes.
+It does often try to assist and augment the effectiveness of natural enemies by limiting the impact of pesticide
+on their populations and provide clean and safe niche. It seeks to conserve balance between the crop and the
+natural environment. The World Bank policy (OP 4.04 - Natural Habitats) also promotes the conservation
+of natural habitats, and enhancement of the environment for long-term sustainable development. In the IPM
+concept, use of pesticides involves a trade-off between pest control and the risks of adverse effects
+on non-target organisms, such as natural enemies, pollinators, wildlife, and plants, contamination of soil
+and water.
+3
+
+--- PAGE 14 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+3.1 Monitoring
+For sucking pests
+● For aphids, pyrilla
+Count and record the number of both nymphs and adults on five randomly selected leaves per plant.
+● For thrips
+Count and record the number of nymphs and adults of thrips present on five terminal leaves
+per plant (tapping method also can be used to count thrips).
+● For Chilo and Sesamia
+Total number of shoots and cobs damaged due to Chilo and Sesamia and number of larvae on
+individual plants should be counted and recorded.
+Surveillance through pheromone trap catches for and
+Pheromone traps for two insects viz., Chilo and Sesasia @ 2/fixed field have to be installed. Install the
+traps for each species separated by a distance of >75 feet in the vicinity of the selected fixed field. Fix the
+traps to the supporting pole at a height of one foot above the plant canopy. Change of lures should be made
+at 2-3 week interval (regular interval). During each week of surveillance, the number of moths/trap should
+be counted and entered.
+Procedure for observation
+Total number of moths of Chilo and Sesamia/trap/week should be recorded year round. The trapped
+moths should be destroyed and removed after each recording.
+Yellow pan water trap/sticky traps
+Set up yellow pan water trap/sticky traps 15 cm above the canopy for monitoring whitefly and blue sticky
+trap for thrips @ 4-5 traps/acre. Locally available empty tins can be painted yellow/ coated with grease/
+vaseline/castor oil on outer surface may also be used.
+Light traps
+Set up light traps 1 trap/acre 15 cm above the crop canopy for monitoring and mass trapping insects.
+Light traps with exit option for natural enemies of smaller size should be installed and operate around the
+dusk time (6 pm to 10 pm).
+Economic Threshold Levels (ETL)
+Pests Economic Threshold Levels (ETL)
+Armyworm One larva per plant
+White grub One grub/m2 area
+Nematodes One to two nematodes/g soil
+Downy mildew 10% incidence
+Leaf blight 10% incidence
+Stalk rot 10% incidence
+Rodent 15 live burrows/ha
+4
+
+--- PAGE 15 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+3.1.1 Agro Eco System Analysis (AESA)
+IPM has been evolving over the decades to address the deleterious impacts of synthetic chemical pesticides
+on environment ultimately affecting the interests of the farmers. In modern IPM (FAO, 2002) emphasis
+is given to Agro Eco System Analysis (AESA) where farmers take decisions based on larger range of field
+observations. The health of a plant is determined by its environment which includes physical factors (i.e.
+sun, rain, wind and soil nutrients) and biological factors (i.e. pests, diseases and weeds). All these factors can
+play a role in the balance which exists between herbivore insects and their natural enemies. Understanding
+the intricate interactions in an ecosystem can play a critical role in pest management.
+It is an approach, which can be gainfully employed by extension functionaries and farmers to analyse
+field situations with regard to pests, defenders, soil conditions, plant health, the influence of climatic factors
+and their interrelationship for growing healthy crop. Such a critical analysis of the field situations will help
+in taking appropriate decision on management practice. The basic components of AESA are
+1. Plant health at different stages.
+2. Built-in-compensation abilities of the plants.
+3. Pest and defender population dynamics.
+4. Soil conditions.
+5. Climatic factors.
+6. Farmers past experience.
+Principles of AESA based Integrated Pest Management (IPM)
+Grow a healthy crop
+● Select a variety resistant/tolerant to major pests
+● Treat the seed with recommended pesticides especially biopesticides
+● Select healthy seeds and seedlings
+● Follow proper spacing
+● Soil health improvement (mulching and green manuring)
+● Nutrient management especially organic manures and biofertilizers based on the soil test results
+i.e. nitrogen supplying microorganisms such as Azotobacter and
+● phosphorous supplying microorganism such as phosphate solubilizing microorganisms,
+● arbuscular mycorrhizal fungi and potash mobilizing microorganisms as well as liquid microbial
+inoculants should be used. If the dosage of nitrogenous fertilizers is too high the crop becomes
+too succulent and therefore susceptible to insects and diseases. If the dosage is too low, the crop
+growth is retarded. So, the farmers should apply an adequate for best results. The phosphatic
+fertilizers should not be applied each and every season as the residual phosphate of the previous
+season will be available for the current season also.
+● Proper irrigation
+● Crop rotation
+5
+
+--- PAGE 16 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+AESA Methodology
+Field observations on insect pests and diseases are to
+be initiated after 20 days of sowing. In each field select five
+spots randomly as shown in the figure (four in the corner, at
+least 5 feet inside the border and one in the centre). At each
+spot select four plants randomly for recording observations
+(Total 20 plants/field).
+Data recording
+Farmers should record data in a notebook and drawing on a chart
+● Keep records of what has happened
+● Help us making an analysis and draw conclusions
+Data to be recorded
+● Plant growth (weekly)
+♦ Length of plant
+♦ Number of dead seedlings
+♦ Number of wilted plants
+● Crop situation (e.g. for AESA)
+♦ Plant health: Observe the crop stage and deficiency symptoms etc
+♦ Pests, diseases, weeds: Count insect pests at different places on the plant, and identify any
+visible disease symptoms and severity. Observe weeds in the field and their intensity. For rats,
+count number of plants affected by rats.
+♦ Natural enemies: Count parasitoids and predators
+♦ Soil condition
+♦ Irrigation
+♦ Weather conditions
+● Input costs
+♦ Seeds
+♦ Fertilizer
+♦ Pesticides
+♦ Labour
+● Harvest
+♦ Yield (kg ha-1)
+♦ Price of produce (` /kg)
+6
+
+--- PAGE 17 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Important instructions while taking observations
+● While walking in the field, manually collect insects in plastic bags. Use a sweep net to collect
+additional insects. Collect plant parts with disease symptoms.
+● Find a shady place to sit as a group in a small circle for drawing and discussion.
+● If needed, kill the insects with some chloroform (if available) on a piece of cotton.
+● Each group will first identify the pests, defenders and diseases collected.
+● Each group will then analyze the field situation in detail and present their observations and
+analysis in a drawing (the AESA drawing as shown in MODEL AESA CHART.
+● Each drawing will show a plant representing the field situation. The weather condition,
+water level, disease symptoms, etc. will be shown in the drawing. Pest insects will be drawn on one
+side. Defenders (beneficial insects) will be drawn on another side.
+● Write the number next to each insect. Indicate the plant part where the pests and defenders
+were found. Try to show the interaction between pests and defenders.
+● Each group will discuss the situation and make a crop management recommendation.
+● The small groups then join each other and a member of each group will now present their
+analysis in front of all participants.
+● The facilitator will facilitate the discussion by asking guiding questions and makes sure
+that all participants (also shy or illiterate persons) are actively involved in this process.
+● Formulate a common conclusion. The whole group should support the decision on what field
+management is required in the AESA plot.
+● Make sure that the required act ivities (based on the decision) will be carried out.
+● Keep the drawing for comparison purpose in the following weeks.
+Pest: Defender ratio (P: D ratio)
+Identifying the number of pests and beneficial insects helps the farmers to make appropriate pest
+management decisions. Sweep net, visual counts etc. can be adopted to arrive at the numbers of pests and
+defenders. The P: D ratio can vary depending on the feeding potential of natural enemy as well as the type
+of pest. The P: D ratios for yellow stem borer are given below. The natural enemies of maize pests can
+be divided into 3 categories 1. parasitoids; 2. predators; and 3. pathogens.
+7
+
+--- PAGE 18 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Model AESA Chart
+Date: ..................................... Village: ..................................... Farmer: .....................................
+Soil conditions :
+Weather conditions :
+Diseases types and severity :
+Weeds types and intensity :
+Rodent damage (if any) :
+No. of insect pests :
+No. of natural enemies :
+P: D ratio :
+8
+
+--- PAGE 19 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+3.2. Management practices for insect pests
+3.2.1 Cultural Practices
+1. Deep summer ploughing followed by fallowing helps in exposing resting stage of pests.
+2. Inter-cropping with legume reduces borer incidence. Maize-Soybean/Maize-Cowpea/ Maize-
+Green gram are some of the good examples.
+3. Use of well decomposed farm yard manure (FYM) reduces termite attack.
+4. Plant spacing 75 cm x 18 cm in Kharif and 60 cm x 18 cm in Rabi is recommended.
+5. Balanced use of fertilizers (NPK 120:60:40) kg/ha and supplement of micronutrient.
+6. Proper water management practices to avoid foot rot.
+3.2.2 Genetic Management
+Use certified seeds of recommended verities having built-in mechanisms for resistance of local pest
+problems as given below:
+Insect resistant / tolerant varieties
+Insect Resistant/tolerant varieties
+Maize Stem Borer (Chilo partellus HQPM 1, DHM 117, HM4, HM5, Vivek hybrid 5, HMM 1, PEHM 1,
+Swinhoe/ Sesamia inferens Walker) Pusa Composite 3, Pusa Composite 4, Amar, Azad Kamal
+3.2.3 Mechanical Practices
+1. Removal of dead hearts will help to reduce second generation infestation.
+2. Use of bird scarer prevents seed damage.
+3. Manual collection and destruction of white grub and chaffer beetle during adult emergence
+period reduces the pest population.
+3.2.4 Biopesticides
+1. Soil application of neem cake for control of nematode and chaffer beetle
+3.2.5 Biological control
+1. Conservation of naturally occurring biocontrol agents such as Trichogramma chilonis Ishii., Cotesia
+flavipes Cameron, Carabids, Coccinellids, Chrysoperla, spiders and wasps, etc. and by reducing
+chemical pesticides.
+2. Release of Trichogramma chilonis @ 1,60,000 /ha. on 7 and 15 days old crop and subsequently if
+required.
+9
+
+--- PAGE 20 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Description of parasitoids and predators in maize ecosystem
+S.No Natural enemy Pest Stage attacked
+A. Parasitoids
+1 Trichogramma chilonis Chilo partellus, Plutella xylostella, egg
+2 T. dendrolimi tissue borer egg
+3 T. evanescens tissue borer egg
+4 T. mwanzai Helicoverpa armigera egg
+5 Trichogrammatoidea armigera Helicoverpa armigera egg
+6 Cotesia flavipes Stem borer larva
+7 Bracon chinensis Stem borer larva
+8 Xanthopimpla punctata Stem borer Pupa
+9 Tetrastichus ayyari Stem borer Pupa
+B. Predators
+10 Cryptolaemus montrouzieri Mealy bugs Adult
+11 Brumoides suturalis Aphids and whiteflies Adult
+12 Coccinella septempunctata Aphids Adult
+13 Adonia variegate Aphids Adult
+14 Cheilomenes sexmaculata Aphids Adult
+15 Oenopia luteopustulata Aphids Adult
+16 Leis dimidiate Aphids Adult
+17 Coelophora sexareata Aphids Adult
+18 Chllocorus bijugus Aphids Adult
+19 Leis decimaculata Aphids Adult
+20 Blaptostethus pallescens Aphids Adult
+21 Reduviolus sp. Calocoris angustatus Nymph, adult
+22 Lygaeid bug Calocoris angustatus Nymph, adult
+23 Geocoris tricolor Calocoris angustatus Nymph, adult
+24 Eocanthecona furcellata leaf worm, spotted bollworm American Larva
+bollworm
+25 Harpactor costalis Red cotton bug Nymph, adult
+Egg parasitoid
+T. chilonis parasitizes eggs of the Lepidopteran pests such as stem borer. Adults have small body
+with short antennae and red eyes. Wings with hairs along the margin, 3-segmented tarsi. Each female
+may lay 40 eggs.
+Larval and pupal parasitoids
+C. flavipes parasitizes the larval stage of Lepidopteran pests such as stem borer. Black small wasps but
+stout with clear wings and short antennae. Base of the hind leg is brown yellow to red. Female lays 1-20
+eggs in each host larva. Immature parasites feed inside the host. Parasite larvae emerge from sides of the
+dead host and develop white overlapping cocoons near or below the host.
+10
+
+--- PAGE 21 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Host: Sturmiopsis parasitica is a larval and pupal parasitoid. It parasitizes maize stem borers and
+other Lepidopterans such as Eldana saccharina, Busseola fusca, Sesamia sp., and Chilo partellus. The
+highest rates of parasitism are 15% of B. fusca and C. partellus, respectively.
+Larval period is 12–14 days, prepupal period is 12 h, and the pupal period is 12–19 days. Females
+produce 500–900 maggots after a gestation period of 18–19 days.
+Campoletis chlorideae is an important early larval endoparasitoid of many noctuid species, and has
+been widely reported as a potential biological control agent for H. armigera. It completes 8–10 generations
+per year. Campoletis chlorideae oviposits in early instars of H. armigera, but prefers second and third
+instars. On an average C. chlorideae parasitizes 23.7% early instar larvae of H. armigera.
+The life-cycle is completed in 18–20 days at 30°C, and up to several hundred adults may emerge from
+a single host pupa, the most suitable pupae being 2–3 days old at the time of oviposition. Longevity is
+improved when sucrose is provided as food. Host pupae outside the stem are parasitized. Pupae formed
+inside cocoons are not attacked.
+Predators
+Cryptolaemus montrouzieri is a small (about 3-4 mm long), dark brown lady beetle with a tan to orange head
+and posterior. The larvae grow up to 1.3 cm in length and have woolly appendages of wax (their true legs are
+barely visible underneath) which makes them resemble mealy bugs, although they are about twice as large as
+the adult female citrus mealybug. C. montrouzieri eggs are yellow. C. montrouzieri adult eating mealybugs.
+Host: preying on larvae of Lepidoptera; the female lays eggs ranging from 70 to 100; the total life
+cycle is 25 days. The total predatory period from the second nymphal instar to death of adult is 45.23
+days. Adult predatory capacity is higher than the nymphal stages. The adults and the nymphs (except the
+first instar nymphs) are predaceous, sucking the body fluids of the larval prey.
+Feeding/egg laying potential of different parasitoids/predators
+Predators/ Parasitoids Feeding potential/ Egg laying capacity
+Lady bird beetle Predatory rate of adult coccinellid on aphids is 50 aphids per day
+Green lacewing Each larva can consume 100 aphids, 329 pupa of whitefly and 288 nymphs of jassids.
+Hover fly 1st instar larva can consume 15-19 aphids/day
+2nd instar larva can consume 45-52 aphids/day
+3rd instar larva can consume 80-90 aphids/day
+In total life cycle they can consume approx. 400 aphids.
+Spider 5 big larvae/day
+Predatory mite Predatory rate of adult is 20-35 phytophagous mites/female/day
+Bracon hebetor Egg laying capacity is 100-200 eggs/female. 1-8 eggs/larva.
+Trichogramma sp Egg laying capacity is 20-200 eggs/female
+11
+
+--- PAGE 22 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Some of Good Insectory Plants
+Cosmos Sunflower
+Okra Hibiscus
+Marigold Fennel
+Carrot Coriander
+Chrysanthemum Mustard
+12
+
+--- PAGE 23 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Radish Fagopyrum sp.
+Ageratum sp. Tridax
+Alfalfa
+Good insectary plants belonging to Compositae, Malvaceae, Umbelliferae, Brassicae and Asteraceae etc families.
+Flowering plants that attract natural enemies/repel pests
+Flowering plants that attract natural
+Insect Natural enemies
+enemies/ repel pests
+Maize stem Parasitoids: Trichogramma • Attractant plants: Carrot family, sunflower
+borer chilonis (egg), Cotesia flavipes (larval) family, buck wheat, alfalfa, corn,
+Predators: Chrysoperla carnea, coccinellids, shrubs, okra, Hibiscus (Malvaceae family)
+king crow, common mynah, wasp, dragonfly, (minute pirate bug and lacewing)
+spider, robber fly, reduviid bug, preying • Nectar rich plants with small flowers
+mantids, fire ants, big eyed bugs (Geocoris sp), i.e. anise, caraway, dill, parsely, mustard
+pentatomid bug (Eocanthecona furcellata), sunflower, buck wheat and cowpea (wasp)
+earwigs, ground beetles, rove beetles etc.
+Ovomermis albicans, a nematode
+13
+
+--- PAGE 24 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Flowering plants that attract natural
+Insect Natural enemies
+enemies/ repel pests
+Shootfly Parasitoids: Trichogramma • Attractant plants: Carrot family, sunflower
+chilonis (egg), Trichogrammatoidea simmondsi family, buck wheat, alfalfa, corn, shrubs
+(egg), Neotrichoporoides nyemitawus (larva) (minute pirate bug and lacewing)
+Predators: Chrysoperla carnea, coccinellids, • Nectar rich plants with small flowers i.e
+king crow, common mynah, wasp, dragonfly, anise, caraway, dill, parsely, mustard,
+spider, robber fly, reduviid bug, preying sunflower, buck wheat and cowpea (wasp)
+mantids, fire ants, big eyed bugs (Geocoris sp),
+pentatomid bug (Eocanthecona furcellata),
+earwigs, ground beetles, rove beetles etc.
+White grub Parasitoids: Tiphia rufo- femorata (grub) etc. • Attractant plants: Carrot family, sunflower
+Predators: Spider, robber fly, preying mantids, family, buck wheat, alfalfa, corn, shrubs
+fire ants, big eyed bugs (Geocoris sp), crock (minute pirate bug and lacewing)
+beetle (Autocrates aenens), Indian mynah, • Nectar rich plants with small flowers i.e.
+jungle crow etc. anise, caraway, dill, parsely, mustard,
+sunflower, buck wheat and cowpea (wasp)
+Pyrilla Parasitoids: Epiricania melanoleuca • Attractant plants: Carrot family, sunflower
+Predators: Anthocorid bugs/pirate bugs (Orius family, buck wheat, alfalfa, corn, shrubs
+spp.), mirid bugs, syrphid/hover flies, green (minute pirate bug and lacewing)
+lacewings (Mallada basalis and Chrysoperla • Nectar rich plants with small flowers
+carnea), predatory coccinellids (Stethorus i.e. anise, caraway, dill, parsely, mustar,
+punctillum), sunflower, buck wheat and cowpea (wasp)
+staphylinid beetle (Oligota spp.), predatory
+cecidomyiid fly
+(Aphidoletes aphidimyza) and
+predatory gall midge, (Feltiella minuta),
+earwigs, ground beetles, rove beetles, spiders,
+wasps etc.
+Aphid Parasitoids: Aphidius colemani • Attractant plants Carrot family, sunflower
+(adults and nymphs), Diaeretiella spp. (adults family, marigold, buckwheat, spearmint
+and nymphs), Aphelinus spp. (adults and (syrphid fly, lacewing, minute pirate bug,
+nymphs) etc. damsel bug and lady bird beetle)
+Predators: Anthocorid bugs/pirate bugs (Orius • Cosmos (praying mantis).
+spp.), mirid bugs, syrphid/hover flies, green • Strips of rye, grains, cover crops and mulch
+lacewings (Mallada basalis and Chrysoperla beds (rove beetle)
+carnea), predatory coccinellids (Stethorus • Mustard, sweet clove, dill (aphid midge,
+punctillum), Aphidoletes aphidimyza)
+staphylinid beetle (Oligota spp.), predatory • Nectar rich plants with small flowers i.e.
+cecidomyiid fly (Aphidoletes aphidimyza) anise, caraway, dill, parsely, mustard (aphid
+and predatory gall midge, (Feltiella minuta), parasitoid and braconid wasp).
+earwigs, ground • Sunflower, buckwheat and cowpea (braconid
+beetles, rove beetles, spiders, wasps etc. wasp)
+Thrips Predatory mite (Amblyseius swirskii), • Attractant plant: French bean (predatory
+predatory thrips (Aeolothirps spp.), insidious thrips)
+flower bugs (Orius insidiosus) etc.
+14
+
+--- PAGE 25 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+3.2.6 Chemical control
+Need based and judicious application of pesticides is an important components of IPM.
+1. Granular application of Carbofuran 3% CG @33.3kg/ha in whorls of infested plants to control
+stem borer, shoot fly and thrips
+2. Spray of Carbaryl 85% WP @ 1764 g/l against borer at 15-18 days after germination
+3. Spray Monocrotophos 36% SL @ 625 ml/ha or Dimethoate 30% EC @ 1155 ml/ha or
+Oxydemeton – methyl 25% EC @ 1000 ml/ha or Phorate 10% CG @ 30 Kg/ha for the management
+of shoot fly
+3.3 Management Practices for diseases
+3.3.1 Cultural Practices
+1. Select field with good drainage
+2. Sanitation and removal of previous crop debris/wheat straw
+3. Deep ploughing 2 to 3 times at 10 to 15 days interval to destroy crop debris & weeds
+4. Proper seed bed preparation, planting seed in warm, fairly moist soil (above 12.8°C)
+5. Use certified seeds and eliminate light weight, chaffy, injured seeds
+6. Adoption of crop rotation
+7. Use balanced soil fertility, avoid high level of N and low level of K
+8. Avoidance of moisture stress at the time of flowering to grain filling stage
+3.3.2 Genetic Management
+1. Use certified seeds of recommended varieties having built-in mechanisms for resistance of local
+pest problems
+Disease resistant / tolerant varieties
+Disease Resistant/tolerant varieties
+Turcicum Leaf Blight (Exserohilum PEMH-5, VIVEK 21, VIVEK 23, VIVEK 25, PRATAP KANCHAN 2,
+turcicum (Pass) Leon. & Sugs.) NITHYASHREE for Karnataka & Andhra regions
+Maydis Leaf Blight ( Drechslera HM 10, PAU 352, MALVIYA HYBRID MAKKA 2, PEMH 1, HQPM
+maydis (Niskado & Miyake) Syn. 7, HQPM 5, HQPM1, SHAKTIMAN 3, SHAKTIMAN 4, PEMH 5,
+H. Maydis) HQPM4 and HSC 1
+Common rust (Puccinia sorghi Schw.) BULAND, SHEETAL, HHM 1, HHM 2, HQPM 1 and NITHYASHREE
+Polysora Rust (Puccinia polysora NITYASHREE for A.P. and Karnataka
+Underw.)
+Brown Stripe Downy Mildew PAU 352, PRATAP MAKKA 3, GUJARAT MAKKA 4, SHALIMAR
+(Sclerophthora rayssiae var. zeae Payak KG 1, SHALIMAR KG 2, PEMH 5, BIO 9636, NECH – X 1280
+and Renfro.)
+Sorghum Downy Mildew DMH 1, NAC 6002, COH (M) 4, COH (M) 5, NITYASHREE
+(Peronosclerospora sorghi
+(Weston & Uppal) Shaw)
+15
+
+--- PAGE 26 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Disease Resistant/tolerant varieties
+Brown Spot (Physoderma JH 10655, FH 3113
+maydis Miyake)
+Banded Leaf and Sheath Blight PRATAP KANCHAN 2, PRATAP MAKKA 3, PRATAP MAKKA 5,
+(Rhizoctonia solani f. sp. sasakii SHAKTIMAN 1 and SHAKTIMAN 3
+Exner)
+Pre-flowering Stalk Rots or Pythium PEMH 1, X 1280 and HQPM 4
+Stalk Rot (Pythium aphanidermatum
+(Eds) Fitz)
+Bacterial Stalk Rot (Erwinia PAU 352, PEMH 5, DKI 9202, DKI 9304
+chrysanthemi p.v. zeae (Sabet)
+Victoria, Arboleda & Munoz.)
+Post – flowering Stalk Rot PEMH 1, PEMH 2, PRATAP KANCHAN 2,PRATAP MAKKA 3,
+( Fusarium moniliforme Sheld.) PRATAP MAKKA 5, SHEETAL, JH 6805, X 1280
+Charcoal Rot (Macrophomina JHMH 1701, JH 6805 and BIO 9639
+phaseolina (Goid) Tassi)
+Cyst nematode (Heterodera zeae AGET-71
+Koshy et al.,)
+3.3.3 Mechanical Practices
+1. Stripping of 2 lower leaves along with leaf sheath
+2. Rogue and destroy infected plants & alternate host
+3. Use bird scarer to prevent seed damage
+3.3.4 Biological control
+1. Add Trichoderma harzianum formulation 2.0% WP in furrows at the time of sowing prior
+mixing with FYM @ 10 g/kg FYM & incubated for 10 days in moist condition for Charcoal rot
+(Post flowering stalk rot)
+2. Seed treatment with Trichoderma harzianum 2.0% WP @ 20 g/kg of seeds for control of Rhizoctonia
+solani f. sp. sasakii (Banded leaf & sheath blight)
+3. Combined application of mustard & tobacco dust @ 2.5q/ha (ETL – 2 cyst/g of soil) for cyst nematode
+4. Application of Trichogramma chilonis @ 1,60,000/ha. on 7 and 15 days old crop onwards at
+weekly interval for various pathogens.
+3.3.5 Chemical control
+Need based and judicious application of fungicides are most important component of integrated pest
+management.
+1. Seed treatment with Thiram 75% WS @ 25 to 30 g/kg seed.
+2. Seed treatment with fungicide Metalaxyl-M 31.8% ES @ 2.4 ml/kg of seed in the endemic
+areas of downy mildews.
+3. Foliar Spray at first appearance of leaf blight with Mancozeb 75% WP @ 1.5 to 2 kg/l of water
+followed by 2 to 4 applications at 10 days interval if needed.
+16
+
+--- PAGE 27 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+4. Spray of Mancozeb 75% WP @ 1.5 to 2 kg/l of water or Zineb 75% WP @ 1.5-2 kg/ha at first
+appearance of pustule of Polysora rust or Common rust and three sprays of fungicide at 15 days
+interval are recommended if needed.
+5. Foliar spray of Mancozeb 75% WP @ 1.5 to 2 kg/l at very first appearance of symptoms of downy
+mildews
+6. Soil drenching of bleaching powder containing 33% chlorine @ 10 kg/ha as at pre- flowering
+stage if symptoms of bacterial rot appears (Pre flowering)
+4. Weed Management Practices
+1. Summer ploughing for destroying stubles and perennial weeds.
+2. Timely sowing of crop to minimise crop weed competition.
+3. Proper spacing to facilitate interweeding operation.
+4. Two manual weeding 2-3 & 6 weeks after sowing.
+5. Pre-emergence application of Atrazine 50% WP @ 1-2 kg/ha or Alachlor 50% EC @ 5 l/ha or 2,4-D
+Ethyl Ester 38 % EC @ 2.65 l/ha or Paraquat dichloride 24% SL @ 0.8-2 l/ha or Diuron 80% WP
+@ 1 kg/ha followed by one manual weeding for controlling grassy and broad leaved weeds.
+5. Rodent Management Practices
+Lesser bandicoot: Bandicota bengalensis (Gray) (throughout India)
+Field mouse: Mus booduga (Gray) (throughout India)
+Damage
+● At vegetative stage, plant stem (cane) may damaged by rodents due to its sweet juice or mucilage
+secretions and smooth structures
+● Rodent problem appears generally at milky stage and seed maturity stage
+● Mice and rats may make nest or reside on plant with help of corn silk (horborage)
+Management practices
+● Plough the fields to demolish the rodent habitat and maintain weed free fields to reduce alternate
+source of food and habitat
+● Practice burrow smoking using natural smoking materials in burrow fumigator for 2-3 min. for
+each burrow
+● Application of 0.005% bromadiolone in ready to use form (wax blocks) or loose bait in packets
+near rodent burrows
+● Apply 2% Zinc phosphide poison baits when the rodent infestation is very high. Practice pre-baiting
+in case of ZNP poison baiting. Don’t apply ZNP poisons more than one time in a crop season as
+rodents develop bait shyness to this poison.
+17
+
+--- PAGE 28 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+6. Crop Stage wise Integrated Pest Management Practices
+Stage Name of Pests/Pathogens Practices
+pests
+Pre sowing Resting stage of Many pathogens are 1. Adoption of crop rotation
+insect, fungi, involved like species of 2. Clean plow down of crop debris
+mycelia, Fusarium, Rhizoctonia, 3. Destruction of crop residue
+conidia, Penicillium, Aspergillus, Pythium, 4. Selection of tolerant varieties
+thick walled Acremonium, Cephalosporium, 5. Collection and destruction of white grub
+sporangia & Helminthosporium, stages
+other resting white grub etc. 6. Deep summer ploughing followed by
+spores fallowing
+Seed & Seed & A variety of pathogens 1. Eliminate light weight, chaffy,
+Seedling Seedling are associated like - Pythium, injured seeds
+blight Fusarium, Acremonium, 2. Use certified seeds
+Penicillum, Rhizoctonia, 3. Proper seed bed preparation, planting seed
+Macrophomina, Sclerotium etc. in warm, fairly moist soil (above 12.8°C)
+4. Treat seed with Thiram 75% WS @ 25-30
+g/kg seed
+Vegetative Stem borers, A variety of pathogens 1. Removal and destruction of dead hearts
+& foliar Aphids, Thrips, are a ssociated like – 2. Release of Trichogramma chilonis @
+pest and Termites, Helminthosporium, Puccinia, 1,60,000/ha. on 7 and 15 days old crop
+diseases Turcicum leaf Curvularia & Physoderma etc. onwards at weekly interval
+blight (TLB), 3. Granular application of Carbofuran 3%
+Maydis leaf CG on infested plant only for borer,
+blight (MLB), Shoot fly and Thrips on 10-15 days after
+Common rust, germination
+Polysora rust, 4.. Spray Carbaryl 85 % WP @ 1764
+Brown spot, g/l against borer at 15-18 days after
+Curvularia leaf germination
+spot, etc. 5. Ter followed by 2 to 4 applications at
+10 days interval if needed
+6. Resistant varieties/hybrids (PEMH–5,
+Vivek 21, Vivek 23, Vivek 25, Nithyashree)
+for Karnataka & Andhra regions
+Banded leaf Rhizoctonia solani f. sp. 1. Stripping of 2 lower leaves along with
+& sasakii Exner leaf sheath
+sheath blight 2. Seed treatment with Trichoderma
+harzianum 2.0% WP @ 20 g/kg of seeds
+Common Puccinia sp. 1. Spray of Mancozeb 75% WP @ 1.5 to 2
+rust, kg/l of water at first appearance of pustule
+Polysora rust 2. Three sprays of fungicide at 15 days
+interval are recommended if needed
+18
+
+--- PAGE 29 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Stage Name of Pests/Pathogens Practices
+pests
+Downy mildews
+Brown stripe Sclerophthora rayssiae 1. Planting before rainy season begins.
+downy mildew var. zeae Payak and 2. Resistant varieties PEMH 5, Bio 9636,
+Renfro NECH- X 1280 etc.
+3. Seed treatment with fungicide Metalaxyl
+35% WS @ 0.75 to 1.0/100 kg of
+seed in the endemic areas
+Sorghum Peronosclerospora 1. Avoid maize-sorghum crop rotation in
+downy mildew sorghi Weston & Uppal field and sowing of maize adjacent to a
+Shaw. field of sorghum to avoid the spread of
+secondary infection
+2. Resistant varieties – DMH 1, NAC 6002,
+COH (M) 4, COH (M) 5, Nithyashree
+3. Seed treatment with fungicide Metalaxyl
+35% WS @ 0.75 to 1.0/100 kg of seed in
+the endemic areas
+Rajasthan Peronosclerospora 1. Rogue and destroy infected plants &
+downy mildew hetropogoni Siradhana alternate host (Hetropogon grass)
+et.al 2. Resistant varieties PEMH 5, Bio 9636,
+NECH- X 1280, etc.
+3. Seed treatment with fungicide Metalaxyl
+35% WS @ 0.75 to 1.0/100 kg of seed in
+the endemic areas
+Stalk Rots
+Pre stalk Pythium stalk Pythium aphanidermatum (Eds) 1. Plant population should not to exceed
+rots rot Fitz. 50,000 ha-1
+2. Good field drainage
+3. Removal of previous crop debris/wheat
+straw
+4. Seed treatment with fungicide Metalaxyl-M
+31.8% ES @ 2.4 ml/kg of seed
+Bacterial stalk Erwinia chrysanthemi 1. Avoidance of water logging
+rot p.v. zeae (Sabet) Victoria, 2. Field should have proper drainage
+Arboleda & Munoz. 3. Planting of the crop on ridges rather than
+flat soil
+4. Avoid use of sewage water for
+irrigation
+5. Soil drenching of bleaching powder
+containing 33% chlorine @ 10 kg/ha as at
+pre-flowering stage
+Post Fusaium stalk Fusarium moniliforme 1. Sanitation and removal of previous crop
+flowering rot Sheld. debris
+stalk rot 2. Lower plant population
+3. Balanced soil fertility, avoid high level
+of N and low level of K
+4. Use crop rotation with non host crop
+like soybean
+19
+
+--- PAGE 30 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Stage Name of Pests/Pathogens Practices
+pests
+Charcoal rot Macrophomina 1. Sanitation and removal of previous crop
+phaseolina (Goid) Tassi. debris
+2. Deep ploughing
+3. Avoiding water stress at flowering time
+reduces disease incidence
+4. Balanced soil fertility, avoid high level
+of N and low level of K
+5. Add Trichoderma harzianum
+formulation 2.0% WP in furrows at the
+time of sowing prior mixing with FYM
+@ 10 g/kg FYM & incubated for10 days in
+moist condition for Charcoal rot
+Late wilt Cephalosporium 1. Avoidance of moisture stress and
+maydis Samara, Sabeti & balanced potash application reduce the
+Hingorani incidence of the disease
+2. Seed from infected areas should not be
+planted
+3. Rotation with other crops
+Cyst Heterodera zeae Koshy 1. Deep summer ploughing 2-3 times at the
+nematode et al. interval of 10 to 15 days between April
+and May and summer fallowing with
+destruction of weeds
+2. Use of non-cereal crops like vegetables,
+oilseeds and pulses etc., (When there are 3
+cysts/g of soil)
+3. Use of moderately resistant varieties like
+Ageti-71
+4. Organic amendments like combined
+application of mustard cake and tobacco
+dust @ 2.5 q ha-1
+5. Soil application of Carbofuran 3% CG @
+2.0 kg a.i ha-1 (4 cysts/g of soil)
+6. Apply Neem cake @ 50 kg/ha.
+20
+
+--- PAGE 31 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-I
+List of recommended pesticides for maize
+Herbicides Alachlor 50% EC
+Alachlor 10% GR
+Atrazine 50% WP
+2,4-D Dimethyl Amine salt 58% SL
+2,4-D Sodium salt (having 2,4-D acid 80 % w/w)
+2,4-D Ethyl Ester 38 % EC (having 2,4-D acid 34 % w/w)
+Diuron 80% WP
+Paraquat dichloride 24% SL
+Insecticides Carbaryl 4% G.R.
+Carbaryl 50% WP
+Carbaryl 85% WP
+Carbofuran 3% CG
+Dimethoate 30% EC
+Endosulfan 35%EC
+Endosulfan 4%DP
+Monocrotophos 36% SL
+Oxydemeton-Methyl 25%EC
+Phorate 10%CG
+Fungicides Mancozeb 75% WP
+Metalaxyl 35% WS
+Metalaxyl-M 31.8% ES
+Thiram 40 FS
+Thiram 75% WS
+Zineb 75% WP
+Biopesticides Trichoderma harzianum 2.0% WP
+Source: CIBRC, Faridabad, India (As on 15-10-2013)
+21
+
+--- PAGE 32 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-II
+Basic information about pesticides
+A. Commonly available formulations of pesticides for agricultural use
+Class Type Abbreviation Description
+Dry Dust D • Ready to use, off shelf available
+• Low percentage of active ingredients,
+• Very fine dry inert carrier made from talc, chalk, clay, or ash
+• Prone to high level of pesticide drift
+Granule G • Granule particles are larger and heavier
+• Used for soil treatment and broadcasting to manage
+nematodes, weeds and insect pests
+Wettable WP • Finely grounded power
+Powder W • Mixed with water for spray application
+Micro M • Particles of active ingredients (liquid or dry) surrounded by
+encapsulated a plastic coating
+Liquid Emulsifiable EC • Liquid active ingredients, dissolved in petroleum based
+concentrate solvents
+• Easily absorbed through skin
+Concentrate CLC • Diluted with a liquid solvent before being applied
+solution
+ULV • Very high percentage of active ingredient
+• Used before dilution or diluted with small quantities of
+solvent
+F • Finely grounded solid active ingredients suspended in the
+liquid with inert materials
+L
+Fumigants Pellets liquids • Solid or liquid that releases/vaporized into toxic gasses
+B. Pesticides and their Mode of Action
+Type of pesticide Mode of action How it works
+Insecticides and nematicides Contact Act through cuticle
+Ingestion Act upon digestive track
+Systemic Absorbed and translocated to affected portions
+Fumigants Penetrates as a into cryptic parts
+Herbicide Contact Act through cuticle and translocation
+Systemic Absorbed through soil and translocated to different
+parts
+Fungicide Superficial protectants Contact pathogen reproductive propagules
+Systemic Absorbed through roots from soil, leaf and
+translocated to different parts
+22
+
+--- PAGE 33 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+C. Mechanisms of Actions of Major Pesticides
+Type of pesticide Target tissue or organ Mechanism
+Insecticide Central nervous Interfere with electron system of nervous system
+Inhibit acetyl cholinesterase the enzyme responsible for
+the regulating biological activity
+Cuticle Inhibit growth and prevent cuticle formulations
+Endocrine system Disrupts hormonal metabolic system
+Herbicide Seed Disrupts protein synthesis and inhibits germination
+Leaf, stem, etc. Prevent photosynthesis
+Leaf, stem, root, etc. Interferes with the mitosis process
+Leaf, stem, root, etc. Affects cell respiration and ATP synthesis
+Fungicide Seed, leaf, stem, etc. Inhibits liquid synthesis affecting cell wall and
+membrane
+Root Inhibits synthesis of essential ribosomal proteins
+Inhibits mitosis, osmoregulation and mitochondrial
+respiration
+23
+
+--- PAGE 34 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-III
+General Guidelines for Management of Resistance
+The general guidelines if adopted can prevent development of resistance by various pests in most of the
+agricultural situations. The general approaches to avoid them are as follows:
+Insecticides
+● Maintain good plant health,
+● Delay the spray of insecticide as far as possible.
+● Monitor populations and use economic thresholds
+● Use all available tactics for management of a particular arthropod (insect or mite)
+● Limit selection pressure throughout the season and remember spraying for one pest may influences
+another
+● Limit use of one chemical molecule at a time and rotate chemical molecule and/or modes of action, and
+● Use appropriate rates
+Fungicides
+● Avoid growing large areas of highly susceptible varieties in endemic areas. Resistant varieties should
+be used to reduce reliance on chemical pesticides.
+● Make full use of non-fungicidal control measures e.g., dispose of crop debris and control collateral
+and alternate host, which harbor disease.
+● Monitor crops regularly for disease and treat before the infection becomes established.
+● Use fungicides only in the unavoidable situations where the risk of disease warrants treatment. Make
+full use of effective fungicides with different modes of action as alternate sprays. Mixtures of eradicant
+fungicides with protectants materials offer the most flexibility as well as reducing resistance risk.
+● While formulating spray programmes, take into account any earlier use of fungicides groups as
+seed treatment.
+● Do not exceed the maximum recommended numbers of applications to each crop for any particular
+fungicide group. Avoid repeated applications of very low doses.
+24
+
+--- PAGE 35 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-IV
+SAFETY PARAMETERS IN PESTICIDES USAGE
+Safety parameters interalia classification of toxicity as per Insecticides Rules, 1971, WHO classification
+of hazards, colour of toxicity triangle, First aid measures, symptoms of poisoning and treatment of poisoning,
+the extension functionaries of the State Department of Agriculture have to make use of this information as
+under:-
+(i) Basic precautions which are required to be taken as per classification of toxicity as well as hazard
+criteria by WHO may be seen as per Annexure – IX.
+(ii) The extension functionaries are to educate the farmers on safety use of pesticides with the help of
+colour toxicity triangle as the farming community can follow the colour and corresponding safety
+precautions.
+(iii) The symptoms of poisoning must be known to the extension functionaries to enable them to extend
+first aid measures to affected persons to the extent possible.
+(iv) Basically, the information on first aid measures and treatment of poisoning is required to be passed
+on by the extension functionaries to the doctors at Primary Health Centres as well as to Private
+Doctors in the vicinity of spraying of pesticides.
+(v) Extension functionaries must ensure that names of common pesticides during plant protection
+measures along with a copy of the leaflet which is an integral part of a pesticide container must be
+made available to the doctors in the vicinity of plant protection operations.
+(vi) Extension functionaries are to request the doctors to intervene in procurement of antidotes for different
+pesticides as cited under “Treatment of poisoning”.
+Protocol for Pesticide application techniques, equipments and nozzle specifications
+Category A: Stationary, crawling pest/ disease
+Vegetative stage
+1. For crawling and soil Insecticides and fungicides • Lever operated knapsack sprayer
+borne pests • (Droplets of big size)
+2. For small sucking leaf • Hollow cone nozzle @ 35 to 40 psi
+borne pests • Lever operating speed = 15 to 20 strokes/min
+or
+• Motorized knapsack sprayer or
+• mist blower (Droplets of small size)
+• Air blast nozzle
+rd
+• Operating speed: 2/3 throttle
+Reproductive stage Insecticides and fungicides • Lev er operated knapsack sprayer (Droplets of
+big size)
+• Hollow cone nozzle @ 35 to 40 psi
+• Lever operating speed = 15 to 20 strokes/min
+25
+
+--- PAGE 36 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Category B: Field Flying pest/airborne pest
+Vegetative stage Insecticides and fungicides • Motorized knapsack sprayer or mist blower
+• (Droplets of small size)
+• Air blast nozzle
+rd
+• Operating speed: 2/3 throttle
+or
+• Battery operated low volume sprayer (Droplets
+of small size) spinning disc nozzle
+Reproductive stage
+(Field Pests)
+Category C: Weeds
+Post-emergence application Weedicide • Lever operated knapsack sprayer (Droplets of
+big size)
+• Flat fan or flood jet nozzle @ 15 to 20 psi
+• Lever operating speed = 7 to 10 strokes/min
+Pre-emergence • Trolley mounted low volume sprayer (Droplets
+of small size)
+• Battery operated low volume sprayer (Droplets
+of small size)
+26
+
+--- PAGE 37 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-V
+Basic Precautions in Pesticide Usage
+A. Purchase
+1. Purchase only JUST required quantity e.g. 100, 250, 500 or 1000 g/ml for single application in
+specified area.
+2. Do not purchase leaking containers, loose, unsealed or torn bags.
+3. Do not purchase pesticides without proper/approved LABELS.
+B. Storage
+1. Avoid storage of pesticides in the house premises.
+2. Keep only in original container with intact seal.
+3. Do not transfer pesticides to other container.
+4. Never keep them together with food or feed/fodder.
+5. Keep away from the reach of children and livestock.
+6. Do not expose to sun-light or rain water.
+7. Do not store weedicides along with other pesticides.
+C. Handling
+1. Never carry/transport pesticides along with food materials.
+2. Avoid carrying bulk - pesticides (dusts / granules) on head, shoulders or on the back.
+D. Precautions for Preparing Spray Solution
+1. Use clean water.
+2. Always protect your NOSE, EYES, MOUTH, EARS and HANDS.
+3. Use hand gloves, face mask and cover your head with cap.
+4. Use polyethylene bags as hand gloves, handkerchiefs or piece of clean cloth as mask and a cap or
+towel to cover the head (Do not use polyethylene bag contaminated with pesticides).
+5. Read the label on the container before preparing spray solution.
+6. Prepare spray solution as per requirement.
+7. Do not mix granules with water.
+8. Concentrated pesticides must not fall on hands etc. while opening sealed containers. Do not smell
+the sprayer tank.
+9. Avoid spilling of pesticide solution while filling the sprayer tank.
+10. Do not eat, drink, smoke or chew while preparing solution.
+11. The operator should protect his bare feet and hands with polyethylene bags.
+E. Equipments
+1. Select right kind of equipment.
+2. Do not use leaky, defective equipment.
+3. Select right kind of nozzle.
+27
+
+--- PAGE 38 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+4. Don’t blow/clean clogged- nozzle with mouth. Use old tooth- brushes tied with the sprayer and
+clean with water.
+5. Do not use same sprayer for weedicide and insecticide.
+F. Precautions for applying pesticides
+1. Apply only at recommended dose and dilution.
+2. Do not apply on hot sunny day or strong windy condition.
+3. Do not apply just before the rains and also after the rains.
+4. Do not apply against the wind direction.
+5. Emulsifiable concentrate formulations should not be used for spraying with battery operated ULV
+sprayer.
+6. Wash the sprayer and bucket etc with soap water after spraying.
+7. Containers, buckets etc. used for mixing pesticides should not be used for domestic purposes.
+8. Avoid entry of animals and workers in the fields immediately after the spraying.
+G. Disposal
+1. Left over spray solution should not be drained in ponds or water lines etc. Throw it in barren isolated
+area, if possible.
+2. The used/empty containers should be crushed with a stone / stick and burned deep into soil away
+from water source.
+3. Never re-use empty pesticide container for any purpose.
+28
+
+--- PAGE 39 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+29
+
+--- PAGE 40 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-VI
+Do’s and don’t’s in IPM
+S. No. Do’s Don’ts
+1. Deep ploughing is to be done on bright sunny days Do not plant or irrigate the field fter ploughing, at
+during the months of May and June. The field least for 2-3 weeks, to allow desiccation of weed’s
+should be kept exposed to sun light at least for 2-3 bulbs and/or rhizomes of erennial weeds
+weeks
+2. Adopt crop rotation Avoid growing monocrop.
+3. Grow only recommended varieties. Do not grow varieties not suitable for the season or
+the region
+4. Sow early in the season Avoid late sowing as this may lead to reduced yields
+and incidence of white grubs and diseases.
+5. Always treat the seeds with approved chemicals/ Do not use seeds without seed treatment with
+bio products for the control of seed borne diseases/ biocides/chemicals.
+pests.
+6. Sow in rows at optimum depths under proper Do not sow seeds beyond 5-7 cm depth.
+moisture conditions for better establishment.
+7. Apply only recommended herbicides at Pre-emergent as well as soil incorporated herbicides
+recommended dose, proper time as appropriate should not be applied in dry soils. Do not apply
+spray solution with standard equipment along herbicides along with irrigation water or by mixing
+with flat fan or flat jet nozzles. with soil, sand or urea.
+8. Maintain optimum and healthy crop stand which Crops should not be exposed to moisture deficit
+would be capable of competing with weeds at a stress at their critical growth stages.
+critical stage of crop weed competition
+9 Use the NPK fertilizers as per the soil test Avoid imbalanced use of fertilizers.
+10 Use micronutrient mixture after sowing based test Do not apply any micronutrient
+recommendations. mixture after sowing without test recommendations.
+11 Conduct AESA weekly in the morning preferably Do not take any management
+before 9 a.m. Take decision on management decision without considering
+practice based on AESA and P: D ratio only. AESA and P: D ratio
+12 Install pheromone traps at appropriate period. Do not store the pheromone
+lures at normal room temperature (keep them in
+refrigerator).
+13 Release egg parasitoids only after noticing Do not apply chemical pesticides within seven days
+adult moth catches in the pheromone trap or as of release of parasitoids.
+pheromone trap or as per field observation
+14 Spray pesticides thoroughly to treat the Do not spray pesticides only on the upper surface of
+undersurface of the leaves, particularly for mites, leaves.
+whiteflies, Spodoptera etc.
+15 Apply short persistent pesticides to avoid pesticide Do not apply pesticides during
+residue in the soil and produce. preceding 7 days before harvest.
+16 Follow the recommended Do not apply long persistent on
+procedure of trap crop technology. trap crop, otherwise it may not attract the pests and
+natural
+30
+
+--- PAGE 41 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-VII
+Operational, calibration and maintenance guidelines in brief
+S. No. Do’s Don’ts
+1. For application rate and dosage see the label and leaflet of
+the particular pesticide.
+2. It is advisable to check the output of the sprayer
+(calibration) before commencement of spraying under
+guidance of trained person.
+3. Clean and wash the machines and nozzles and store in dry
+place after use.
+4. It is advisable to use protective clothing, face mask and
+gloves while preparing and applying pesticides.
+Do not apply pesticides without protective clothing and
+wash clothes immediately after spray application.
+5. Do not apply in hot or windy conditions.
+6. Operator should maintain normal walking speed while
+undertaking application.
+7. Do not smoke, chew or eat while undertaking the
+spraying operation
+31
+
+--- PAGE 42 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+S. No. Do’s Don’ts
+8. Operator should take properbath with soap after
+completing spraying
+9 Do not blow the nozzle with mouth for any blockages.
+Clean with water and a soft brush.
+32
+
+--- PAGE 43 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-VIII
+Method for calculation of pesticides for application
+(i) Solid formulations such as dust, wettable powder or gr anules, the active ingredient is
+mixed w i t h inert material. T h e concentration is e x p r e s s e d as -
+Active ingredient (%) in the total weight of c o m m e r c i a l product
+Active ingredient (%) in dust, W P . or g r anules = Weiqht of a.i. x 100
+Total weight of W P , dust, etc.
+Example: Carbendazim 50% WP means there are 50 g of carbendazim in every 100 g of
+commercial WP ( 5 0 % a.i.).
+Calculations when recommendation is in kg a.i. per ha.
+For W P , dust, granules, etc.
+Specification required:
+(1) Area to be sprayed
+(2) Concentration of a.i in formulation
+(3) Recommended rate as kg a.i. ha-1.
+Formula.
+kg of WP/dust/granules = Recommended rate x s p r a y a r e a (sq.m)
+a.i (%) in W P x 100
+Example: If Carbendazim 50% WP is u s e d at the rate of 2 kg a.i ha-1, then amount
+of Carbendazim 50% WP required for 1 ha (10000 m2) is:
+kg of Carbendazim 50% WP required = 2 x 10000 = 4 k g/ha
+50x100
+(ii) Liquid f o r m ulation Here the a.i. is dissolved in a solvent with an emulsifying agent.
+It is e x p r e s s e d as an emulsifiable c o n c e n t r a t e (EC). The c o n c e n t r a t i o n c a n be e x
+p r e s s e d in t w o ways.
+(a) Active ingredient (%) in EC = Weight of a.i. x 100
+Volume of EC
+-1
+(b) G r a m s L
+Example: Hexaconazole 5% EC means, 100 ml of commercial product has 5 ml of pure
+Hexaconazole
+For emulsiflable concentrates
+S p e c i f i c a t i o n required:
+(i) Area to be treated
+(ii) Recommended rate as kg a.i. ha-1
+(iii) Concentration of c o m m e r c i a l EC as a.i (%) or kg L-1
+W h e n concentration of EC is in a.i. (%)
+Formula:
+kg of EC required = Recommended rate x a r e a (m2) or
+a.i (%) in commercial EC x 100
+= Recommended rate x a r e a (ha)
+a.i. (%) in commercial EC x100
+33
+
+--- PAGE 44 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Example: : Hexaconazole 5% EC to be sprayed at the rate of 2 kg a.i. ha-1 for 10000 m2
+and : Hexaconazole 5% EC has 5 % a.i. How m u c h liters of Hexaconazole is required?
+Liters of 5 % Hexaconazole required = 2 x 10000 = 40 L
+5 x 100
+-1
+W h e n concentration e x p r e s s e d is in kg a.i. L
+Formula:
+= Recommended rate in kq a.i. ha-1 x area (ha)
+Concentration of a.i. in product (kg L-1)
+-1
+Example: Acetamprid (0.01 kg a.i. L ) is to be applied at t h e rate of 0.05 kg a.i. ha-1
+H o w m u c h will be required for 3 ha?
+Liters of Acetamprid required = 0.05 x 3.0
+0.01
+= 15 liters
+W h e n recommendation is based on a.i (%) in t h e spray fluid
+(i) W e t t a b l e powders ( w h e n diluted with water)
+Specifications required:
+(1) Spray volume as L ha-1
+(2) Concentratio n desired as a.i. (%) in spray
+(3) Concentration of c o m m e r c i a l product as a.i. (%)
+Formula :
+WP = a.i. (%) desired x s p r a y volume
+a.i. (%) in commercial WP
+Example: To control Stem borer in maize in a plot. 2000 L of 2 % Methyl parathion is
+to be p r epared. The c o m m e r c i a l product to be u s e d is Methyl parathion 50% EC.
+How m u c h Methyl parathion is required?
+Litre of Methyl parathion required = 2 x 2000 = 80 L
+50
+(ii) Emulsifiable c o n c e n t r a t e s (EC)
+S pec if ic at ion required:
+(1) Spray volume as L ha-1
+(2) Concentration as percentage ot a.i desired.
+Concentration of commercial EC as a.i. (%).
+Formula:
+Liter of EC = a . i . (%) desired x s p r a y volume
+a.i. (%) in commercial EC
+E x a m p l e : 2000 L of 2 % Methyl parathion spray is to be prepared. H o w m u c h
+commercial 50 % EC is required?
+Liters of Methyl parathion = 2 x 2000 = 80 L
+50
+34
+
+--- PAGE 45 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+35
+XI-eruxennA
+sedicitsep
+tnereffid
+rof
+gninosiop
+fo
+tnemtaert
+eht
+dna
+gninosiop
+fo
+smotpmyS
+sa
+noitacfiissalC
+fo smotpmyS
+noitacfiissalc
+OHW
+yticixoT
+fo
+ruoloC
+emaN
+gninosiop fo tnemtaerT
+serusaem
+dia tsriF
+sedicitcesnI
+rep
+oN
+.S
+gninosiop
+drazah
+yb
+elgnairT
+edicitsep
+fo
+1791
+.seluR
+SEDICITCESNI
+SEDICITCESNI
+ETAHPSOHPONAGRO
+.retaw pat .L 4-2 htiw egaval cirtsaG -
+,gnitimov
+,aesuaN
+eht morf
+nosrep eht evomeR
+yletaredoM
+II
+ssalC
+wolleY
+cixot
+ylhgiH
+sohplaniuQ
+.1
+muidos )zo 01( mg 03 htiw sisrahtaC
+,romert
+,ssensseltser
+tnemnorivne
+detanimatnoc
+suodrazaH
+retaw fo puc eht ni etahplus
+,noisneherppa
+evomeR
+tcatnoc
+nikS )a( fo esac
+nI
+ylhgiH
+b I
+ssalC
+der
+thgirB
+cixot
+ylemertxE
+sohpotorconoM
+.2
+segasod etairporppa ni setarutibraB -
+,amoc
+,snoisluvnoc
+dna sgnihtolc
+detanimatnoc
+lla
+suodrazah
+ssensseltser rof yrassecen sa detaeper
+dna
+eruliaf
+yrotaripser
+retaw
+fo tol htiw
+hsaw yletaidemmi
+.snoisluvnoc ro
+htaed
+noitanimatnoc
+eyE )b( .paos
+dna
+ylthgilS
+III
+ssalC
+eulB
+cixot
+yletaredoM
+etahpecA
+.3
+etaripsa ,ylesolc gnihtaerb hctaW -
+,aixerona
+–
+dliM
+dna looc
+fo ytnelp
+htiw seye eht
+hsaW
+suodrazaH
+fi ,noitaripser laicfiitra ro/dna negyxo
+,ssenizzid
+,ehcadaeh
+eht yrraC
+– noitalahnI
+)c( ;retaw
+naelc
+yletaredoM
+II
+ssalC
+wolleY
+cixot
+ylhgiH
+sohpiryprolhC
+.4
+.dedeen
+,yteixna
+,ssenkaew
+eht nesool
+,ria hserf
+nepo eht ot nosrep
+suodrazaH
+dna sevitaxal lio ,slio diovA -
+eugnot
+fo sromert
+dna ,tsehc
+dna kcen
+dnuora sgnihtolc
+ylhgiH-
+b I
+ssalC
+wolleY
+cixot
+ylhgiH
+sohpnehpidE
+.5
+evig ton od – )nilanerdA( enirhpenipe
+,sisoim
+,sdileye
+dna
+ylluf si
+mitciv eht
+fI – noitsegidnI
+)d(
+suodrazah
+.stnalumits
+lausiv
+fo
+tnemriapmi
+gnilkcit
+yb gnitimov
+ecudni ,suoicsnoc
+01 ni %91( etanoculg muiclac eviG -
+.ytiuca
+retsinimda
+ton oD
+.taorht eht fo
+kcab
+ylemertxE
+-aI
+ssalC
+deR
+cixot
+ylemertxE
+etarohP
+.6
+ruof yreve ylsuonevartni )selupmA lm
+,aesuan
+-etaredoM
+nI .secnatsbus
+yttaf
+dna lohocla
+,klim
+suodrazah
+.sruoh
+,noitamircal
+,noitavilas
+ekam
+suoicsnocnu
+si nosrep eht
+esac
+P.O fo smotpmys emertxe roF
+,pmarc
+lanimodba
+raelc tpek
+si egassap
+gnihtaerb eht
+erus
+eniporta fo noitcejni ,gninosiop
+,gnitaews
+,gnitimov
+daeh s’mitciV
+.noitcurtsbo
+yna tuohtiw
+rof gm 0.1-5/0 ,stluda rof ,gm 4-2(
+ralucsum
+,eslup
+wols
+dluohs ecaf
+dna derewol
+elttil eb dluohs
+detaeper ,dednemmocer si )nerdlihc
+.sisoim
+,sromert
+nwod gniyl
+eht ni edis
+eno ot denrut
+eb
+fo sngis litnu slavretni etunim 01-5 ta
+,aehrraid
+– ereveS
+,ytlucfifid
+gnihtaerb
+fo esac nI .noitisop
+.rucco noitaziniporta
+-non
+dna tniopnip
+eson ot
+htuom ro htuom
+ot htuom
+evig
+evitarepmi si deepS
+,slipup
+evitcaer
+.gnihtaerb
+.gm 4 ot 1 – noitcejni eniportA -
+,ytlucfifid
+yrotaripser
+ot
+tneitap eht
+ekaT :dia lacideM
+smotpmys cixot nehw ,gm 2 taepeR
+,amede
+yranomlup
+ertneC
+htlaeH
+yramirP/rotcod
+eht
+etunim 61-51( rucer ot nigeb
+fo
+ssol
+,sisonayc
+lanigiro
+eht htiw
+gnola yletaidemmi
+doog noitavilas evissecxE ,)slavretni
+,lortnoc
+retcnihps
+lebal dna
+teflael ,reniatnoc
+.de eniporta erom ,ngis
+dna
+amoc
+,snoisluvnoc
+esu ,etaripsA ,nepo syawria peeK -
+.kcolb
+traeh
+.ebut laehcartodne tresni ,negyxo laicfiitra evig dna ymotoehcart oD .dedeen sa noitaripser hcamots egaval noitsegni roF - ton fi etanobracib muidos %5 htiw hsaw ,tcatnoc niks roF .gnitimov htiw hsaw eye( retaw dna paos htiw sevolg rebbur raeW .)enilas cinotosi .saera tcatnoc gnihsaw elihw
+
+--- PAGE 46 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+36
+sa
+noitacfiissalC
+fo smotpmyS
+noitacfiissalc
+OHW
+yticixoT
+fo
+ruoloC
+emaN
+gninosiop fo tnemtaerT
+serusaem
+dia
+tsriF
+sedicitcesnI
+rep
+oN
+.S
+gninosiop
+drazah
+yb
+elgnairT
+edicitsep
+fo
+1791
+.seluR
+SETAMABRAC
+taepeR
+,gm 4 ot 1 noitcejni eniportA
+-
+,slipup
+fo
+noitcirtsnoC
+ylhgiH
+b I
+ssalC
+deR
+cixot
+ylemertxE
+narufobraC
+.7
+nigeb smotpmys cixot nehw
+gm 2
+esuforp
+,noitavilas
+suodrazah
+.)slavretni etunim 06-51(
+rucco ot
+,edutissal
+,gnitaews
+yletaredoM
+II
+ssalC
+wolleY
+cixot
+ylhgiH
+lyrabraC
+.8
+erom
+,ngis doog noitavilas evissecxE
+,noitanidroocni
+elcsum
+suodrazaH
+.dedeen
+eniporta
+,gnitimov
+,aesuan
+esu etaripsA .nepo yawria
+peeK -
+cirtsagipe
+,aehrraid
+yletaredoM
+II
+ssalC
+wolleY
+cixot
+ylhgiH
+patraC
+.9
+.ebut laehcartodne tresni
+,negyxo
+.tsehc
+ni
+ssenthgit
+,niap
+II
+ssalC
+suodrazaH
+laicfiitra evig dna ymotoehcart
+OD
+suodrazaH
+yletaredoM
+.dedeen sa noitaripser
+%5
+hti hcamots eavral ,noitsegni
+roF -
+.gnitimov
+ton fi ,etanobracib
+muidos
+dna
+paos htiw hsaw tcatnoc
+niks roF
+,)enilas
+cinotosi htiw hsaw seye(
+retaw
+gnihsaw elihw sevolg rebbur
+raew
+.saera
+tcatnoc
+negyxO
+-
+.dedeen fi ,enihproM
+-
+nillyhponima
+dna nillyhpoeht
+diovA
+rehto dna MAP-2 .setarautibrab
+ro
+tcaf ni dna lufmrah ton era
+semixo
+.egasu enituor rof detacidni
+artnoc
+citonayc a ot eniporta evig
+ton oD
+tsrfi
+noitaripser laicfiitra eviG
+.tneitap
+.eniporta retsinimda
+neht
+SEDICIGNUF
+si tnemtaerT ,etoditna cfiiceps
+oN
+,noitatiplap
+,ehcadaeH
+ot
+ylekilnU
+– 5
+elbaT
+neerG
+cixot
+ylthgilS
+bezocnaM
+.01
+.citamotpmys yllaitnesse
+,gnitimov
+,aesuan
+ni drazah
+etuca
+tneserp
+noitatirri
+,ecaf
+dehsufl
+esu lamron
+dna
+seye
+,taorht
+,eson
+fo
+-od
+neerG
+cixot
+ylthgilS
+elozanocaxeH
+.11
+.cte
+niks
+ylthgilS
+III
+ssalC
+eulB
+cixot
+yletaredoM
+elozanociporP
+.21
+suodrazaH
+ot
+ylekilnU
+– 5
+elbaT
+neerG
+cixot
+ylthgilS
+nicymadilaV
+31
+ni drazah
+etuca
+tneserp esu lamron
+yletaredoM
+II
+ssalC
+wolleY
+cixot
+ylhgiH
+elozalcycirT
+.41
+suodrazaH
+ylthgilS
+III
+ssalC
+eulB
+cixot
+yletaredoM
+sohpneborpI
+.51
+suodrazaH
+ot
+ylekilnU
+– 5
+elbaT
+neerG
+cixot
+ylthgilS
+lyhtem
+etanahpoihT
+.61
+ni drazah
+etuca
+tneserp esu lamron
+-od
+-od
+-od
+mizadnebraC
+.71
+-od
+-od
+-od
+nicymagusaK
+.81
+
+--- PAGE 47 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+37
+sa
+noitacfiissalC
+fo
+smotpmyS
+noitacfiissalc
+OHW
+yticixoT
+fo
+ruoloC
+emaN
+gninosiop
+fo
+tnemtaerT
+serusaem
+dia
+tsriF
+sedicitcesnI
+rep
+oN
+.S
+gninosiop
+drazah
+yb
+elgnairT
+edicitsep
+fo
+1791
+.seluR
+SEDICIBREH
+si
+tnemtaerT
+,etoditna
+cfiiceps
+oN
+,noitatiplap
+,ehcadaeH
+ot
+ylekilnU
+–
+5 elbaT
+neerG
+cixot
+ylthgilS
+lytub
+pofolahyC
+.91
+.citamotpmys
+yllaitnesse
+,gnitimov
+,aesuan
+ni
+drazah
+etuca
+tneserp
+noitatirri
+,ecaf
+dehsufl
+esu
+lamron
+dna
+seye
+,taorht
+,eson
+fo
+-od-
+eulB
+cixot
+yletaredoM
+rolhcatuB
+.02
+.cte
+niks
+ot
+ylekilnU
+–
+5 elbaT
+neerG
+cixot
+ylthgilS
+rolhcaliterP
+.12
+ni
+drazah
+etuca
+tneserp
+esu
+l amron
+-od-
+eulB
+cixot
+yletaredoM
+lyhtenorumyrolhC
+.22
+REHTO
+si
+tnemtaerT
+,etoditna
+cfiiceps
+oN
+,noitatiplap
+,ehcadaeH
+yletaredoM
+II ssalC
+wolleY
+cixot
+ylhgiH
+linorpiF
+.32
+.citamotpmys
+yllaitnesse
+,gnitimov
+,aesuan
+suodrazaH
+noitatirri
+,ecaf
+dehsufl
+-od-
+-od
+-od-
+dirpolcadimI
+.42
+dna
+seye
+,taorht
+,eson
+fo
+.cte
+niks
+
+--- PAGE 48 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-X
+Pesticides / formulations banned in India (As on 1st Jan, 2014)
+A. Pesticides Banned for manufacture, import and use.
+1. Aldicarb
+2. Aldrin
+3. Benzene Hexachloride
+4. Calcium Cyanide
+5. Chlorbenzilate
+6. Chlordane
+7. Chlorfenvinphos
+8. Copper Acetoarsenite
+9. Dibromochloropropane
+10. Dieldrin
+11. Endrin
+12. Ethyl Mercury Chloride
+13. Ethyl Parathion
+14. Ethylene Dibromide
+15. Heptachlor
+16. Lindane (Gamma-HCH)
+(Banned vide Gazette Notification No S.O. 637(E) Dated 25/03/2011)-Banned for
+Manufecture,Import or Formulate w.e.f. 25th March,2011 and banned for use w.e.f. 25th
+March,2013.
+17. Maleic Hydrazide
+18. Menazon
+19. Metoxuron
+20. Nitrofen
+21. Paraquat Dimethyl Sulphate
+22. Pentachloro Nitrobenzene
+23. Pentachlorophenol
+24. Phenyl Mercury Acetate
+25. Sodium Methane Arsonate
+26. TCA (Trichloro acetic acid)
+27. Tetradifon
+28. Toxaphene(Camphechlor)
+B. Pesticide formulations banned for import, manufacture and use
+1. Carbofuron 50% SP
+2. Methomyl 12.5% L
+3. Methomyl 24% formulation
+4. Phosphamidon 85% SL
+C. Pesticide / Pesticide formulations banned for use but continued to manufacture for export
+1. Captafol 80% Powder
+2. Nicotin Sulfate
+38
+
+--- PAGE 49 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+D. Pesticides Withdrawn
+(Withdrawal may become inoperative as soon as required complete data as per the guidelines is generated
+and submitted by the Pesticides Industry to the Government and accepted by the Registration Committee.
+(S.O 915(E) dated 15th Jun,2006)
+1. Dalapon
+2. Ferbam
+3. Formothion
+4. Nickel Chloride
+5. Paradichlorobenzene (PDCB)
+6. Simazine
+7. Warfarin
+Source: www.cibrc.nic.in
+39
+
+--- PAGE 50 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Annexure-XI
+Pesticides Restricted for Use in the Country (As on 1st Jan, 2014)
+S.No. Name of Details of Restrictions
+Pesticides
+1. Aluminium The Pest Control Operations with Aluminium Phosphide may be undertaken only
+Phosphide by Govt./Govt. undertakings / Govt. Organizations / pest control operators under the
+strict supervision of Govt. Experts or experts whose expertise is approved by the Plant
+Protection Advisor to Govt. of India except 1. Aluminium Phosphide 15 % 12 g tablet
+and 2. Aluminum Phosphide 6 % tablet.
+2. Captafol The use of Captafol as foliar spray is banned. Captafol shall be used only as seed dresser.
+(S.O.569 (E) dated 25thJuly, 1989)
+The manufacture of Captafol 80 % powder for dry seed treatment (DS) is banned for use
+in the country except manufacture for export. (S.O.679 (E) dated 17thJuly, 2001)
+3. Cypermethrin Cypermethrin 3 % Smoke Generator, is to be used only through Pest Control Operators
+and not allowed to be used by the General Public.
+4. Dazomet The use of Dazomet is not permitted on Tea.
+(S.O.3006 (E) dated 31st Dec, 2008)
+5. Diazinon Diazinon is banned for use in agriculture except for household use.
+(S.O.45 (E) dated 08th Jan, 2008)
+6. Dichloro The use of DDT for the domestic Public Health Programme is restricted up to 10,000
+diphenyl Metric Tonnes per annum, except in case of any major outbreak of epidemic. M/s
+trichloroethane Hindustan Insecticides Ltd., the sole manufacturer of DDT in the country may
+(DDT) manufacture DDT for export to other countries for use in vector control for public
+health purpose. The export of DDT to Parties and State non-Parties shall be strictly in
+accordance with the paragraph 2(b) article 3 of the Stockholm Convention on Persistent
+Organic Pollutants (POPs).
+7. Fenitrothion The use of Fenitrothion is banned in Agriculture except for locust control in scheduled
+desert area and public health.
+(S.O.706 (E) dated 03rdMay, 2007)
+8. Fenthion The use of Fenthion is banned in Agriculture except for locust control, household and
+public hea lth.
+(S.O.46 (E) dated 08th Jan, 2008)
+9. Methoxy Ethyl The use of MEMC is banned completely except for seed treatment of potato and
+Mercuric sugarcane.(S.O.681 (E) dated 17thJuly, 2001)
+Chloride
+(MEMC)
+10. Methyl Methyl Bromide may be used only by Govt./Govt. undertakings/Govt. Organizations
+Bromide / Pest control operators under the strict supervision of Govt. Experts or Experts whose
+expertise is approved by the Plant Protection Advisor to Govt. of India.
+[G.S.R.371 (E) dated 20thMay, 1999 and earlier RC decision]
+11. Methyl Methyl Parathion 50 % EC and 2% DP formulations are banned for use on fruits and
+Parathion vegetables.
+(S.O.680 (E) dated 17thJuly, 2001)
+The use of Methyl Parathion is permitted only on those crops approved by the
+Registration Committee where honeybees are not acting as a pollinators. (S.O.658 (E)
+dated 04th Sep., 1992.)
+12. Monocrotophos Monocrotophos is banned for use on vegetables.
+(S.O.1482 (E) dated 10thOct, 2005)
+13. Sodium The use of Sodium Cyanide shall be restricted for Fumigation of Cotton bales under expert
+Cyanide supervision approved by the Plant Protection Advisor to Govt. of India.
+(S.O.569(E) dated 25thJuly, 1989)
+40
+
+--- PAGE 51 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Plate I. Insect Pests of Maize
+Maize Stem Borer – Chilo partellus swinhoe Pink stem borer – Sesamia inferens Walker
+Com Earworm - Helicoverpa Zea Boddie Termite – Microtermes obesi Holmgren
+Aphid - Rhopalosiphum maidis Fitch. Pyrilla - Pyrilla perpusilla Walker Grasshopper
+Source: Dr. P. Kumar, DMR, New Delhi
+41
+
+--- PAGE 52 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Plate II. Diseases of Maize
+Common rust: Puccinia sorghi Schw. The arrow Maydis Leaf blight (MLB): Drechslera maydis
+indicates Uredinal pustules on leaf Niskado Syn. H. maydis
+Turcicum leaf blight (TLB) : Exserohilum turcicum (Pass) leon. & Sugs
+42
+
+--- PAGE 53 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Polysora Rust: Puccinia polysora Sorghum Downy Mildew: Peronosclerospora sorghi
+Underw Weston & Uppal Shaw.
+Rajasthan Downy Mildew: Peronosclerospora heteropogoni Siradhana et.al.
+Late Wilt: Cephalosporium maydis Samara, Sabeti & Fusaium Stalk Rot: Charcoal Rot :
+Hingorani Fusarium moniliforme Sheld. Macrophomina phaseolina
+(Goid) Tassi
+Source: Major diseases of Maize in India, Second Edition, 2012 (Revised), DMR, New Delhi.
+43
+
+--- PAGE 54 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR MAIZE
+Plate III. Cyst Nematode of Maize
+Cyst Nematode - Heterodera Zeae Koshy. Swarup and Sethi
+Source: : Dr Mukesh Sehgal, NCIPM, New Delhi
+44
+
+--- PAGE 55 ---
+iv

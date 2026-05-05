@@ -1,0 +1,2041 @@
+--- PAGE 1 ---
+Indian J. Genet., 74(2): 129-156 (2014)
+10.5958/0975-6906.2014.00150.3
+Review paper
+Wheat rusts in India: Resistance breeding and gene deployment - A
+review
+S. M. S. Tomar, Sanjay K. Singh1, M. Sivasamy2 and Vinod*
+Dvision of Genetics, Indian Agricultural Research Institute, New Delhi 110012, 1Directorate of Wheat Research,
+Karnal 132001, 2IARI Regional Station, Wellington 643231, The Nilgiris, Tamil Nadu
+(Received: June 2013; Revised: April 2014; Accepted: May 2014)
+Abstract both production and area declined marginally to 92.46
+mt and 29.65 mha respectively with an average
+This review paper presents the history of rust resistance
+productivity of 3.12 t/ha which is higher than the global
+breeding and deployment of resistant cultivars in different
+geographical areas of India. Much has been accomplished average productivity [2]. For sustaining and realizing
+in controlling the wheat rusts through deploying resistant future goals, wheat crop will have to be protected
+cultivars carrying diverse resistance genes in India. The against biotic stresses. Among biotic stresses, the
+genetic diversification in wheat has not only proved critical
+rust pathogens challenge wheat production globally
+in developing resistant cultivars but also in the
+with highly virulent and diverse races. In India too,
+understanding of disease epidemiology and its dynamics
+and has gradually reduced the magnitude and frequency wheat crop is subjected to severe attack of all the
+of epidemics. The geneLr26 in combination withLr13,Lr23 three rust endemics to India viz., black or stem rust
+andLr34 and theAgropyron segment carryingLr24/Sr24 (Puccinia graminis f. sp.tritici Erik. & Henn), the brown
+have played a crucial role in providing durable resistnace
+or leaf rust (Puccinia triticina Erik.) and the yellow or
+and protecting wheat from any epidemic threat to stable
+stripe rust (Puccinia striiformis West).
+wheat production. In recent years, wheat has achieved
+relatively higher production stability as compared to other
+Indian wheat programme started around 1900
+cereal crops by adopting strategic gene deployment. Only
+marginal increase in wheat area is recorded but the strategic and progressed towards one of the most successful
+deployment of rust resistance genes is most protective of programs in the world achieving self sufficiency in
+crop production and crucial in sustaining the production wheat. On the way to this achievement, many important
+levels.
+steps like breeding for higher yields and protection
+against rusts were taken. Other steps which
+Key words: Wheat, rust, gene deployment, resistance
+accompanied these acitivities like race identification,
+genes, rust races/pathotypes
+screening pre- released material against virulent races,
+Introduction using major genes and then incorporating minor gene
+based resistance also contributed to this successful
+Wheat is the most important winter cereal crop in India
+story. Therefore, the association of breeders and
+and serves as the staple food for more than 1 billion
+pathologists helped to protect wheat against rusts and
+population. It contributes approximately 14% to the
+steady increase in wheat yields made India achieve
+world wheat basket and holds the global share of 11%
+its position of being the second largest wheat producer
+area under cultivation of wheat. As a result of
+in the world. Present review deals with these attempts
+consistent efforts made during the last 50 years, India
+from a historical perspective to the modern status.
+recorded an all time high wheat production of 94.88
+million tons from 29.8 m ha area during 2011-12 [1] History of rust epidemics in India
+and is maintaining the second position among wheat
+producing nations next only to China. During 2012-13, Historically, India has witnessed several rust epidemics
+*Corresponding author’s e-mail: vinod.genetics@gmail.com
+Published by the Indian Society of Genetics & Plant Breeding, F2, First Floor, NASC Complex, PB#11312, IARI, New Delhi 110 012
+Online management by indianjournals.com
+
+--- PAGE 2 ---
+130 S. M. S. Tomar et al. [Vol. 74, No. 2
+in past resulting into heavy yield losses where the have been suggested not to play any significant role
+harvest even fell short of the quantity of seed sown in epidemics of north India. In south India, the spread
+[3]. Mehta [4] estimated the loss of about 200 million of air borne stem rust inoculum occurs continuously
+rupees due to rusts’ damage of the wheat grain every to neighbouring plains from Nilgiri hills to as far as the
+year. The first stem rust epidemic record goes back plains in central India. However, stem rust is able to
+to 1786 A.D. in central India [5]. Losses due to the survive on susceptible local durums occupying a very
+epidemics of black rust were significant during pre- small area in the hills of Karnataka and the infection
+independence period [6]. Widespread occurrence of is almost endemic in this area.
+leaf rust was observed during 1971-73 in popular
+Subsequently, races 10, 63, 106, 107 and 108
+cultivar Kalyansona in northern plains [7] and during
+of leaf rust were identified from 1931 to 1935. The
+1993-94 in HD2285 and HD2329 covering
+presence of a relatively smaller number of races of
+approximately 4 million hectares in NEPZ [8]. Nayar
+the three rusts in India [20], the likelihood of their
+et al. [9] reported that both leaf rust and stripe rust
+number continuing to remain relatively small [18] and
+occurred each year from 1967 to 1974 but the losses
+the resistance to a group of physiologic races being
+were estimated only twice. Sporadic high incidences
+controlled by a few genes that are simply inherited
+of stripe rust are recorded in some parts of Punjab
+were some of the hopeful features for resistance
+and recently in 2011 in north-western areas [10].
+breeding. Attempts to understand the genetic basis of
+Stem rust of wheat is a significant disease in rust resistance began in 1960s, although the work on
+south, central, and peninsular India. When stem rust identification of rust races began in 1931 [21]. With a
+epidemics occur, losses can be significantly higher. view to test the varieties against multiple diseases,
+Leaf rust has a wide spread occurrence in the country plant pathological screening nurseries were started in
+and is the most dynamic of all the rusts. Stripe rust is 1969 in hot spot locations [22]. Since 1967, disease
+destructive and important in the northern areas of India, surveillance has been conducted by the All India Co-
+where frequent epidemics have occurred recently. ordinated Wheat Improvement Programme at Indian
+However, these occurrences were confined to local Agricultural Research Institute, New Delhi [23], using
+regions. Although, it is a disease of cooler climate, mobile and trap plot nurseries and has continued since
+new races tolerant to high temperature have recently then [24].
+been identified [11, 12], which enhances the damage
+potential considerably. Losses of significant magnitude Distribution and prevalence of rust races
+can occur in fields of susceptible cultivars, generally
+Leaf rust
+in northwestern regions, northern foothills, and adjacent
+plains, and in the Nilgiri and Pulney hills in the south The resistance of Democrat and Mediterranean (both
+[13]. Under optimum climatic conditions prevailing in carryingLr3) was overcome by a new virulent pathotype
+the particular locality one or more of these rusts may 77 [25], when these sources were exploited in
+damage the wheat crop during years of epidemic(s). resistance breeding programme. After the introduction
+Losses in yield are generally attributed to several of dwarf wheats from Mexico, the new virulences were
+factors, namely, early appearance of rust, congenial picked up for the genes Lr1, Lr10 and Lr23. Matching
+environment and load of inoculum and the type of virulence(s) in the races 12, 77 and 104 forLr23 were
+variety grown in the area [14]. evolved after 1974 [26, 27] when the resistance of
+Gabo was utilized. Later, when Lr26 was utilized,
+The knowledge regarding the annual recurrence
+pathotypes with matching virulence appeared [28] and
+of cereal rusts was inadequate [15] and was mainly
+these pathotypes later combined virulence for Lr23
+based on the work done by Dr. K.C. Mehta and his
+overcoming the resistance of these genes [29].
+associates during early 1920s [16, 17]. Systematic
+Changes in the population of Puccinia recondita (now
+work on race analysis and testing of varieties against
+P. triticina) have also been recorded and documented
+wheat rusts in India started in 1931 [18, 19] and the
+for 49 races of leaf rust. The elegant example being
+knowledge about the physiological races of three rusts
+the evolution of new races 12-1 and 77-1, which
+of wheat in India first became available in 1930s. Two
+overcame the resistance of Secale cereale derived
+stem rust races, 15 and 27 were identified by M.N.
+gene Lr26. Prior to this, race 77 was identified on
+Levine from wheat samples collected from Pusa in
+Sonalika, 77A-1 on WL711 and HD2009 (Arjun), 77-2
+1923 [18]. Higher hills of north India, though harbor
+and 77-4 on HD2285, 77-5 and 104-2 on UP2338 (Lr26).
+stem rust infection, but due to very low temperature,
+Durability of resistance was lost because of the
+
+--- PAGE 3 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 131
+extensive deployment of gene combinationLr23+Lr26. Stripe rust
+More than 40% of the leaf rust isolates identified
+Stripe rust races 31 syn. 67S64, 13 syn. 67S8 and 20
+possessed the combined virulence for these two genes
+syn. 70S0 were identified from northern and southern
+[30]. Emergence of virulence 77-7 for the genes Lr9
+hills in 1936 and 1937. Race A syn. 70S4 was identified
+and 77-10 for Lr28 (both from Nilgiris 1998) could not
+from Gurdaspur [36, 37]. Since then, 28 races of stripe
+be related to introgression of these resistance genes
+rust have been documented. Kalyansona released in
+since they were used for breeding later than the 1967 showed resistance to all the prevailing pathotypes
+identification of virulent races on these. So, it is not of stripe rust (except 31), but soon in 1970 it became
+always necessary that the evolution of new race will susceptible to three pathotypes viz., 14A syn. 66S84,
+take place after a new resistance gene either of native 20A syn. 70S64 and 38A syn. 66S64-1 [38].
+or alien origin is deployed in the field. Mutation, being Presumably, all these pathotypes had migrated from
+spontaneous and random event, continues to occur across the border [39]. The wide spread cultivation of
+even without the deployment of a particular resistance Sonalika (Yr2Sk) and Kalyansona (Yr2Ks) in India
+gene. Once mutated, it is likely to get selected on a exposed the resistance against stripe rust pathogen I
+differential host present and will build up over a period syn. 38S102 [40]. Subsequently, race K syn. 47S102
+of time. A typical example of Yr8 in United Kingdom and N syn. 46S102 evolved [41] and thus the new
+can be cited as a new race virulent on Yr8 which was races were either evolved indigenously or migrated
+discovered even before it was introgressed into from across the border. Later, the gene present in
+Hybrid 46 was also overcome by a new virulence L
+common wheat from Aegilops comosa. [31].
+syn. 70S69 [42] and a virulence P-1 syn. 46S119 for
+Yr9 was picked up from Gurdaspur, Punjab [43].
+Stem rust
+Pathotype CIII-1 syn. 78S84 attacking Yr9 was later
+For stem rust in India, two races namely 40 and 42 identified [32]. This pathotype was also hinted to have
+were identified in 1932. Virulence (7G35) against stem been introduced into India from adjoining country. The
+rust resistance in Khapli was identified in 1947 [32]. geneYr27 present in popular cultivars PB343 and PBW
+Subsequently, races evolved against stem rust 373 was overcome by the virulence 78S84 [44]. Testing
+resistance genes Sr5 (11 syn.79G31), Sr8b (14 syn. of materials against physiological races of all the rusts
+16G2), Sr30 (17 syn. 73G7), Sr11 (117 syn. 37G3) in seedling stage, gene identification and incorporation
+and Sr9e (117 syn.37G3) rendering them ineffective of rust resistance genes led to the development of
+[25, 32]. So far, 32 races of Puccinia graminis tritici resistant cultivars.
+have been identified. The gene Sr2 provides partial
+but broad-spectrum APR and has remained effective Nature of the pathogen
+worldwide. When the cultivars Safed Lerma (S307),
+Maximum variation has been reported in brown rust of
+Chhoti Lerma (S331) both carrying Sr11,
+wheat in India. Some of the races like 12 group, 77
+HD2135(Sr2+), HW517(Sr2+Sr11) and HW741
+group and 104 group have changed very frequently
+(Sr2+Sr8b+Sr11) were grown in cyclic shifts in the
+giving rise to number of variants. These variants have
+Nilgiri hills, within 3-4 years of cultivation, Safed Lerma
+rendered most of the resistance genes in Indian wheats
+became susceptible to races 42B and 122 of stem
+ineffective. The rate at which these variations are
+rust. By 1974, these cultivars lost their resistance to
+emerging is really a worry for the wheat researchers
+race 40A of stem rust. Subsequently, varieties HD2135
+as new sources of resistance are very scarce. The
+(1974) carrying Sr2, Sr8a and Sr30, HW517 (1978)
+reasons for such frequent changes in these race
+and HW741 (1982) havingSr2, Sr8b, andSr11 became
+groups is not understood, yet efforts are on to combat
+susceptible to race 40A [33]. A virulent pathotype,
+this phenomenon.
+40-1 syn.62G29-1was isolated from the Nilgiris in 1990
+(Bhardwaj et al, 1990), which overcame the geneSr24
+Possible forces involved in evolution
+before the cultivars Vaishali (DL784-3) in 1993 (NEPZ)
+and Vidisha (DL788-2) in 1996 (CZ) were commercially New pathogenic races may emerge through sexual
+deployed. A new race in group 117 syn.37G3 was hybridization, mutation, heterokaryosis and somatic
+detected showing virulence for Sr37 [34]. Virulence hybridization or race flora shifts may happen when
+40-2 syn. 58G13-3 collected from Karnataka state in races are introduced from neighbouring countries as a
+2006 overcame the resistance of Sr25 [35]. large number of urediospores are produced by the rust
+
+--- PAGE 4 ---
+132 S. M. S. Tomar et al. [Vol. 74, No. 2
+fungi. The role of sexual hybridization was ruled out, The frequent arisal of new pathotypes render the
+as epidemiological studies on wheat rusts done by cultivars susceptible and each wheat zone in India
+Dr. K. C. Mehta showed that alternate hosts of wheat has different pathotypes showing a definite distribution.
+rusts do not exist in India. Mutations being random The distribution of pathotypes and their frequency has
+and continuous in nature have been implicated as been worked out periodically [55, 56]. The races of
+possible mechanism giving rise to new patterns of leaf rust commonly distributed across the country
+virulence(s). Many workers since then, have expressed during the last 15 years are: 12-4, 12-5, 12-7, 77-1,
+that mutations play an important role in Puccinia spp. 77-2, 77-5, 77-9, 104A, 104-2 and 104-3, 162A, 162-1
+Johnson and Newton [45] and Sharma and Prasada and 162-2 of Puccinia triticina, whereas stripe rust
+[46] indicated that changes in pathogenicity may occur races, namely, I, L,T, U, 47S102, 47S103, 46S102,
+either through mutation or parasexuality in wheat rusts. 78S84, 46S119 and 67S64 are commonly occurring
+Studies with asexual stages done by Flor [47] also across the zones prone to Puccinia striiformis. The
+provided information that virulence changes occurred stem rust is a problem of warmer areas and for last 30
+due to mutations in the natural rust population. Flor, in years the races 21-1, 40A, 40-1, 40-2, 117-A, 117-1,
+fact, was the first to report induced mutations for 117-2, 117-3 117-4 117-5 and 117-6 have been
+virulence in rust fungi in Melampsora lini. Later, an identified. At different times, distribution pattern of
+important observation made by Watson [48] indicated races has been different in the zones with some races
+that the chance of emergence of new pathotypes related occurring with >60 of frequency [57]). Varying degree
+to the earlier biotypes of a race is greater than for the of prevalence of different races has been reported in
+change of an entire race. Similar observations have different years [24, 56, 58-61].
+also been made in India. Later, Gabriel et al. [49]
+Generally, when a new pathotype evolves, it
+suggested that if genes function for specific avirulence
+takes few years for its population to become
+then mutations to increase virulence against specific
+predominant. Nayaret al. [62] reported that pathotypes
+genes should be more frequent than mutations to
+77A and 77A-1 identified in 1974 and 1976,
+decreased virulence. However, Statler [50] reported
+respectively, became predominant during late 1980s
+mutations to avirulence when he used N-methyl-N’-
+and about 38% of samples in 1990 contained the above
+nitro-N-nitrosoguanidine (MNNG) on uredospores. In
+races. Pathotypes 77-5 and 104-2 of leaf rust identified
+addition, most avirulent mutants have very little or no
+in 1991 [63] continues to have very high frequency.
+sporulation and can easily be lost in a screening
+programme in the presence of normal parental
+In a given time there are not more than 2-3 races
+sporulation. However, there is no evidence that new
+of any wheat rust prevailing across the zones. Sinha
+races have arisen through mutation in nature in India.
+et al. [57] reported 96% of samples carried 40A and
+Somatic hybridization may also play a significant role
+40-1 pathotypes of stem rust in southern hills zone.
+in producing genetic variation, particularly in
+The moderate to high incidence of particular rust was
+association with hyphal fusion and nuclear exchange.
+sporadic and localized. Also most of the time, the
+Several such new races of leaf rust have been
+stem rust appears at the terminal stage of crop growth
+identified by various workers [51, 52].
+and hence, not of much consequence. However, stripe
+rust is a real threat in north western India, while leaf
+The rusts, being obligate parasite requires the
+rust is a potential threat all over the country. The low
+live host. Hills of southern and northern India and,
+incidence or no incidence of rust is mainly ascribed to
+neighbouring country Nepal act as foci, from where
+existing diversity of resistance genes present in the
+dissemination takes place to peninsular and central
+cultivars grown in a mosaic pattern in each wheat zone.
+India as well as Indo-Gangetic plains [53, 54]. The
+nature of the pathogen and diversity of virulence in
+Gene postulation
+the population, availability of genetic resistance and
+its diversity, screening methodology, breeding and The work on postulation of genes present in the
+selection procedure for tracking resistance in a given varieties prior to their release was initiated in the
+environment are some of the important factors to be beginning of 1980s [64]. The pedigree analysis
+considered for breeding resistant varieties and their indicated further evidence for the presence of the
+deployment. Presently about 126 races comprising postulated genes. Genes for leaf rust resistance,
+32 of stem rust, 49 of leaf rust and 28 of stripe rust namely, Lr1, Lr3, Lr10, Lr14a or Lr22, Lr15 and Lr26
+are being maintained at DWR, RS Flowerdale [10]. were detected either independently or in combination.
+
+--- PAGE 5 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 133
+The presence of resistance genes, Yr2, Yr7, and Yr9 Variety HD2329 (developed by V.S. mathur)
+for stripe rust; Sr5, Sr7a, Sr8, Sr11 and Sr31 for released in 1982 was postulated to carry Lr13, Lr10
+stem rust in various combinations were also postulated. and Lr34 and some additional genes for leaf rust
+Leaf rust races in India were identified based on the resistance,Sr8b, Sr9b andSr11 for stem rust andYr2
+response of 13 hosts with different Lr genes [65]. and Yr18 providing resistance against stripe rust [27,
+However, during the early phase of resistance breeding 80], The durability to leaf rust in HD2329 may be
+i.e., before the introduction of Mexican dwarfs, stem attributed to the presence of Lr13 and Lr34 together.
+rust pathotypes virulent on Vernal, Khapli and Kota Several workers have reported that Lr34 interacted
+were detected. These isolates were virulent on Sr9d favourably with Lr13 [81, 82]. Variety HD2285 released
+and Sr9g, however, another allele Sr9e showed in 1983 was also equally popular under late sown
+differential behavior. Stem rust resistant Australian conditions, which carried a combination ofLr23, Sr9b,
+varieties Gabo and Ridley were identified to carrySr11 Sr11 andYr2 genes [27]. In Peninsular Zone, a highly
+and the same resistance was introgressed into Indian adapted genotype named HD2189, carrying the
+genotypes. Timstein was also used in Indian breeding combination of Lr13, Lr34, Sr2, Sr8a, Sr11, Yr2, is
+programme [37]. The gene Sr30 present in Mentana still in cultivation occupying a significant area since
+(Sr8a) and Festiguay was overcome by new races its release in 1979 [32].
+[66]. The evolution of new races continued and the
+Prior to the release of varieties carrying 1BL.1RS
+resistance ofSr5, Sr8b, Sr11 andSr30 was overcome.
+translocation, a few most popular Indian wheat
+The release of the cultivar Arjun in 1970 carrying
+varieties, namely, C306 (Yr2KS), NI5439 (Sr11),
+Lr13 [67] provided a high degree of adult plant
+Kalayansona (Lr13, Sr11, Yr2KS), WL711, HUW234
+resistance to leaf rust and led to the decline of the
+(Lr14a, Sr9b, Sr11, Yr2Ks), Sonalika (Lr13, Sr2, Sr11,
+area sown to Sonalika and Kalyansona (both carrying
+Yr2Sk), HD2285 (Lr23, Sr5, Sr9b, Sr11 and Yr2),
+Lrl3) by 1976. Though, Saini et al. [68] identified
+HD2329 (Lr13, Lr10, Lr34, Sr8b, Sr9b, Sr11, Yr2 and
+additional factor for resistance in Arjun, however, the
+Yr18), Lok 1 (Lr13, Sr9b, Sr11, Yr2Ks) and WH147
+identity of the additional gene(s) could not be
+(Lr13, Sr7, Sr11, Yr2Ks) [83-85] occupied major area
+established. A variety Kundan, postulated to carryLr34
+across the wheat zones in the country. These
+andLr23 [69, 70] released in 1985 maintained its level
+genotypes might also have carried unidentified
+of resistance to leaf rust for a very long period even
+additional resistance genes as indicated by Nayar et
+though several new pathotypes evolved subsequently.
+al. [27, 32]. Two major and relevant changes in stem
+Sawhney and Sharma [71] reported that Lr34 mainly
+rust race profile have been the detection of Sr24 and
+exhibited an infection type 3 to many pathotypes of
+Sr25 virulences. A pathotype 40-1 (syn.62G29-1)
+leaf rust in the seedling, but showed moderate
+virulent onSr24 was detected in 1990 [86], whileSr25
+susceptibility (30-60MS) at adult stage [72]. The adult
+became ineffective to a pathotype 40-2 (syn.58G13-
+plant resistance gene Lr34 has been found to be
+3) collected from Karnataka state in 2006 [35].
+associated with a stripe rust resistance geneYr18 [73,
+Similarly, the changes in pattern of leaf rust races
+74] and Sr57 [75]. This gene combination probably
+have also appeared as virulence(s) against Lr9, Lr19
+was introduced in Indian wheat varieties during 1960s.
+and Lr28 have been detected. These pathotypes did
+No systematic work to incorporate race specific
+not pose a threat to wheat cultivation as they have
+resistance to stripe rust has been started in India,
+remained in low frequency and confined to a specific
+though derivatives were identified to possess stripe
+area. In some of the cultivars carrying 1BL.1RS
+rust resistance other than that controlled by specific
+translocation, genes Sr5 and Sr2 have also been
+genes [76]. Historically, the introduction of dwarf
+postulated [27] along with Sr31. Since the gene Sr31
+varieties viz., Kalyansona and Sonalika carrying
+is highly effective in seedling stage against all the
+Yr2+A genes provided resistance to the then prevalent
+prevailing races of stem rust, it obscures the seedling
+races of stripe rust. The genesYr2 andYr6 have been
+resistance exhibited by Sr2 and Sr5.
+postulated in a number of Indian varieties [76-78].
+However, these genes including Yr7 have been The most frequently identified leaf rust resistance
+reported ineffective in north as well in south India [72]. genes in the Indian wheats are Lr13 in bread wheat
+The gene Yr7 floating in Indian cultivars prior to 1990 and Lr23 in durum genotypes. However, after
+was reported to be ineffective against many stripe rust introduction of 1BL.IRS,Lr26 and Lr34 were identified
+pathotypes previously [79]. as the most frequent and valuable genes. Many
+cultivars carried two and three gene combinations and
+
+--- PAGE 6 ---
+134 S. M. S. Tomar et al. [Vol. 74, No. 2
+very few possessed four genes (Fig. 1). The information associated with leaf tip necrosis (Ltn1), a morphological
+generated over a period of time reveals that the genes marker. The cultivars carrying Lr26 have been
+listed here have the potential to provide durable occupying a major area under cultivation in India.
+resistance in combination. Sawhney et al. [87]
+After the introgression of 1B.1R translocation,
+suggested that the genes Lr10 andLr23, when added
+many cultivars were released in the wheat growing
+to the Chinese Spring background provided a good
+countries. This translocation was very frequently used
+source for durable resistance. After the suitable gene
+in breeding programmes across the world. In India,
+combination, namely,Lr26+Lr1, Lr26+Lr23, Lr26+Lr34,
+too, many cultivars like HS240, HUW206 and MACS
+Lr26+Lr34+Lr1 were suggested, most of the wheats
+2496 were released. One of the selections of this
+carried these gene combinations and were found very
+cross (IBL-1RS) was released as PBW343. This
+effective for a long time. Lr34 is an important gene
+cultivar became so popular that it occupied about 7
+providing resistance to multi-pathogen [75]. It has also
+million hectare [90] area in NWPZ and NEPZ. More
+been shown to confer resistance to powdery mildew
+than 50 Sr genes have been designated so far, but
+and spot blotch [88, 89] caused by Bipolaris
+most commonly used in India have been Sr2, Sr11,
+sorokiniana. Earlier Singh [73] identified thatLr34 was
+Sr31 and Sr24 in bread wheat; and Sr2, Sr7b, Sr9e,
+Sr11 andSr12 among durum wheat [32, 37, 91]. While
+only a few stripe rust resistance genes such as Yr2,
+Yr9 and Yr18 have been the most frequent. Of late,
+Yr27 has also been postulated in some of the
+genotypes e.g. PBW343, PBW373 and HS490 [92].
+Wheat cultivation in India
+Wheat is being grown in India from 2300-1750 B.C.
+[93] as evidenced from the cultivation in Sind and
+Fig. 1. Frequency of cultivars each carrying one, two,
+Punjab during the Harappan period. The excavations
+three and four genes for leaf rust resistance
+at the ancient site of Mohan-Jo-Daro (the remains of
+Indus Civilization) revealed the carbonized grains
+belonging to a sub-species ofTriticum aestivum L. i.e.
+Triticum compactum [94, 95] or/and Triticum
+sphaerococcum (Indian shot wheat) which were in
+cultivation in that area about 5000 years back [96].
+This indigenous wheat has now practically gone out
+of cultivation. India is admirably suited for cultivation
+of the finest quality of both soft and hard wheat. Indian
+landraces and improved cultivars have been used in
+several countries as source of useful traits contributing
+towards earliness, tolerance to abiotic stresses and
+Fig. 2. Frequency of cultivars carrying single leaf rust grain quality. Genetic improvement in respect of grain
+resistance genes quality, particularly hardness of grain in soft wheat
+grown in western nations was brought in by introducing
+genes from Indian landrace Hard Red Calcutta which
+was also involved in the pedigree of Canadian wheat
+Marquis [96].
+Early introductions
+To enhance wheat production in India, introduction of
+exotic wheats had taken place towards the end of 19th
+and beginning of 20th century. Testing of material was
+Fig. 3. Frequency of cultivars carryingLr13, Lr23, L26 started at Kanpur (1880-81), Nagpur (1887) and
+and Lr34 genes alone or in combination with Lyallpur (1901) followed by Pune (1903-04) [97].
+other leaf rust resistance genes
+Australian wheat No. 27 was introduced during 1905-
+
+--- PAGE 7 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 135
+06 followed by cultivar Bena, Federation, Gabo and Systematic work on race analysis and testing of
+Ridley. Later, Padova I and Padova II were introduced varieties against wheat rusts in India had started in
+from Italy during Mid 1930s [98]. Ridley was superior 1931 [18, 19] and has continued since then [24].
+or equal in yield in comparison to some Australian Simultaneously, screening of varieties in seedling stage
+(Yalta, Seewari etc.) and Indian wheat varieties. in glass house had also taken place to identify resistant
+Therefore, Ridley was recommended for cultivation ones that led to the selection of NP790, NP796, NP797
+after testing during 1948-51 at multi-locations in and NP846. With a view to test the varieties against
+Himachal Pradesh, Uttar Pradesh, Punjab and West multiple diseases, plant pathological screening
+Bengal. Both these varieties showed resistance to nurseries were started in 1969 in hot spot locations
+black, brown and yellow rusts during the trials [22]. Since 1967, disease surveillance has been
+conducted at Wheat Breeding Sub-station, Shimla in conducted by the All India Co-ordinated Wheat
+1951-52 [99]. The early wheat breeders were conscious Improvement Programme at Indian Agricultural
+enough to protect their wheat varieties from fungal Research Institute, New Delhi [23], using mobile and
+diseases. All these wheats were tall as the concept of trap plot nurseries. The work on rust resistance was
+dwarf wheats was not conceived prior to the started in three stages. In the first stage, when no
+introduction of Mexican dwarf wheats such as Lerma suitable resistant stocks were available for
+Rojo 64 and Sonora 64 during early 1960 in India. hybridization, rust losses were sought to be minimized
+by introducing rust tolerant varieties. In the second
+Early work on breeding in India
+stage, the attention was devoted to the production of
+strains possessing resistance to individual rust and in
+Plant breeding in India started in response to British
+third stage attempts were made to achieve a
+Industrialists rather than from any initiative by the Govt.
+combination of resistance to all the three rusts. Rust
+of India or by the Indians [100]. Systematic work on
+resistant sources such as, Khapli, Kenya 184, Kenya
+wheat improvement in India started only during the
+first decade of 20th century when the Agricultural Ploughman for black rust, Frontiera, Frontana, Bowie
+Texas, Mentana and Tremez Molle for brown rust and
+Research Institute was established by Albert Howard
+Ceres Klein, Klein Cometa, Frondosa and Spalding’s
+and GLC Howard in 1905 at Pusa Bihar. Howard and
+Prolific for yellow rust and exotics like Gabo, Gaza,
+Howard [101] had developed some improved varieties.
+Yaqui 53, Timstein (Lr23) (resistant to black and brown
+Subsequently, the research on wheat started at Niphad,
+rusts), Rio Negro, La Prevision (for brown and yellow
+Shimla, Gurdaspur, Durgapura, Kalyani and Indore.
+rusts) from other countries were also used in
+During the early phase, the varieties were developed
+hybridization programme to introduce rust resistance
+through pure line selection from landraces. At Pusa,
+in Indian varieties. In the first attempt, rust tolerant
+four varieties were first isolated viz., Pusa 20, Pusa
+varieties like NP710, NP718 and NP761 were
+21, Pusa 22 and Pusa 23 and later Pusa 4 and Pusa
+developed and released. Breeding for rust resistance
+12[100] . In this effort, the varieties Pusa 4, Pusa 12,
+continued which led to the evolution of genotypes such
+Type 9, Type 8a, C13, C46, AO13, Ekdania 69, Motia,
+as NP783 and NP784 (Democrat x PbC518). Later on
+Gulab, Arnej 206 etc. were developed. Ch. Ram Dhan
+the efforts were concentrated to develop genotypes
+Singh, who worked closely with Albert Howard
+with diverse resistance involving more than two
+developed C518 and C591 after 1926.
+parents. NP809 was released from a cross [(Democrat
+Rust resistance breeding x PbC518)-F9 x (Spalding’s Prolific x NP114)-F9] x
+A breeding programme to develop rust resistant E220, which combined resistance to rusts and loose
+varieties was initiated in 1934. After 18 years of work smut [103]. With the available knowledge of different
+at IARI, the variety NP 809 resistant to all the three types of resistance, Indian wheat breeders were using
+rusts was evolved under a planned programme. Due these sources and were successful in developing
+to the lack of knowledge about causal organisms and suitable varieties.
+their physiological races and requisite information
+Types of resistance
+regarding the rust epidemiology in India, the breeding
+of rust resistant varieties had little value. The problem Amongst various types of resistance described in
+of breeding superior rust resistant varieties by literature, majority belongs to race-specific major
+incorporating resistance available only from otherwise genes. A large number of resistance genes have been
+agronomically unsuitable exotic wheats was a very identified (>55 of stem rust, > 70 of leaf rust, >48 of
+complex and long term project [102]. stripe rust) and catalogued [104] and most of these
+
+--- PAGE 8 ---
+136 S. M. S. Tomar et al. [Vol. 74, No. 2
+have been shown as race specific resistance genes disease [117]. A combination of several genes may
+associated with hypersensitive reaction in the host. confer durability of resistance on the premise that
+This type of resistance has been commonly utilized components such as increased latent period, smaller
+in breeding pragrammes. It is observed that this type pustule size, reduced number of uredia per unit area
+of resistance is short lived due to evolution of new etc. may contribute towards slow development of rust.
+races [105]. Flor [106] described that race-specific Cultivars namely, HP1102, HP1209, HW741, HW971
+resistance is conditioned by the interaction of specific carrying Lr13 in combination with Lr34 or Lr23 were
+genes in the host with those of the pathogens. slow rusters and produced moderate infection type
+Stakman et al. [107] described immunity as the against 77-1, 77-2 and 104 races of leaf rust [118,
+absence of visible lesions on the host plant. Robinson 119]. HD2189 showing adult plant resistance for more
+[108] observed lesions on leaves after the pathogen than 30 years in peninsular India carries race-specific
+infection but no colonization of pustules on host could genes Lr13, Lr17, Lr23 and a race non-specific gene
+be recorded. It is generally agreed that plants immune Lr34. In response against different leaf rust races,
+to diseases are immune to infection by the pathogen. genes Lr12, Lr13, Lr22 and Lr22b showed race
+Gene Lr28 showed immunity in India over a very long specificity but also provided adult plant resistance to
+period, even flecks were not observed on the host cultivars throughout the world including India [72, 120-
+leaves. Many of the genes for hypersensitive reaction 122]. Race-specific genes viz., Lr1, Lr3, Lr10, Lr13,
+can produce an immune response to some rust races Lr23, and Lr26 are commonly found alone or in
+and visible fleck infection types to other cultures. Van combination among Indian cultivars (Figs. 2 and 3)
+der Plank [109] put forward the concept of vertical e.g., GW322, NIAW34, HD2329, HS420, VL832 (all
+(race specific) and horizontal resistance (race bread wheats) and A-9-30-1, PDW233, PBW34 and
+nonspecific). Vertical resistance in wheat is effective GW1189 (all durums) etc. show adult plant resistance
+from seedling stage onwards while horizontal against one or more virulent and widely prevalent
+resistance is often effective at adult plant stage [108] pathotypes 12-2, 77-5 and 104-2 [123]. These cultivars
+and effective against a wide spectrum of rust races. carriedLr13+ orLr13+Lr34+ combination and showed
+Parlevliet [110] described it as partial resistance or adequate level of APR.
+slow rusting ,associated with race non-specificity and
+is often referred as adult plant resistance (APR). We need to acknowledge and appreciate the
+Slowing effect on disease development may be success of the slow rusting, minor gene based adult
+attributed to resistance controlled by minor genes [111]. plant resistance approach. Tomar and Menon [124]
+identified some Indian cultivars expressing slow
+Some of the genes exhibit moderate or development of rust at adult plant stage. Besides many
+intermediate type of resistance, when the seedling exotic stocks showing resistance at adult plant stage
+produces 1 to 3 type of reaction. Such genes minimize include the Australian cultivar CSP44 and Indian
+the intensity and sporulation at adult plant stage. It genotype VL404 exhibited low reactions (40MSS and
+has also been observed that genes governing 30S) to leaf rust in adult stage [72] which was later
+resistance can also be suppressed by non-allelic genes attributed to presence of genes Lr48 and Lr49,
+e.g., the resistance ofLr23 is inhibited by a gene present respectively [125]. Bansal et al. [126] confirmed the
+in Thatcher [112] and powdery mildew resistance gene presence of durable leaf rust resistance gene Lr34 in
+Pm8 is suppressed by Su-Pm8 located in 1A CSP44 and VL404 using tightly linked markercsLV34.
+chromosome of wheat [113]. Genes for resistance, A recessive gene Lr48 has displayed adult plant
+when introgressed from alien species frequently show resistance against the leaf rust pathotypes of sub-
+diluted effectiveness in the hexaploid wheat continent. This recessive gene has been combined
+background or completely suppressed [114]. with a race-specific gene Lr24 in the background of
+popular cultivar PBW343 to enhance durability of
+Adult plant resistance/durable resistance
+resistance [127]. Indian wheat cultivars and some
+While studying stripe rust of wheat, Johnson [115, derivatives from wheat x T. timopheevi were identified
+116] introduced the term durable resistance, which with APR against virulent pathotypes of leaf rust
+refers to resistance that has remained effective in resistance. Test of allelism demonstrated that cv.
+cultivars for a very long period. In other terms, this WR544 and a T. timopheevi derivative Sel. T3073
+resistance remains effective during the prolonged and possessed APR genes different from that of Lr13 and
+widespread use in an environment favourable to Lr34 present in Kundan and Thatcher [128]. The slow
+
+--- PAGE 9 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 137
+rusting is observed in other thanLr34 genotypes such in resistance in some cultivars [142]. The gene Yr18
+as Pavon76, which carries Lr46 [129]. This gene also is inseparable with Lr34 and it interacts favourably
+functions similar to Lr34 [130]. Nayar et al. [32] withYrA [138]. Stem rust resistance geneSr2 is another
+analysed that about 20% genotypes from India such gene which is widely present among wheat
+possesses Lr34. Independent loci conferring APR or varieties and provides enhanced durable resistance
+slow rusting against leaf and stripe rusts were identified in combination with other resistance genes possibly
+distributed over 5 chromosomes in a population derived due to interaction between them [143]. Interactions
+from Avocet S/Pavon [131]. Our observations at between race specific resistance genes with minor
+Wellington (India) are that the linked APR genesLr46/ undesignated genes are also reported [144]. Many gene
+Yr29 present in Pavon76 and Diamond Bird produced interactions have also been reported to suppress the
+10MR-20MS and 10S reactions at adult plant stage to resistance [114, 145-147].
+leaf and stripe rusts, respectively. Similarly, RL6077
+Genetic linkages
+carryingLr67/Yr46 exhibited 30MRMS reaction to leaf
+rust and 20S to stripe rust. The genotype Parula The linkage between useful genes has come handy to
+carrying Lr34, Lr46 and Lr68 [132] showed 20 MR to the breeders in that attempts to incorporate a particular
+leaf, 20S to stripe and 40MSS to stem rust against gene automatically brings along another useful gene.
+prevailing pathotypes in the Nilgiris. Sivasamy et al It is happening because more than one desirable genes
+[133] identified 36 Indian gernplasm lines of which five are linked to have pleiotropic properties. One of the
+carried Lr46, another five possessed Lr67 and seven most popular and perhaps most widely used linked
+lines carried the combination of Lr34 and Lr67. The gene segment is that transferred from Secale cereale
+77-5 of leaf rust and I of stripe rust are dominant races spontaneously. The rye segment carries genes for
+at this hot spot location. The genes Lr46 and Lr67 resistance to stem, leaf and stripe rusts and powdery
+have not yet been postulated among Indian cultivars. mildew (Sr31 Lr26 Yr9 Pm8). This alien segment is
+Many breeding programs are using these genes in presumed to have genes influencing physiological traits
+developing cultivars with slow rusting resistance for leading to higher yield as evidenced by the number of
+all three rusts. Stripe rust resistance genesYr11, Yr12, varieties being cultivated world over including India.
+Yr13, Yr14, Yr16 and Yr18 have been characterized The other useful linked gene complexes, namely,Lr34/
+as APR genes [134-137]. Stocks carrying these genes Sr57/Yr18/Pm38/Ltn,Lr24/Sr24, Lr37/Sr38/Yr17, Lr25/
+showed APR against stripe rust flora present in the Pm7, Lr16/Sr23, Lr20/Sr15, Lr46/Yr29, Lr21/Sr33, Sr2/
+Nilgiris [72]. Except Yr18, all are widely distributed Lr27, Sr31/Lr26/Yr9/Pm8, Lr13/Yr27, Sr9g/Yr7, Sr17/
+among European winter and spring wheats. An Pm5, Sr15/Lr20/Pm1, Sr38/Lr37/Yr17, Sr33/Lr21,
+incompletely dominant gene YrA in Avocet has also Sr34/Yr8, Sr36/Pm6, Lr57/Yr40,Lr67/Yr46are known.
+shown APR against Mexican race Mex96-11[138]. Out of these, onlyLr34/Yr18/Pm38/Ltn,Lr24/Sr24, Sr2/
+Lr2/Pbc, Sr31/Lr26/Yr9/Pm8 and Lr13/Yr27 have been
+Gene interaction for durable resistance
+successfully and commercially exploited in India.
+It is presumed that the durable resistance is a result Several cultivars (Table 1) carrying an useful alien
+few gene combinations acting in manner of novel segment with Lr24/Sr24 occupied a total of about 15
+association. The genes Lr13 and Lr34 providing leaf million ha (Table 2) over a period of 20 years. Another
+rust resistance might have come in Indian germplasm block of genetically linked genes Lr34/Yr18 providing
+from Frontana, an American variety. The gene Lr34 durable resistance has been in use in commercial
+has been reported to interact in a complementary cultivars in India. Stable linked genes Lr19/Sr25, Sr36
+manner with other resistance genes [70, 139]. The and Pm6 have been utilized in a few Indian cultivars
+genotype Chinese Spring showed partial resistance [148]. The association of Lr34 with adult plant stem
+under field conditions, which is ascribed to the rust resistance in Canada [149] and India [71] and
+presence of Lr34, Lr12 and Lr31. The resistance in also with stripe rust resistance geneYr18 [73, 74] has
+cultivar Gatcher was reported to be due to not only aided wheat breeding but assisted the
+complementary interaction between seedling genes identification of genetic diversity in wheat. The Lr34 is
+Lr27 and Lr31 [140]. These genes also showed also associated with a gene manifesting leaf tip
+enhanced resistance at adult plant stage possibly due necrosis (Ltn) [73]. Segments carrying Sr2, Lr34 and
+to interaction [87]. The seedling gene Lr13 has been Lr46 have been identified to have linkage with many
+shown interactive with other genes such as Lr16 and other genesviz.,Sr2/Yr30/Lr27/Pbc1,Lr34/Yr18/Sr57/
+Lr34 [82, 141] and the combination has shown durability Pm38/Sb1/Ltn1 and Lr46/Yr29/Sr58/Pm39/Ltn2
+
+--- PAGE 10 ---
+138 S. M. S. Tomar et al. [Vol. 74, No. 2
+Table 1. List of released varieties carrying specific leaf rust resistance gene(s) Lr24/Sr24 based on gene postulation
+and pedigree and their breeders seed production over the years
+Name of the variety Year and the Adaptation Pedigree Yield Total breeders
+zone for which potential seed production
+released (q/ha) over the years
+from
+1993-2012
+DL784-3 (Vidisha) 1993, NEPZ LS, IR Kalyansona*4/TR380-27* 4/3 #Ag/3/ 59.8 275.1
+HW2004 (Amar) 1995, CZ TS, RF C306*7/TR380-14*7/3 Ag #14 28.3 3340.4
+DL788-2 (Vaishali) 1996, CZ TS, IR K7537/HD2160//HD2278/Lr24//K4-14 56.0 1707.8
+HW2045 (Kausambi) 2002, NEPZ LS, IR HD2402*6/Sunstar*6/C80-1 55.3 236.5
+HD2781 (Aditya) 2002, PZ TS, RF BOW/C306//C591/HW2004 23.6 13.6
+HI1500 (Amrita) 2002, CZ TS, RF HW2002*2/HW1042/Strampalli/PNC5 30.3 1278.5
+MP4010 2002, CZ LS, IR Angostura 88 53.6 1566.6
+Raj4037 2003, PZ TS, IR DL788-2/Raj3717 59.3 5417.0
+HD2851 2003, Delhi TS, IR CPAN3004/WR426//HW2007 64.1 1342.7
+(Pusa Vishesh)
+HD2833 (Tripti) 2004, PZ LS, IR PBW226/HW1042//HD2285 59.3 223.0
+NW1067 2004, UP TS, IR, AST TR380-16-30614/CHAT ‘S’ 49.8 90.0
+HI1531 2005 CZ TS, RF, LIR HI1182/CPAN1990 39.8#, 974.5
+40.0@
+COW(W)-1 2005, TN TS, RIR HD2646/HW2002A/CPAN3057 44.5 170.0
+HD2888 2005, NEPZ TS, RF C306/T. shpaerococcum//HW2004 38.3 111.3
+(Pusa Wheat)
+AKAW3722 (Vimal) 2005, Vidarbha (MH)TS, IR WH147/ Sunstar*6/C80-1 57.3 94.5
+AKAW4627 2011, PZ LS, IR WH147/ Sunstar*6/C80-1 60.9 18.0
+NEPZ= North Eastern Plains Zone; CZ= Central Zone; PZ= Peninsular Zone;SHZ= Southern Hills Zone; NCR= National Capital Region;
+U.P.= Uttar Pradesh; Mah.= Maharashtra; Vid.= Vidharbh; PTN= Plains of Tamil Nadu;TS= Timely Sown; LS= Late Sown; IR= Irrigated;
+RF= Rainfed; RIR= Restricted Irrigated; LIR=Late Restricted Iriigation,# = Under rainfed conditions,@ = Under limited irrigation condition
+providing resistance against multiple diseases [150- on traditionally developed wheat varieties mainly for
+152]. The genes Lr34/Yr18/Sr57 conditioned subsistence agriculture, which continued till early
+resistance to leaf rust, stripe rust and stem rust along 1960s. The official system of variety testing, release
+with other diseases such as powdery mildew for a and notification of new varieties started in the 1960s.
+long period in Canada also [153]. The genotypes The All India Coordinated Wheat Improvement Project
+carrying Lr67/Yr46 showed 20% reduction in mean (AICWIP) was established in 1961. The Central Varietal
+powdery mildew severity [154]. The phenomenon of Release Committee (CVRC) and State Variety Release
+linkage facilitates simultaneous introgression of genes, Committees (SVRC) were also established
+permitting postulation of genes in case the matching simultaneously. Multi-locational testing was also
+virulence for other linked gene is not available. adopted in wheat breeding with the aim to identify
+diverse sources of resistance. Though multi-locational
+Ecology and pattern of varieties in different wheat
+testing may not be the perfect system for identifying
+zones
+diverse sources but in India, this kind of testing has
+A large number of improved wheat cultivars suited to shown great promise in Indian wheat breeding
+different agro-ecological conditions have been released programme. The lines that exhibited resistance at
+in India since the inception of systematic research in multi-locations indicated low average coefficient of
+the early 1900. In the first era, the emphasis was given infection and often possessed major and minor genes
+
+--- PAGE 11 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 139
+Table 2. Estimation of area covered by the varieties carryingLr24
+Variety Total breeder Certified Area Remarks
+seed seed (q) covered (ha)
+production (q)
+HD2781 13.60 12240 12240
+AKAW4627 18.00 16200 16200
+Certified seed :
+NW1067 90.00 81000 81000
+Ratio of breeder seed to Foundation seed is 1: 30 and
+AKAW3722 94.48 85032 85032
+from foundation seed to certified seed is 1: 30.
+HD2888 111.25 100125 100125
+Thus breeder seed x 30x 30 = Certified seed quantity.
+COW(W)1 170.00 153000 153000
+Area covered:
+HD2833 223.00 200700 200700
+Assumption that 100 kg seed is needed for 1 ha.
+HW2045 236.45 212805 212805
+1q certified seed for =1 ha
+DL784-3 275.10 247590 247590
+Thus
+HI1531 974.50 877050 877050
+Total estimated area that can be covered by BSP of
+HI1500 1278.50 1150650 1150650 above varieties = 15.2 m ha
+HD2851 1342.70 1208430 1208430
+MP4010 1566.62 1409958 1409958
+DL788-2 1707.80 1537020 1537020
+HW2004 3340.40 3006360 3006360
+Raj4037 5417.00 4875300 4875300
+Total 16859.40 15173460 15173460
+Source: DWR, Karnal
+for resistance. The era of modern agriculture started and lower altitude hills in Jammu and Kashmir,
+with the introduction of short statured, high yielding, Himachal Pradesh, Uttarakhand (excluding Terai
+photo-insensitive cultivars that transformed agriculture region), Sikkim, West Bengal and Manipur. Yellow rust,
+and led to the “Green Revolution” and also enabled leaf rust, and powdery mildew are the prevailing
+the wheat revolution to be sustained over the years. diseases, hill bunt and BYDV may also appear.
+However, stem rust is also observed sporadically. After
+Agro-ecological zones of wheat in India Ridley and different NP varieties, Sonalika was highly
+adapted variety occupying a major area. The varieties,
+After analyzing a number of factors such as
+Girija (HS1097-17) and Shailaja (HS1138-6-4) were
+physiography, climate, geology, vegetation, soils, land
+released as early as 1973. Improved varieties namely,
+use and cropping patterns, India was initially divided
+HS420, HS295, HS375, VL738, HS251, HS240, HS490
+into 9 agro-climatic regions for wheat cultivation,
+and VL892 are being cultivated in the zone. Some
+namely, northern hills, northern, north-western, north-
+varieties viz., SKW196, HS365 and VL832 are being
+eastern, eastern, central, south eastern, peninsular
+suitably grown in higher altitudes. Resistance genes
+and southern hills zones (Murthy and Pandey, 1978.
+Lr10, Lr13, Lr23, Lr26 and Lr34 for leaf rust and Yr2,
+However, looking at the regional peculiarities of some
+Yr9 and Yr18 for stripe rust are postulated in the
+areas and the need, later on six zones namely viz.,
+cultivars grown in this zone. Although, stem rust is
+Northern Hills Zone (NHZ), North-Western Plains Zone
+not a problem of this zone due to low temperatures
+(NWPZ), North-Eastern Plains Zone (NEPZ), Central
+and non congenial environments for the sporulation,
+Zone (CZ), Peninsular Zone (PZ) and Southern Hills
+the genotypes grown in this zone carry resistance
+Zone (SHZ) were recognized [155].
+genesSr2, Sr5, Sr8b, Sr11 and Sr31 genes. In recent
+years the prevailing pathotypes of stripe rust in this
+Northern Hills Zone
+zone are 78S84, 46S119 and 67S64, while 104-2 and
+The zone is constituted mainly of the areas of higher 104-3 of leaf rust occur.
+
+--- PAGE 12 ---
+140 S. M. S. Tomar et al. [Vol. 74, No. 2
+North Western Plains Zone Sacc. (Shoem)] and leaf rust are the major thrust areas.
+Spot blotch (Bipolaris sorokiniana) is a serious problem
+This agro-ecological zone is comprised of states of
+of this zone. Short winter, early monsoon, high
+Punjab, Haryana, Western Uttar Pradesh, (excluding
+humidity and pre-harvest sprouting of grains are some
+Jhansi division), Rajasthan (excluding Kota and
+of the characteristic features of this zone. The
+Udaipur divisions), Delhi, Tarai region of Uttarakhand,
+prominent varieties grown in this zone are: HUW206,
+Jammu and Kathua districts of J & K, Paonta Valley
+K8027, HUW234, HP1633 (Sonali), DL784-3 (Vaishali),
+and Una district of Himachal Pradesh. Cultivars grown
+K9107, DBW39, NW2036, HD2733, DBW14,
+in this zone are of dwarf stature carrying both Rht1
+MACS6145 (HW2034), and HD2888. Recently,
+and Rht2. After the Green Revolution, the prominent
+varieties viz., CBW38, DBW39, HD2985, K307,
+cultivars grown in this zone are Sonora64, PV18,
+Raj4120 and HI1563 are being cultivated. Leaf rust
+Kalyansona, Sonalika, HD2329, HD2285, WL711,
+pathotypes 104-2, 104-3 and 77-5 are prominent,
+PBW343, HD2687, PBW550, PBW373, PBW502,
+whereas stem rust is sporadically identified from this
+UP2338, WH542, DBW17, Raj3765, DBW16, C306,
+zone. This zone is also not affected by yellow rust but
+PBW175, PBW396 and HD2851. Currently, varieties
+recently 46S119 race of stripe rust has been identified
+viz., HD2967, HD3059, PBW590, DPW621-50,
+with insignificant impact on wheat crop. The genes
+UP2425, WH291, WH1021 and PDW314 (durum) are
+postulated in the varieties of this zone are:Lr10, Lr13,
+in cultivation. The prevalent races of leaf rust are 12-
+Lr23 andLr26, which are providing effective resistance
+4, 12-7, 77-1, 77-5, 104-2 and 104-3, while that of stripe
+to leaf rust, whereas for stem rust the genesSr2, Sr5,
+rust are 46S119 and 78S84. Stem rust rarely appears
+Sr7a, Sr11, and Sr31 have been identified. After the
+and that too at very late stage or does not appear at
+introduction of Veery derivatives in this zone during
+all in this zone. Before the deployment of commercial
+the year 1983 (HUW206), at present many varieties
+cultivars involving Veery (1BL.1RS translocation
+carry 1BL.1RS translocation. Prior to introduction of
+possessing genes Sr31/Lr26/Yr9/Pm8) in 1992, the
+Secale cereale derived gene Lr26, the gene Lr9 was
+cultivars were mostly carrying the genes Sr2, Sr5,
+deployed in 1992 through the release of a variety Sonali
+Sr9e, Sr11 for stem rust, Lr1, Lr13, Lr23, Lr34 for leaf
+(HP1633). It provided effective resistance for a brief
+rust andYr2, Yr2KS, andYr18 for stripe rust. Although,
+period till a virulence 77-7 (biotype of race 77) of leaf
+the cultivar HUW206 carrying 1BL.1RS translocation
+rust was identified.
+was deployed in NEPZ in 1983, the cultivars carrying
+this translocation were continuously released since Central Zone
+1992 in this zone. The zone is vulnerable to stripe and
+Considerable agro-ecological diversity exists in this
+leaf rusts. The rust resistance genes Lr13, Lr26 and
+zone comprising states of Madhya Pradesh, Gujarat,
+Yr9 became ineffective in 1972, 1983 and1996,
+Chhattisgarh, Rajasthan (Kota & Udaipur Divisions)
+respectively. However, the varieties released after this
+and Bundelkhand region (Jhansi Division) of Uttar
+period carried diverse resistance genes. The geneLr24
+Pradesh and parts of Rajasthan, which is
+transferred from a backcross line HD2329*6/TR380-
+characterized with tall and dwarf wheats (Rht1, Rht2),
+14*7/3Ag#14 was first deployed in 2004 in variety
+combination of input responsiveness, efficiency (high
+HD2851 developed indigenously from a cross
+fertility irrigated) medium input responsiveness (low
+CPAN3004/Hy65//HW840/ HD2329*6/TR380-14*7/
+fertility and rainfed) and recently limited irrigation area
+3Ag#14. HD 2851 (Pusa Vishesh) is a quality wheat
+has also been identified. Stem rust resistance genes,
+producing fine lustrous grains suitable for both chapati
+Sr2, Sr5, Sr9e, and Sr11 along with the combination
+and bread making.
+of Sr2+ Sr24 prevail, while for leaf rust, the genes,
+Lr10, Lr13, Lr23, Lr34 andLr24 are commonly present.
+North Eastern Plains Zone
+The durum wheats carry unique resistance to leaf rust
+The agro-ecological zone with diverse ecological, hot [156]. Two genesviz.,Lr14a andLr23 have originated
+and humid conditions is constituted of Bihar, eastern fromT. durum but other genes such asLr3, Lr53, Lr61
+Uttar Pradesh, Jharkhand , West Bengal (excluding and Lr64 occur among both common and durum
+the hills) and Assam. Cultivars of semi-dwarf stature wheats. The leaf rust races, namely, 12-4, 12-7, 77-1,
+carrying dwarfing genes are grown. Resistance to foliar 77-2, 104A, 104-2, 104-3 162A, 162-1 and 162-2 and
+blights like Alternaria, Helminthosporium, stem rust races 40A and 117-6 are prominently
+[Cochliobolus sativus(anamorph, Bipolaris sorokiniana occurring in this zone. The zone is free of stripe rust
+
+--- PAGE 13 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 141
+as no pathotype has been identified so far. Prominent HW2044 (Lr24) and Co W(W)-1 are being grown
+varieties in cultivation are: HI365, Sujata, C306, presently. For a long time, Khapli wheats and the
+WH147, Lok-1, HI977, HI1077, HI8381(d), HI8498(d), improved varieties of T. dicoccum such as NP200,
+HI8663 (d), MPO1215 (d), GW322, GW366, HI1418, NP201 and NP202 were grown. To contain the rust
+HI1454, HI1544, DL788-2, HW2004, HI1500, HI1531, inoculum multiplication, some of the prominent
+MP4010, MP1203, MP1215 and HD2932. varieties, namely, Safed Lerma, Chhoti Lerma, HW517,
+HW741, HW978 and HD2135 were recommended for
+Peninsular Zone
+cultivation in these hills.
+This agro-ecological zone comprising Karnataka and
+Gene Deployment
+Maharashtra states where hot and dry climate and
+comparatively short duration winter prevails, early It is expected that by increasing genetic diversity in
+maturing and thermo-tolerant varieties are most the field the losses due to rusts are likely to be
+suitable for cultivation. T. dicoccum is also being curtailed. While detailed knowledge of the genetic basis
+cultivated in sizeable area (mainly in Karnataka state). is not essential for an effective resistance breeding
+Stem rust and leaf rust resistance is of prime [157], much can be gained if the genetics of resistance
+importance in this zone; leaf blight appears is known. Browning et al. [158] proposed the use of
+occasionally. The leaf rust races prevailing during the vertical resistance gene(s) of crown rust for deployment
+last few years are: 12-4, 12-5, 12-7, 77-1, 77-2, 77-5, in different geographical areas to minimize the risk of
+77-9, 104-2, 104-3, 162, 162A and 162-2, while among epidemic in United States. McIntosh [159] advocated
+stem rust races only 40A is prominent. Stripe rust the use of overlapping oligogenic resistance or the
+does not occurr in this zone. The glutenin sub-unit combinations of oligogenes which exhibited low
+composition of wheat commonly cultivated in this zone coefficient of rust infection. Gene deployment is a
+is 2*, 2+5, 17+18 (i.e., glu-1 score 8/10). This zone is promising and effective strategy to curtail the rust
+important from epidemiological point of view, as the epidemics. Like other countries, the existence of a
+spores of stem rust and leaf rust from main foci are Puccinia path in the Indian subcontinent was
+disseminated here for further movements to the central established [160]. It was earlier suggested to deploy
+plains and beyond. Presently the varieties NI5439, specific gene or gene combinations in each zone [161].
+HD2833, HD2781, HD2932, HD2987, AKAW4627, Therefore, strategically devised gene deployment can
+HI8663, MACS6222, MACS6273, NIAW34, NIAW917, be followed in central and peninsular India against stem
+NIDW295, PBW596, RAJ4037, RAJ4083, UAS304 and rust of wheat. Similar possibilities exist in the Indo-
+UAS415 are grown in this zone. The varieties Gangetic Plain for managing leaf rust also [162].
+predominantly carry stem rust resistance genes Sr2,
+The strategy for gene deployment along the
+Sr9e, Sr11 and recently Sr24 and Sr31.
+“Puccinia path” for managing stem and leaf rust of
+wheat has been proposed by Nagarajanet al. [41] and
+Southern Hills zone
+Bahadur and Nagarajan [163] following the
+This small zone is comprised of Niligiri and Palani effectiveness of resistance genes and the distribution
+Hills, plains of Coimbatore, Salem and Erode districts of pathotypes. Bahadur et al. [164] advocated the
+of Tamil Nadu. This zone has insignificant contribution use of resistance genes, namely,Sr24, Sr31 andSr36
+to total wheat production. However, the zone attains a for stem rust and Lr9, Lr19, Lr24 and Lr34 for the
+paramount importance as the Nilgiri and Palney hills management of leaf rust. Stripe rust resistance gene
+constitute the main foci for stem rust and leaf rust Yr9 provided resistance for a very long period in India
+that spread to the neighbouring wheat growing areas but now has become ineffective due to evolution of
+in Karnataka. All the three rusts, powdery mildew, leaf new virulences. Deployment of genes such as Yr5,
+and glume blotch are the major problems. A large Yr10 and Yr15, which are individually as well as
+number of races of all the rusts evolved here knocking collectively effective against the prevailing races would
+down the resistance genes. Wheat is cultivated under be an appropriate strategy to check the losses due to
+both irrigated and rainfed conditions. In the hills, T. stripe rust. Virulence against Yr5 was reported in
+dicoccum (Samba/khapli wheat) and bread wheat Australia [165] and India [80]. The geneYr10 originating
+varieties are cultivated, while in the plains only T. from Turkish bread wheat has also been defeated due
+aestivum varieties are grown. Although, a number of to emergence of a new virulence in Canada [166] but
+wheat varieties have been released but only HW1985, no virulence has been detected yet in India.
+
+--- PAGE 14 ---
+142 S. M. S. Tomar et al. [Vol. 74, No. 2
+Rust resistant Mexican wheats Lerma Rojo and India during late 1970s. These genes were observed
+Sonora 64 were introduced after 1962 and the cultivars, to be very effective against the virulences of respective
+Sonalika and Kalayansona selected from segregating rust and powdery mildew pathogens hence their
+materials were grown on large scale shaping the Green utilization in breeding programme began. Since they
+Revolution. Through these varieties, rust resistance were late in flowering (winter wheats) and produced
+genesLr1, Lr3, Lr10 andLr13;Sr2, Sr5, Sr11 andYr2 red kernel, their use was restricted. Even before the
+were deployed [27, 167]. The susceptible cultivars were deployment ofLr26+ combination of genes, a virulence
+replaced rapidly by new releases. A successful, though matching it was observed at Wellington (India) in the
+unintentional, deployment for stem rust resistance is beginning of 1980s and later confirmed in 1987 [62].
+the large scale cultivation of HD2189 in Peninsular Changes in the population of Puccinia triticina have
+India which is known to carry Sr57/Lr34/Yr18 along been recorded regularly in India and therefore, a number
+withSr2 andSr11. HD2189 also carriedLr13. Presently, of pathotypes with different avirulence/virulence
+this cultivar is resistant to Indian stem rust pathotypes. combinations have evolved since the deployment of
+Another cultivar DWR162 carrying Sr31 was released Lr26. All the cultivars released had shown differential
+in 1993 in PZ. So, the inoculum which spreads from reaction to leaf rust, which may be due to the presence
+Karnataka or Nilgiris is not able to multiply as it lands of additional resistance genes in them. Benno gave
+on the resistant cultivars. Consequently, three popular low coefficient of infection at multi-location [173]; the
+cultivars of Central Zone, namely, Lok-1, Sujata and low level of resistance was perhaps due to the
+WH147, though susceptible, are protected due to lack presence of a new virulent pathotype 77-1 in the natural
+of transported inoculum. In addition resistant cultivars, population [62]. Subsequently, four new pathotypes
+HW2004, HI1500 (both rainfed wheats sown early) and viz., 12-1, 12-3, 77-3 and 107-1 virulent on Lr26 were
+DL788-2 (timely sown) carrying Lr24/Sr24 are being identified [28, 29, 174] from 1983 to 1986. In spite of
+cultivated on large scale in the central zone. To avoid virulences identified for Lr26, the utility of this
+any expected rust epidemic, wheat breeders need to translocation was not lowered by its ineffectiveness.
+diversifyLr24 based leaf rust resistance in central zone The wheat-rye 1BL.1RS translocation has been most
+as presence of Lr24 in early sown varieties HW2004, extensively exploited for the development of cultivars
+HI1500 and HI1531 and timely sown variety HI1544; in India and other parts of the world. The first variety
+and in DL788-2 and MP4010 (late sown) poses a HUW206 carrying these genes was released for
+potential threat due to its continuity in time and space; general cultivation in 1983 in the North Eastern Plains
+particularly in view of occurrence of Lr24 virulence in Zone, where both stem rust and stripe rust were not a
+neighbouring Nepal [168]. problem. A cultivar DWR162 carryingLr26 released in
+1993 for PZ was resistant to leaf rust for many years.
+Lr26/Sr31/Yr9/Pm8 (1BL.1RS translocation)
+This is not unique but perhaps may be the first
+example when an alien gene deployed in 1993 on a
+Spontaneous centric fusion translocation between
+large scale was rendered ineffective in India prior to
+wheat and rye was identified by Zeller [169] conferring
+its adaptation. No doubt that the geneLr26 has played
+spectacular resistance to multiple diseases (Bluthner
+a very crucial role in providing durable resistnace and
+and Weinrich, 1978 cited by Gale and Miller [170],
+protecting wheat from any epidemic threat to stable
+such as leaf rust, stem rust, stripe rust and powdery
+wheat production. Although, the resistamce was
+mildew. Earlier, Bartos and Bares [171] identified
+overcome shortly after its deployment, the gene still
+cultivars Salzmunder, Bartweizen and Weique which
+provided effective resistance in combination with other
+carried the linked genes. A sister line of these cultivars
+genes viz.,Lr1, Lr3, Lr10, Lr23 andLr34. Out of about
+Neuzutch (carried complete 1R chromosome) was
+60 varieties released so far, 19 varieties carry
+involved in the evolution of Russian winter wheat
+Lr26+Lr23 combination. This spontaneous beneficial
+cultivars, Kavkaz, Aurora, Besostaya2 and
+translocation exhibited superior agronomic properties
+Skorospelka carrying 1BL.1RS interchange
+and heterotic effect and threfore, increased yield,
+chromosome. Although in Europe the geneLr26derived
+stability and wider adaptability not only in India but
+from Secale cereale L. was an important source of
+elswhere too [175]. The breeding of 1BL.1RS
+resistance, but virulent strains of leaf rust appeared
+translocation was easy without any cytological problem
+soon after cultivars with this gene were released [172].
+associated with it [176]. Therefore, the incorporation
+The genetic stocks, namely, Benno, Kavkaz, Aurora,
+of these genes through breeding was done on the basis
+Clement, Skorospelka 35 carrying 1BL.1RS
+of resistance during selection and not that these genes
+translocation (Sr31/Lr26/Yr9/Pm8) were received in
+
+--- PAGE 15 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 143
+were deliberately pyramided. But these genes were Lr24/Sr24
+deployed because these seem to be associated The Agropyron elongatum derived rust resistance
+(particularly, 1RS) with increased yield [177]. genes Lr24/Sr24 conferred effective resistance to leaf
+and stem rusts for many years [72, 185, 186] against
+Stem rust resistance in wheat cultivars carrying
+the prevailing race flora in the Nilgiris, India. The
+Sr31 remained effective globally for more than 30
+resistance ofLr24/Sr24has been extensively exploited
+years, but an isolate ofPuccinia graminis tritici virulent
+to develop commercial cultivars in the USA and South
+on this gene was first identified in Uganda in 1999
+Africa [187]. The linked genes Lr24/Sr24 have been
+[178]. Later on it was named as TTKSK (Ug99) and
+reported ineffective to some of the races of leaf and
+its variant TTKST was virulent toSr24 [179]. The wide
+stem rust in South Africa, South America and North
+spread cultivation of cultivars with 1BL.1RS
+America [111, 188-191] but the resistance exhibited
+translocation led to the evolution of new races of P. by Lr24 continues to be very effective against Indian
+striiformis also. leaf rust races in seedling as well as adult stage [72,
+124, 192]. Although, Samborski, [193] expressed his
+A stripe rust race overcoming Yr9 was first
+opinion that exotic genes for resistance are not better
+identified in east Africa in 1986 and subsequently
+than other genes if they are used singly.
+migrated to South Asia [180]. However, Li et al. [181]
+reported breakdown ofYr9 in the cultivar Lovrin in China A vigourous programme of transferring the
+before 1986. The geneYr9provided durable resistance effective alien genes was undertaken at IARI Regional
+for a long period of time in spite of the migration of Station, Wellington in 1980. However, DL784-3
+virulence from across the northern border in the 1990s. (Vaishali) was the first variety carryingLr24/Sr24 using
+It was a significant development and a major concern donor TR380-27*4/3Ag#14 and released in 1993 for
+of the breeders because the Yr9 resistance was timely sown, irrigated conditions in the NWPZ. With a
+deployed on large area. The resistance to powdery different donor TR380-14*7/7/3 Ag#14 another variety
+HW2004 was released in 1995 [194] for moisture
+mildew associated with 1BL.1RS was rapidly
+stress conditions in CZ, which became most favoured
+overcome by new races at very early stage of
+geneotype with the farmers. Since then, about 18
+deployment [182, 183]. In UK, the combination of Yr6
+varieties having Lr24/Sr24 for different ecological
+and Yr9 gave resistance to all the races before 1987,
+conditions ranging from moisture sterss environments
+however, a combined virulence occurred on these two
+to irrigated, and timelysown to late sown conditions
+genes on a cultivar Hornet resulting in a small scale
+have been relaesed and notified in different zones and
+epidemic [184]. Another combination of Yr7 and Yr9
+states (Table 1). Tomar and Menon [186, 192]
+present in several CIMMYT cultivars showed
+transferred Lr24 into 19 Indian cultivars using
+resistance in several countries but later on, virulence
+backcross breeding and a few of them were released
+developed independently in more than one place.
+as cultivars. It is evident that the release of a large
+Heavy infection ofYr9 virulence was observed in some
+number of varieties with Lr24 indicate that alien race
+of the adjoining countries, where replacement of this
+specific gene Lr24 has no impediment on yield. The
+gene variety could not be practiced. In India, the
+popular belief that alien genes reduce the yield potential
+release of PBW343 at the time of prevalence of Yr9
+of a genotype [195] is not tenable, if the selection in
+virulence proved very useful as it was found resistant
+segregating populations is carefully made.
+due to presence of additional gene Yr27. Presently,
+The plains of central India are the route of
+three Yr9 virulence(s) have been identified which are
+migration of stem and leaf rust uredospores to the
+spreading in the North and North western parts of the
+main wheat growing areas of northern India. Since,
+country as a large number of genotypes with Yr9
+the rainfed crop in central India is early sown, the
+released during the past 20 years (PBW343, HD2687,
+inoculum built up on susceptible cultivars poses a
+UP2338) have become susceptible and so are the
+major threat to the timely sown crop of central and
+other genotypes carrying Yr9. Recently, timely sown
+northern plains. To check the rust infection in this
+wheat variety HD2967 carrying minor gene based
+secondary source, cultivation of HW2004 is economic
+resistance is replacing varieties carryingYr9 in NWPZ. and effective answer. So far 18 varieties carryingLr24
+Late sown variety HD3059 released for NWPZ also have been released in India since 1995 and hitherto,
+showed low average coefficient of infection against approximately 15 m ha area has been occupied by
+yellow rust. these cultivars (Tables 1 & 2, Fig. 4) as per the Breeder
+
+--- PAGE 16 ---
+144 S. M. S. Tomar et al. [Vol. 74, No. 2
+elongatum conferred total immunity to Indian leaf rust
+races at seedling stage [196] and also exhibited
+resistance at adult plant stage [72] for a long time at
+hot spot location, Wellington in the Nilgiris south India.
+The virulence(s) onLr19were detected in Mexico [199]
+and Russia [200]. Two cultivars viz., PBN142
+(HD2189/NI917//Agatha) and WH533 (Agatha/
+Yacora17) were released for general cultivation in 1989
+(Maharashtra state) and 1993 (Haryana state),
+respectively. The presence of Lr19 in PBN142 and
+WH533 is indicated from their pedigree as one of the
+parents involved is Agatha. Detection of a stem rust
+virulence against linked gene Sr25 raised concerns
+Fig. 4. Breeder seed production of wheat varieties
+about its usefulness but the virulence has remained
+carrying Lr24 (1993-2011)
+confined to a very small area. Singh et al. [201]
+observed that 7D.7Ag segment with Lr19/Sr25
+seed indent records. In addition to this, the area
+increased grain yield potential by 10-15% in a range
+covered by cultivars carryingLr24/Sr24 could be more
+of genotypes. India remained free from virulence
+as there is always a possibility of informal movement
+attacking Lr19 till 2005, when a new virulence 77-8
+of seeds among/between the farmers. Till date, no
+(253R31) appearing close to the pathotype 109R31
+virulence against Lr24 has been reported from India.
+[62] was detected [202] from Karnataka and Gujarat
+In India, a virulent biotype 40-1 of stem rust states. However, pathotype 77-8 is avirulent to Lr9,
+was isolated from the Nilgiris in 1989 [86], well before Lr23,Lr24 and Lr26 and is not commonly occurring in
+its deployment of Sr24 in 1993. Sr24-virulent culture India, hence the gene still may provide effective
+detected from Wellington has remained confined to resistance.
+this area for more than 20 years. Even within Nilgiris
+Lr28
+this virulence is not predominant even though present.
+Therefore, it is not necessary that the evolution of a The gene Lr28 transferred from Aegilops speltoides
+new rust race occurs under selection pressure only, Tausch. has not been used on a large scale, although
+as it is evident from the ineffectiveness of Lr26 and it exhibited a high degree of resistance in seedling
+Sr24 when both these genes were overcome by new and adult stage for many decades in India [124] and
+virulence(s) before they were deployed. in Europe [203, 204] and other ecological zones.
+Although, no detrimental effects appear associated
+Lr9 with the presence of Lr28, the durability of resistance
+GeneLr9 (fromAegilops umbellulataZhuk.) conferred is likely to be low [205]. A variety MACS 6145
+seedling resistance to a number of Indian leaf rust (HW2034) with Lr28 utilizing a translocation CS 2A/
+pathotypes and was also effective in adult stage [124, 2M #4/2 was released in India for rainfed conditions
+196]. India relaesed a cultivar Sonali (HP1633) with in NEPZ [206].Kumar and Raghavaiah [207] reported
+Lr9 in north eastern region for late sown irrigated that the geneLr28as integrated in the backcross lines
+conditions in 1992. Sonali has been postulated to carry [72, 192] neither carried any undesirable linkage drags
+stem rust resistance genes, Sr2, Sr7a, Sr11+ and nor affected yield of the lines. It does not show any
+Yr2+ for stripe rust. The resistance conferred by disadvantage in yield. However, a new virulent
+Transfer (Lr9) was overcome by a virulence in 1972 pathotype 121R60-1 overcoming the resistance ofLr28,
+[197] in United States of America. In India also, a new which appears closely related to the most prevalent
+pathotype virulent onLr9 was identified after deploying pathotype 121R63-1 (77-5) has been reported by
+it in 1992 [198] and the variety could not spread. More Bhardwajet al. [208]. TheLr28 is still a potential gene
+over this gene unlikeLr24 does not combine with yield which can be utilized in combination of other genes
+and hence was not utilized on large scale in Indian which are effective against this particular race.
+wheat breeding programme.
+Current status of resistance breeding
+Lr19/Sr25
+If India had not experienced frequent rust epidemics,
+The gene Lr19 (Agatha) transferred from Agropyron it is because of the cultivation of diverse genotypes
+
+--- PAGE 17 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 145
+carrying different resistance genes. The current status cultivars HD2733 and HD2967 are being improved by
+of rust resistance breeding involves both conventional transferring multiple rust resistance genes utilizing
+and molecular breeding approaches including QTL MAS. Effective gene for stripe rust resistance (Yr15)
+mapping. Efforts are being made since long time to has been introgressed into a popular but rust
+utilize wild relatives to develop novel germplasm. Wild susceptible cultivar HD2329 [237].
+species viz., Triticum timopheevii and its mutant
+Currently, the cultivar HD2967 is occupying a
+species T. militinae [209, 210], Ae. speltoides [210,
+large area in NWPZ. It exhibits resistance to all the
+211], Ae. markgrafii [212], Ae. triuncialis [213], Ae.
+three rusts at adult plant stage. A high degree of APR
+ovata[214, 215], and Ae. umbellulata [216, 217] have
+against most virulent and prevalent races 77-5 and
+been exploited for leaf rust resistance. Useful genetic
+104-2 is ascribed to minor gene based durable
+diversity is being continuously harnessed from wild
+resistance [238], although it has been postulated to
+relatives of wheat to diversify diseases resistance in
+carryLr13+ which alone is not effective against above
+wheat [218-221]. Kuraparthy et al. [222] transferred
+mentioned races of leaf rust. Identification and mapping
+leaf rust and stripe rusts resistance Lr57/Yr40 from
+of rust resistance genes is crucial for development of
+Aegilops geniculata into common wheat and mapped
+effective and durable resistance in wheat. The apparent
+them on specific chromosome 5DL [223]. Another
+effectiveness of these genes is observed in Indian
+major gene Lr58 conditioning resistance to leaf rust
+bread wheat genotypes, hence the search for this type
+was transferred from Aegilops triuncialis into common
+of novel or similar type of resistance in the durum or
+wheat and has been mapped on 2BL chromosome
+hexaploid state should be intensified.
+[224]. Some QTLs conferring adult plant resistance to
+stripe rust were introgressed fromT. monococcum and
+Impact of gene deployment on wheat production
+T. boeoticum [225] which have been mapped on
+in India
+specific chromosomes [216]. Quantitative trait loci
+governing broad spectrum resistance to rust are also India has touched record production levels
+being identified and mapped [218, 226]. Bhojaraja continuously from 2006-07 to 2011-12 (Table 3 and
+[227] mapped the Secale cereale - derived gene Lr45 Fig. 5) crop season and after marginal decrease in
+on 2A and developed PCR based co-dominant total wheat production in 2012-13 [239], it is expected
+markers. Codominant microsatellite markers linked to to touch new record of 95.85 mt during 2013-14 (3rd
+Lr25 have also been identified on 4BL chromosome Advance estimates, DAC, GOI). In recent years, wheat
+[228]. A gene for leaf rust resistance inTriticum durum has achieved relatively higher production stability as
+var. Trinakria has been identified and mapped on 5BS compared to other cereal crops. Only marginal increase
+chromosome [229]. Similarly, stem rust resistance in wheat area is recorded but the strategic deployment
+genes have been mapped on chromosomes 5DL and of rust resistance genes is crucial in sustaining the
+2BL in a bread wheat stock WR95 [230]. Pyramiding production levels. Further, enhancing productivity and
+of major genes using marker assisted selection in production of wheat could be achieved if the minimum
+agronomically suitable cultivars is also being pursued enabling production environment is provided to bridge
+[127, 231-234] to prevent the breakdown of resistance the yield gap. Besides, several other factors such as
+and the pyramided lines are being tested at multi- increasing irrigation, developing short duration varieties
+locations for their yield potential. Resistance genes application of balanced fertilizer and nutrients, etc.,
+have also been incorporated through conventional cultivation of rust resistant varieties may be most
+breeding methods, which have later been confirmed protective of crop production avoiding rust epidemics.
+molecularly [235]. Leaf rust resistance genes Lr19/ The North Western Plains Zone, the wheat bowl of the
+Sr25 andLr28 are pyramided in the background of cv. country, has been given more emphasis by release of
+HD2687 carrying 1BL.1RS translocation using marker number of latest wheat genotypes having diversified
+assisted breeding [232]. Cook*6/C80-1, an Australian gene combinations for rust resistance specifically for
+line carries Lr19/Sr25 plus a DNA segment carrying stripe rust. Among these, promising cultivars are HD
+Sr36/Pm6 fromTriticum timopheevi was used as donor 2967, HD3059, DPW 621-50 and WH 1105 which
+for Lr19. The pyramided line showed more than 90% carries minor gene based resistance to all the rusts.
+genomic similarity with recurrent parent, HD2687. The strategic planning to control stripe rust in the NWPZ
+Another popular cultivar HD2932 has been improved through deployment of resistant cultivars and chemical
+for multiple rust resistance by marker assisted transfer control has been crucial in sustaining the productivity
+of gens Lr19, Sr26 and Yr10 [236]. Similarly, popular levels. As wheat productivity depends on the
+
+--- PAGE 18 ---
+146 S. M. S. Tomar et al. [Vol. 74, No. 2
+Table 3. Recent wheat production trends in India resistance; YrA, Yr2, Yr2KS, Yr2 (SKA), Yr9, Yr18,
+Yr27 for stripe rust and Sr2, Sr 5, Sr7b, Sr8a, Sr9e,
+Year Area (m ha) Yield (t/ha) Production (m t)
+Sr11, Sr 24, Sr 31 for stem rust resistance are
+2001-02 26.34 2.76 72.8 commonly occurring.
+2002-03 25.2 2.61 65.8
+Conclusion
+2003-04 26.59 2.71 72.2
+2004-05 26.38 2.6 68.6 In the past four decades, much has been
+2005-06 26.48 2.62 69.4 accomplished in controlling the wheat rusts in India.
+A principal reason for the progress has been the number
+2006-07 27.99 2.71 75.8
+of trained individuals working on the problem in each
+2007-08 28.04 2.8 78.6
+wheat zone. This collective effort of plant pathologists
+2008-09 27.75 2.91 80.7 and plant breeders in developing resistant cultivars
+2009-10 28.46 2.84 80.8 and understanding disease epidemiology has gradually
+2010-11 29.07 2.99 86.9 reduced the magnitude and frequency of epidemics.
+Use of knowledge of pathogen variability generated
+2011-12 29.87 3.18 94.9
+thus far, formed the basis of strategy for deployment
+2012-13 30 3.12 93.5
+of resistance genes in the field. The emergence of
+2013-14 30.61 3.12 95.9 new races of rusts require continued efforts to deploy
+*3rd advance estimates of GOI new resistance genes. It is obvious that gene
+management in field has considerable promise for
+sustained control of rusts. The popular Indian wheat
+cultivars Kalyansona, Sonalika, HD2329, Lok1,
+HD2285, HD2189, PBW343, PBW373 and recently
+HD2967 have diverse genes for rust resistance. Mega
+varieties dominated in India despite release of a large
+number of varieties. In India the resistance genes have
+been fairly and properly managed. The diversification
+of cultivars in a mosaic pattern in each zone,
+intentionally or unintentionally, resulted in strategic
+deployment of resistance genes which contained rust
+infection. It has often been difficult to withdraw popular
+susceptible cultivars over an entire epidemiological
+area because of market demand and economic
+Fig. 5. Recent wheat production trends in India
+benefits. The cooperation between pathologists and
+breeders is to be maintained so that the rusts do not
+pose a major threat to wheat production in India. India
+competition of new emerging rust pathotypes and the
+has the potential to produce >100 million tonnes in
+rate of deployment of rust resistance genes, the
+the absence of a rust epidemics, however, some
+judicious gene deployment singly or in combination
+apprehensions have been expressed in the world [240-
+has checked the spread of stem and leaf rust
+242] against achieving such a target due to races of
+inoculums to the wheat belt of the country, particularly
+rusts acquiring more virulence. However, synergy
+in Indo-Gangetic plains occupying more than 20 million
+between pathologists and breeders can overcome this
+ha area under wheat crop. The Indian wheat
+hurdle and achieve this projection..
+programme has efficiently addressed the strategy to
+deploy rust resistance genes and the success of such
+Future prospects
+strategies can be envisaged from the fact that there
+were no major wheat losses due to rusts in India for Breeding program for disease resistance still requires
+last 40 years when neighboring countries (1994-96) strengthening in the perspective of climate change.
+and countries like United States of America (1998) The effective control of the wheat rusts has been largely
+faced rust epidemics. Presently, major genes due to the exchange of improved germplasm, which
+Lr1, Lr3, Lr10, provides a vital source of genetic variation. The major
+d e p lo y e d in In d ia n w h e a t c u ltiv a rs a re
+Lr13, Lr14a, Lr23, Lr24, Lr26, Lr34 for leaf rust contributor to Indian wheat programme is International
+
+--- PAGE 19 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 147
+Maize and Wheat Improvement Center (CIMMYT) 2012-13. Project Improvement Report, Directorate
+which is sharing the advanced material. The impetus of Wheat Research, Karnal, India, pp. 104.
+on the high yielding cultivars must continue and the 3. Barclay A. 1892. Rusts and mildews in India. J. Bot.,
+emphasis on disease resistance may be even higher. 30: 1-8.
+Appropriate management of the host resistance genes 4. Mehta K. C. 1950. Control of rust epidemics of wheat
+through deployment of resistant cultivars in different in India- a national emergency. Sci. Cult.,15(7): 263-
+geographical regions and gene pyramiding are the 270.
+suitable strategies to increase the durability of 5. Nagarajan S. and Joshi L. M. 1975. A historical
+resistance. Use of durable resistance will be a good account of wheat rust epidemics in India and their
+strategy for providing agronomically acceptable option significance. Cereal Rusts and Powdery Mildew Bull.,
+3: 29-33.
+to farmers. Wider application of the genes having
+minor phenotypic effect is advocated. Migration of rust 6. Vasudeva R. S. and Prasada R. 1948. Cereal rusts
+strains from adjoining areas is important. Hence, and their control. Bd. Agri. India, crops and Soils
+Wing Publication.
+constant vigil and monitoring of rust is to be
+continuously done. Also monitoring crop health and 7. Joshi L. M., Srivastava K. D. and Ramanujam K.
+1975. An analysis of brown rust epidemics of 1971-
+management of the food resources is likely to get
+72 and 1972-73. Indian Phytopathology (Astr.), 28:
+greater emphasis as the pressure on land increases.
+137.
+The use of race-specific rust resistance in 8. Nagarajan S.2008.Intellectual property rights as an
+development of cultivars can routinely be followed with option to promote excellence in agriculture. 38th Lal
+cautious approach in wheat breeding, keeping in mind Bahadur Shastri Memorial Lecture, IARI, 7th February,
+2008.
+the continual evolution of new races or biotypes of the
+pathogen. There are a number of examples of cultivars 9. Nayar S. K., Prashar M. andBhardwaj S. C.1997.
+with single gene, race-specific resistance became Mannual of current techniques in wheat rusts.
+Research Bulletin No.2: Pp32. Regional Research
+susceptible in a short span of time. At the same time,
+Station, Directorate of Wheat Research, Flowerdale,
+these major genes have provided long lasting
+Shimla 171002.
+resistance and therefore, the use of the race-specific
+10. Gangwar O. P., Bhardwaj S. C., Khan H., Prasad P.
+resistance should not be discouraged and these genes
+Singh S. V. and Kumar S.2013.Bharat mein gehun
+need not be dumped. In this endeavour both race-
+ke ratua rog sthiti evam niyantran ranniti. Shodh
+specific and non race-specific resistance could be
+Bulletin sankhya 6, 31prashth (In Hindi). Directorate
+combined. The basic objective should be to reduce of Wheat Research, Regional Station, Flowerdale,
+the selection pressure for virulence in the pathogen. Shimla, Himachal Pradesh, India.
+Search for new resistance genes from across the 11. Milus E. A., Kristensen K. and Hovmoller M. S.
+genera and species must be intensified. A lot remains 2009. Evidence for increased aggressiveness in
+to be learned in the areas of both applied and basic recent wide spread strain ofPuccinia striiformis f. sp.
+research. tritici causing stripe rust of wheat. Phytopathology,
+97: 344-351.
+Acknowledgement 12. Chen X. 2005. Epidemiology and control of stripe
+rust on wheat. Can. J. Plant Pathol.,27: 314-337.
+Authors gratefully acknowledge Dr. M. Prashar,
+13. Joshi L. M. 1976. Recent contributions towards
+Mahyco, Jalna, Maharashtra for his critical comments
+epidemiology of wheat rusts in India. Indian
+and useful suggestions for improving the manuscript.
+Phytopathology, 29: 1-16.
+References 14. Srivastava K. D., Joshi L. M. and Singh D. V. 1984.
+Losses in yield components of certain cultivars due
+1. Anonymous. 2012. Progress Report of All India to leaf rust of wheat. Indian Phytopathology,37: 96-
+Coordinated Wheat and Barley Improvement Project 99.
+2011-12. Vol.I. Crop Improvement (Eds: Vinod Tiwari,
+R. Chatrath, G. Singh, B.S. Tyagi, S. Sareen, Raj 15. Mehta K. C. 1925. Yellow and brown rusts of wheat.
+Kumar, S.K. Singh, Satish Kumar, Charan Singh, K. A preliminary note on their annual recurrence. Proc.
+Venkatesh, A. Verma and Indu Sharma), Directorate 12th Indian Sci. Congr., 1925, pp. 191.
+of Wheat Research, Karnal, India, pp. 308. 16. Mehta K. C. 1931. Cereal rust problem in India.
+2. Anonymous. 2013. Progress Report of All India Indian J. agric. Sci.,1: 302-305.
+Coordinated Wheat and Barley Improvement Project 17. Pal B. P., Vasudeva R. S. and Kohli S. P. 1954.
+
+--- PAGE 20 ---
+148 S. M. S. Tomar et al. [Vol. 74, No. 2
+Breeding rust resistant hill wheats in India. Indian 1990-94. Indian J. agric. Sci.,66: 621-630.
+Council of Agricultural Research, New Delhi,
+31. Law C. N. 1981. Chromosome manipulation in wheat.
+Research Series No. 5. pp. 52.
+Chromosomes Today, Volume 7, George Allen and
+18. Mehta K. C. 1940. Further studies on cereal rusts in Unwin, 1981. pp. 194-205.
+India. Imperial Council of Agricultural Research, 32. Nayar S. K., Nagarajan S., Prashar M., Bhardwaj
+Monograph, pp. 14. S. C., Jain S. K. and Datta D. 2001. Revised catalogue
+19. Vasudeva R. S., Prasada R., Lele V. C., Joshi L. M. of genes that accord resistance toPuccinia species
+and Pal B. P. 1962. Rust-resistant Varieties of Wheat in wheat. Res. Bull. No. 3, 48pp. Directorate of Wheat
+in India. Indian Council of Agricultural Research, New Research, Regional Station, Flowerdale, Shimla,
+Delhi. India.
+20. Mehta K. C. and Pal B. P. 1940. Rust resistant 33. Bahadur P. 1986. Physiologic specialization in wheat
+wheats for India. Nature,146: 98. rust. In: Problems and progress of wheat pathology
+in South Asia (eds. L.M. Joshi, D.V. Singh and K.D.
+21. Gupta A. K., Nagarajan S. and Rana R. S. (eds.)
+Srivastava) Malhotra Publishing House, New Delhi
+1989. Genetics and Wheat Improvement. Proc. 3rd
+pp. 69-91.
+National Seminar on Gnetics and Wheat
+Improvement, Shimla, May 8-10. 1985. 34. Bhardwaj S. C., Nayar S. K., Prashar M Kumar
+and Singh S. B.1994. Further variation in 117 group
+22. Joshi L. M., Saari E. E., Gera S. D., Ramanujam K.,
+of pathotypes ofPuccinia graminis tritici in India. Pl.
+Rangaraju R. Chowfla S. C., Srivastava K. D. and
+Dis. Res.,9: 91-95.
+Mayee C. D. 1973. Reports of Fourth Plant
+35. Jain S. K., Prashar M., Bhardwaj S. C., Singh S. B.
+Pathological Screening Nursery. Wheat Pathology
+and Sharma Y. P. 2009. Emergence of virulence to
+Series No.1, Indian Agricultural Research Institute,
+Sr25 ofPuccinia graminis f.sp.tritici on wheat in India.
+New Delhi.
+Plant Disease,93(8): 840.
+23. Joshi L. M., Saari E. E., Gera S. D. and Nagarajan S.
+36. Anonymous. 1986. Results of Coordinated
+1974. Survey and epidemiology of wheat in India.
+Experiments. Plant Protection (Eds. Singh et al.)
+Current Trends in Plant Pathology. Department of
+Directorate of Wheat Research, Karnal.
+Botany, University of Lucknow, Lucknow.
+37. Bhardwaj S. C. 2011. Resistance genes and adult
+24. Singh S., Goel L. B., Nayar S. K., Sharma S. K. and
+plant rust resistance of released wheat varieties of
+Chatterjee S. C. 1979. Prevalence and distribution
+India. Research Bulletin No. 5: 31 pp. Regional
+of physiologic races of wheat rusts in India during
+Station, Directorate of Wheat Research, Flowedale,
+1976-78 crop seasons.Indian Phytopathology, 32:
+Shimla 171002 (India).
+417-420.
+38. Sharma S. K., Joshi L. M., Singh S. D. and Nagarajan
+25. Nayar S. K.1996.Variation in wheat rusts and their
+S. 1972. New virulence of yellow rust of Kalyansona
+management through resistance. Indian
+variety of wheat. Proc. Second Eur. Alled. Cer. Rusts
+Phytopathology, 49: 132-133.
+Conf., Prague pp. 263-265.
+26. Prashar M., Nayar S. K., Kumar J., Bhardwaj S. C. 39. Nayar S. K., Prashar M. andBhardwaj S. C.1997.
+and Verma L. R. 1991. Two new pathotypes 12-4 Mannual of current techniques in wheat rusts.
+and 77-4 of Puccinia recondita f. sp. tritici in India. Research Bulletin No. 2: pp. 32. Regional Research
+Indian J. Plant Pathology,9: 14-16. Station, Directorate of Wheat Research, Flowerdale,
+27. Nayar S. K., Tandon J. P., Kumar J., Prashar M., Shimla 171002.
+Bhardwaj S. C., Goel L. B. and Nagarajan S.1994. 40. Sharma S. K., Singh S. and Goel L. B.1973. Note
+Basis of rust resistance in Indian wheats. DWR on a new record of Sonalika infecting race of yellow
+Regional Station, Flowerdale, Shimla, Research rust in India and sources of its resistance. Indian J.
+Bulletin No. 1: pp. 33. agric. Sci.,43: 964-965.
+28. Nayar S. K., Prashar M. Kumar J. and Bhardwaj S. 41. Nagarajan S., Bahadur P. and Nayar S. K. 1984.
+C. 1990. Combating variation in Puccinia recondita Occurrence of a new virulence 47S102 of Puccinia
+tritici in India. Pl. Dis. Res.,5: 10-13. striiformis West. In India during crop year, 1982.
+29. Nayar S. K., Prashar M., Kumar J. Bhardwaj S. C., Cereal Rusts Bull.,12: 28-31.
+Verma L. R. and Basandrai A. K. 1993. Two new 42. Kumar J., Nayar S. K., Prashar M., Bhardwaj S. C.
+pathotypes ofPuccinia recondita tritici with combined and Bhatnagar R.1994. New variants 47S103 and
+virulence for Lr23 and Lr26. Pl. Dis. Res., 9: 122- 102S100 of Puccinia striiformis West. Indian
+126. Phytopathology, 47: 258-259.
+30. Nayar S. K., Prashar M., Kumar J. Bhardwaj S. C. 43. Nayar S. K., Prashar M. and Bhardwaj S. C.1996.
+and Verma L. R. 1996. Distribution pattern of Occuirrence of Yr9 virulence of yellow rust and its
+Puccinia recondita tritici pathotypes in India during management- An Indian context. Presented in Int.
+
+--- PAGE 21 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 149
+Crop Science Congress, New Delhi, November 17- 2000. Wheat rusts in India: Present status. Proc. Int.
+24, 1996. Conf. on Integrated Plant Disease Management for
+Sustainable Agriculture, pp. 627-634, Indian
+44. Prashar M., Bhardwaj S. C., Jain S. K. and Dutta D.
+Phytopathological Society, IARI, New Delhi, India.
+2007 Pathogenic evolution in Puccinia striiformis in
+India during 1995-2004. Aust. J. Agric. Res.,58: 602- 59. Bhardwaj S. C., Nayar S. K., Parashar M., Jain S.
+604. K. and Singh S. B. 2003. Pathotype distribution
+of Puccinia graminis tritici in India during 1998-2001.
+45. Johnson T. and Newton M. 1946. The occurrence of
+Indian J. Phytopathology,56: 75-77.
+new strains ofPuccinia triticinain Canada and their
+bearing on varietal reaction. Sci. Agric. (Washington, 60. Bhardwaj S. C., Prashar M., Kumar S. and Dutta D.
+D.C.),26: 468-478. 2006. Virulence and diversity ofPuccinia triticina on
+wheat in India during 2002-2004. Indian J. agic. Sci.,
+46. Sharma S. K. and Prasada R. 1970. Somatic
+76: 302-306.
+recombination in the leaf rust of wheat caused
+byPuccinia recondita Rob. ex. Desm. Phytopathol. 61. Kumar J. 2013. Pathogenic evolution of wheat rust
+Z.,67: 240-244. pathogens in relation to resistance genes in Indian
+wheat cultivars- some suggestions for strengthening
+47. Flor H. H. 1956. The complementary genetic systems
+wheat rust resistance in India. Annual Wheat
+in flax and flax rust. Adv. Genet.,8: 29-54.
+Newsletter, Vol.57: 28-34.
+48. Watson I. A. 1970. Changes in virulence and
+62. Nayar S. K., Menon M. K., Nagarajan S. Bahadur P.
+population shifts in plant pathogens. Annu. Rev.
+and Singh S. B. 1987. Occurrence of new virulent
+Phytopath.,89: 209-230.
+pathogenic forms in race 77 ofPuccinia recondita f.
+49. Gabriel D. W., Lisker N. and Ellingboe A. H. 1982. sp.tritici in India. Curr. Sci.,56: 844-845.
+The induction and analysis of two classes of mutation
+63. Nayar S. K., Prashar M., Kumar J. Bhardwaj S. C.,
+affecting pthogenicity in an obligate parasite.
+Verma L. R. and Basandrai A. K. 1993. Two new
+Phytopathology, 72: 1026-1028.
+pathotypes ofPuccinia recondita tritici with combined
+50. Statler G. 1985. Mutation affecting virulence in virulence for Lr23 and Lr26. Pl. Dis. Res., 9: 122-
+Puccinia recondita. Genetics, 75: 565-567. 126.
+51. Nelson R. R., Wilcoxson R. D. and Christensen J. 64. Nagarajan S., Nayar S. K., Bahadur P.
+J. 1955. Heterocaryosis as a basis for variation and Bhardwaj S. C .1987. Evaluation of some Indian
+in Puccinia graminis var. tritici Phytopathology, 45: wheats for Yr, Lr and Sr genes by matching
+639-643. technique and genetic uniformity observed. Cereal
+52. Vakili N. G. and Caldwell R. M.1957. Recombination Rusts Bulletin,15(2): 53-64.
+of spore color and pathogenicity between uredia 65. Nagarajan S., Nayar S. K. and Bahadur P. 1981.
+clones of Puccinia recondita f. sp. tritici. The proposed brown rust of wheat (Puccinia
+Phytopathology,’47: 536 (Abstr.). recondita f. sp. tritici) virulence monitoring system.
+53. Joshi L. M., Nagarajan S. and Srivastava K. D. Res. Bull. No. 1, IARI Regional Station, Flowerdale,
+1997. Epidemiology of brown nd yellow rusts of Shimla 171002, India, pp. 16.
+wheat in northern India. I. Time and place of 66. Sawhney R. N. and Goel L. B. 1981. Race specific
+appearance. Phytopathol., 90: 116-122. interaction between wheat genotypes and Indian
+54. Nagarajan S. 1997. Perspectives on wheat demand culture of stem rust. Theor. Appl. Genet., 60: 161-
+and research needs. Proc. Int. Group Meeting on 166.
+“Wheat Research Needs beyond 2000 AD” (Eds. S. 67. Sawhney R. N. 1987. Genetics of variation for
+Nagarajan, Gyanendra Singh and B.S. Tyagi), resistance to rusts in wheat and its exploitation in
+Directorate of Wheat Research, Karnal. 12-14 August, resistance breeding. pp. 147-166. Proc. First Symp.
+1997. Crop Improv. (Eds. K.S. Gill, A.S. Khera and M.M.
+56. Bhardwaj S. C., Nayar S. K., Prashar M., Kumar J. Verma) Vol. I. Key Note Presentation, Punjab Agril.
+and Singh S. B. 1996. Pathotype distribution of Univ. Ludhiana.
+Puccinia graminis f. sp.tritici in India during 1992-93 68. Saini R. G., Daisy Anand and Gupta A. K. 1991.
+and 1993-94. Cereal Rusts and Powdery Mildew Inheritance of leaf rust resistance in cultivar HD2009.
+Bull.,24: 85-90. Pp155-156. In: Golden Jubilee Symp. Current Trends
+57. Sinha V. C., Upadhyay Y. M., Bahadur P. and Ruiker and the Next Fifty Years. Indian Society of genetics
+S. K. 1978. A new biotype of race 40 of stem rust and Plant Breeding, New Delhi, Feb. 12-15, 1991
+from Nilgiris and sources of resistance. Indian J. (Abstr.).
+Genet.,34: 345-346. 69. Singh R. P. and Gupta A. K. 1992. Expression of
+58. Nayar S. K., Prashar M., Bhardwaj and Jain S. K. wheat leaf rust resistance gene Lr34 in seedlings
+
+--- PAGE 22 ---
+150 S. M. S. Tomar et al. [Vol. 74, No. 2
+and adult plants. Plant Dis.,76: 489-491. 83. Sawhney R. N., Chopra V. L. and Swaminathan M.
+S. 1979. An analysis of genes for resistance against
+70. Sawhney R. N. 1992. The role ofLr34 in imparting
+Indian rust races in two bread wheat cultivars.
+durable resistance to wheat leaf rust through gene
+Euphytica, 28: 651-660.
+interaction. Euphytica,61: 9-12.
+84. Sawhney R. N., Chopra V. L. and Swaminathan M.
+71. Sawhney R. N. and Sharma D. N. 1990. Identification
+S. 1981. An analysis of genes for resistance against
+of sources for rust resistance and for durability to leaf
+two Indian cultures of stem rust races in two bread
+rust in common wheat. SABRAO J.,22: 51-55.
+wheats. Theor. Appl. Genet.,60: 157-160.
+72. Tomar S. M. S. and Menon M. K.2001. Genes for
+85. Sawhney R. N. 1994. Management of genetical
+disease resistance in wheat. Indian Agricultural
+control of rust diseases in wheat. Pp. 47-57.In: Crop
+Research Institute, New Delhi, pp. 152.
+Breeding in India (Eds. H.G. Singh, S.N. Mishra, T.B.
+73. Singh R. P. 1992. Genetic association of leaf rust Singh, Hari Hari Ram and D.P. Singh). G.B. Pant
+resistance gene Lr34 with adult plant resistance to University of agriculture and technology, Pantnagar,
+stripe rust in bread wheat. Phytopathology,82: 835- International Book distributing Co. Lucknow, U.P.
+838.
+86. Bhardwaj S. C., Nayar S. K., Prashar M., Kumar J.,
+74. McIntosh R. A. 1992. Close genetic linkage of genes Menon M. K. and Singh S. B.1990. A pathotype of
+conferring adult plant resistance to leaf rust and stripe Puccinia graminis f. sp.tritici on Sr24 in India. Cereal
+rust in wheat. Plant Path.,41: 523-527. Rusts and Powdery Mildew Bull.,18: 35-37.
+75. Singh R. P., Herrera-Foessel S. A., Huerta-Espino 87. Sawhney R. N., Nayar S. K., Sharma J. B. and Bedi
+J., Bariana H., Bansal U., McCallum B., Hiebert C., R. 1989. Mechanism of durable resistance: a new
+Bhavani, S., Singh S., Lan C. and Lagudah E.2012. approach. Theor. Appl. Genet.,78: 229-232.
+Lr34/Yr18/Sr57/Pm38/Bdv1/Ltn1 confers slow
+88. Lillemo M., Asalf B., Singh R. P., Huerta-Espino J.,
+rusting adult plant resistance to Puccinia graminis
+.In: Chen W.Q. (eds). Proc. 13th Intern. Cereal Chen X. M., He X. H. and Bjomstad A. 2008. The
+tritic i adult plant resistance loci Lr34/Yr18 and Lr46/Yr29
+Rusts and Powdery mildew Conference, Beijing,
+are important determinants of partial resistance to
+China.
+powdery mildew in wheat based on parametric and
+76. Sharma J. B. 1990. Research Report, genetics and non-parametric methods. Crop Sci.,50: 478.
+Breeding for Rust Resistance in Wheat. pp. 34, Plant
+89. Lillemo M., Joshi A. K., Prasad R., Chand R. and
+Breeding Institute, Univ. Sydney, Australia.
+Singh R. P. 2013. QTL for spot blotch resistance in
+77. Nayar S. K. 1989. ACIAR-ICAR Collaborative bread wheat line Saar co-locate to the biotrophic
+Research Report “Genetics and Breeding for Rust disease resistance lociLr34 andLr46. Theor. Appl.
+Resistance in Wheat” Plant Breeding Institute, Univ. Genet.,126: 711-719.
+Sydney, Australia, pp. 50.
+90. Yadav, Rajbir, Singh S. S., Jain Neelu, Singh G. P.
+78. Singh H. and Johnson R. 1988. Genetics of yellow and Prabhu K. V. 2010. Wheat production in India:
+rust resistance in Heines VII, Soissonais and Technologies to face future challenges. J. Agric.
+Kalyansona. Proc. 7th Intern Wheat Genet. Symp., Sci.,2(2): 164-173.
+IPSR, Cambridge, UK (T.E. Miller and R.M.D.
+91. Mishra A. N., Yadav S. R., Shirsekar G. S., Dubey V.
+Koebner eds.): Vol.2: 885-890.
+G., Kauishal K. and Sai Prasad S. V. 2011. Diversity
+79. Upadhyay M. K. and Rajendra Kumar. 1979. for resistance to stem and leaf rusts in Indian wheat
+Identification of gene governing seedling and adult germplasm. Indian J. Plant Genet. Resour., 24(3):
+plant resistance to Indian stripe rust of wheat. Proc. 283-291.
+5th International Genetics Symp. 1978 (Ed. S.
+92. Anonymous. 2006. Report of the Coordinated
+Ramanujam), New Delhi, Vol. 2: 1049-1056.
+Experiments- Vol III, 2006, Crop Protection (Eds. AK
+80. Nagarajan S., Nayar S. K., Bahadur P. and Kumar Sharma, DP Singh, MS Saharan, AK Singh, KS Babu
+J. 1986. Wheat pathology and wheat improvement. and B Mishra). AICW & BIP, Directorate of Whreat
+Indian Agricultural Research Institute, Regional Research, Karnal, India, pp. 195.
+Station, Flowerdale, Shimla (India) 12pp.
+93. Vishnu-Mittre. 1970. Palaeobotanical evidence for
+81. Roelfs A. P. 1988b. Resistance to leaf and stem rusts the history of Indian crops. Symposium on Crop
+in wheat. In: Breeding strategies for resistance to the Plants Evolution, organized by the Indian Society of
+rusts of wheat. pp. 10-12 (Eds. NW Simmonds & S. Genetics & Plant Breeding, March 10-13, 1970,
+Rajaram) CIMMYT, Mexico. Indian Agricultural Research Institute New Delhi
+82. Ezzahiri B. and Roelfs A. P. 1989 Inheritance and (Abstr.) pp. 1-3.
+expression of adult plant resistance to leaf rust in 94. Marshall J. 1931. Mohenjodaro and Indus
+Era wheat. Plant Disease,73: 549-555. Civilization, London.
+
+--- PAGE 23 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 151
+95. Singh R. D. 1933. Wheat in Punjab. Proc. World’s type. In: The Cereal Rusts (eds. AP Roelfs & WR
+grain Exhibition and Conference, Regina, Canada, Bushnell), Vol. 2, Diseases, distribution,
+2: 22-28. epidemiology and control. pp. 501-525. Orlando, FL,
+USA, Academic Press.
+96. Rao M. V. 1970.Wheat. Symposium on Crop Plants
+Evolution, organized by the Indian Society of 111. Browder L. E. 1973. Specificity of the Puccinia
+Genetics & Plant Breeding, March 10-13, 1970, recondita f. sp.tritici:Triticum aestivum ‘Bulagria 88’
+Indian Agricultural Research Institute New Delhi relationship. Phytopathology, 63: 524-528.
+(Abstr.) pp. 6-8.
+112. McIntosh R. A. and Dyck P. L. 1975. Cytological
+97. Tandon J. P. 2009. Wheat improvement in India: studies in wheat VII. Gene Lr23 for reaction to
+Historical Perspective In Consolidating the Puccinia recondita in Gabo and related cultivars.
+productivity gain in wheat - An Outlook. Souvenir, Aust. J. Biol. Sci.,28: 201-211.
+48th All India Wheat and barley Research Worker’s
+113. Ren S. X., McIntosh R. A. and Lu Z. J. 1997. Genetic
+Meet, Indian Agricultural Research Institute, New
+suppression of the cereal rye-derived gene Pm8 in
+Delhi, August 28-31, 2009, pp. 3-7.
+wheat. Euphytica,27: 353-360.
+98. Jain K. B. L. 1994. Wheat cultivars in India: Names,
+114. Wanquan C., Taiguo L. and Li G. 2013. Suppression
+Pedigrees, Origins and Adaptations. Research
+of stripe rust and leaf rust resistance in interspecific
+Bulletin No.2, 72pp. Directorate of Wheat Research,
+crosses of wheat. Euphytica,192: 339-346.
+Karnal, India.
+115. Johnson R. 1978. Practical breeding for durable
+99. Pal B. P., Vasudeva R. S. and Kohli S. P. 1954.
+resistance to diseases. Euphytica,82: 529-540.
+Breeding rust resistant hill wheats in India. Indian
+Council of Agricultural Research, New Delhi, 116. Johnson R. 1981. Durable resistance: definition of
+Research Series No. 5. pp. 52. genetic control and attainment in plant breeding.
+Phytopathology, 71: 567-568.82.
+100. Mehta T. R. 1986. Early History of Plant Breeding in
+India. Indian J. Genet.,46 (Suppl.): 1-11. 117. Johnson R. 1984. A critical analysis of durable
+reistance. Annu. Rev. Phytopath.,22: 309-330.
+101. Howard A. and Howard G. L. C. 1910. Wheat in
+India: Its production, varieties and improvement, 118. Kulkarni R. N. and Chopra V. L. 1980. Slow-rusting
+Thacker, Spink and Co. Calcutta. 288pp. resistance: Its components, nature and inheritance.
+Z. Pflanzenkr. Pflanzenschutz,87: 562-573.
+102. Pal B. P. 1948. The control of wheat rust by breeding.
+J Indian Bot. Soc.,27: 169-186. 119. Bahadur P.1997. Inheritance of resistance to stem
+rust in five bread wheat varieties. Wheat Inf. Serv.,
+103. Pal B. P. and Sikka S. M. 1956. Breeding crop
+85: 40-48.
+varieties resistant to disease and pests in India. Proc.
+Inter. Genet. Symp., Japan. Cytologia (Suppl.) pp. 120. Dyck P. L. and Kerber E. R. 1985. Resistance of the
+435-441. race-specific type. The cereal Rusts, Vol. II, (Eds.
+Roelfs AP and Bushnell WR), Academic Oress, New
+104. McIntosh R. A., Yamazaki Y., Dubcovssky J.,
+York, 1985, pp. 489-500.
+Rogers J., Morris C., Somers D. J., Appels R. and
+Devos K. M. 2012. Catalogue of gene symbols for 121. Kolmer J. A. 2003. Postulation of leaf rust resistance
+wheat, 2012 (Supplement), http://www.wheat.pw. genes in selected soft red winter wheats. Crop Sci.,
+usda.gov/GG2/pubs.shtml. 43: 1266-1274.
+105. McDonald B. A. and Linde C.2002. The population 122. Nayar S. K., Prashar M., Bhardwaj, Jain S. K. and
+genetics of plant pathogens and breeding strategies Nagarajan S. 2005. Race-specific adult plant
+for durable resistance. Euphytica, 124: 163-180. resistance against brown rust in Indian wheat
+(Triticum aestivum). Indian J. agric. Sci.,75: 112-114.
+106. Flor H. H. 1955. Host-parasite interactions in flax
+rust - its genetics and other implications. 123. Bhardwaj S. C., Prashar M., Kumar S., Jain S. K.
+Phytopathology, 45: 680-685. and Dutta D. 2010. Adult plant resistance in some
+Indian wheat genotypes and postulation of rust
+107. Stakman E.C., Stewart D.M. and Loegering W. Q.
+resistance genes.Indian Phytopathology,63(2): 174-
+1962. Identification of physiological races of Puccinia
+180.
+graminis var. tritici. USDA Agric. Res. Serv. No.E.
+617, pp. 53. 124. Tomar S. M. S. and Menon M. K.1998. Adult plant
+response of near-isogenic lines and stocks of wheat
+108. Robinson R. A. 1976. Plant Pathosystems. Berlin:
+carrying specific Lr genes against leaf rust. Indian
+Springer-Verlag. pp. 184.
+Phytopathology, 51: 61-67.
+109. Vanderplank J. E. 1968. Disease resistance in plant
+125. Saini, R. G. Kaur M., Singh B., Sharma Shiwani,
+infection. New York Academic Press. pp. 206.
+Nanda G. S., Nayar S. K., Gupta A. K. and Nagarajan
+110. Parlevliet J. E. 1985. Resistance of the non-specific S. 2002. GenesLr48 andLr49 hypersensitive adult
+
+--- PAGE 24 ---
+152 S. M. S. Tomar et al. [Vol. 74, No. 2
+plant resistance in wheat (Triticum aestivum L.). 137. Taylor A. J., Smith G. M. B. and Johnson R. 1981.
+124: 365-370. Race specific genetic factors for resistance to
+E u p h y tic a ,
+Puccinia striiformis in wheat cultivars from Plant
+126. Bansal U., Hayden M. J., Venkata B. P., Khanna R.,
+Breeding Institute. Cereal Rusts Bulletin,9: 33-45.
+Saini R. G. and Bariana H. S. 2008. Genetic mapping
+of adult plant leaf rust resistance genes Lr48 and 138. Navabi A., Singh R. P., Tewari J. P. and Briggs K. G.
+Lr49 in common wheat. Theor. Appl. Genet., 117: 2003. Inheritance of high levels of adult-plant
+307-312. resistance to stripe rust in five spring wheat
+genotypes. Crop Sci.,44: 1156-1162.
+127. Samsampour D., Maleki Zanjani B., Singh A. Pallavi
+J. K. and Prabhu K. V. 2009. Marker assisted 139. Dyck P. L. and Samborski D. J. 1982. The inheritance
+selection to pyramid seedling resistance gene Lr24 of resistance to Puccinia recondita in a group of
+and adult plant resistance gene Lr48 for leaf rust common wheat cultivars. Can. J. Genet. Cytol., 24:
+resistance in wheat. Indian J. Genet.,69(1): 1-9. 273-283.
+128. Saritha R. K., Sinha V. C., Tomar S. M. S. and 140. Singh R. P. and McIntosh R. A. 1984. Complementary
+Srivastava K. D. 2005. Nature f adult plant resistance genes for resistance toPuccinia recondita tritici in
+in someTriticum timopheevi derivatives to pathotype Triticum aestivum. 1. Genetic and linkage studies.
+121R63-1 of leaf rust. Indian Phytopathology,58(2): Can. J. Genet. Cytol.,26: 723-735.
+129-135.
+141. Samborski D. J. and Dyck P. L. 1982. Enhancement
+129. Singh R. P., Mujeeb-Kazi A. and Huerta-Espino J. of resistance toPuccinia recondita by interactions of
+1998. A gene conferring slow rusting resistance to resistance genes in wheat. Can. J. Plant Path., 4:
+leaf rust in wheat. Phytopathology,88: 890-894. 152-156.
+130. Martinez F., Niks R. E., Singh R. P. and Rubiales D. 142. Roelfs A. P.1989. Epidemiology of the cereal rusts
+2001. Characterization of Lr46, a gene conferring in North America. Can. J. Plant Pathol.,11: 86-90.
+partial resistance to wheat leaf rust. Hereditas,135:
+143. Sawhney R. N. 1994. Breeding for durable resistance
+111-114.
+to wheat rusts. Indian Agricultural Research Institute,
+131. William H. M., Singh R. P., Huerta-Espino J., Ortiz- Publication and Information Directorate, Dr. K.S.
+Islas S. and Hoisington D. 2003. Molecular marker Krishanan Marg, New Delhi. pp. 1-52.
+mapping of leaf rust resistance gene Lr46 and its
+144. Singh A., Pandey M. P., Singh A. K., Knox R. E.,
+association with stripe rust resistance genesYr29 in
+Ammar K., Clarke J. M., Clarke F. R., Singh R. P.,
+wheat. Phytopathology, 93: 153-159.
+Pozniak C. J., DePauw R. M., McCallum B. D.,
+132. Herrera-Foessel S. A., Singh R. P., Huerta-Espino Cuthbert R. D., Randhawa H. S. and Fetch Jr. T. G.
+J., Rosewarne G. M., Periyannan S. K., Viccars L., 2013. Identification and mapping of leaf, stem and
+Calvo-Salazar V., Lan C. and Lagudah E. S. 2012. stripe rust resistance quantitative trait loci and their
+Lr68: a new gene conferring slow rusting resistance interactions in durum wheat. Mol. Breed., 31: 405-
+to leaf rust in wheat. Theor. Appl. Genet., 124(8): 418.
+1475-1486.
+145. Johnson R. and Dyck P. L. 1984. Resistance to
+133. Sivasamy M., Aparna M., Kumar J., Jayaprakash yellow rust in Triticum spelta var. alba and bread
+P., Vikas V. K., John P., Nisha R., Satyaprakash, wheat cultivars Thatcher and Lee. Proc. 6th European
+Sivan K. and Punniakotti E. 2013. Phenotypic and and Mediterranean Cereal Rusts Con. Grignom, INRA
+molecular confermation of durable adult plant leaf Publ. Paris pp. 71-74.
+rust resistance (APR) genes Lr34, Lr46 and Lr67
+146. Kerber E. R. and Green G. J. 1980. Suppression of
+linked to leaf tip necrosis (Ltn) in select registered
+stem rust resistance in the hexaploid wheat cv.
+Indian wheat (Triticum aestivum L.) genetic stocks.
+Canthatch by chromosome 7DL. Genome,34: 935-
+Cereal Res. Commun. DOI 10.1556/crc.2013.0054.
+939.
+134. Priestley R. H. 1978. Detection of increased
+virulence in population of wheat yellow rust. In, Plant 147. Bai D. and Knott D. R. 1992. Suppression of rust
+Disease Epidemiology, Blackwell Scientific resistance in bread wheat Triticum aestivum by D
+Publishers, Oxford (Scott PR and Bainbridge A eds.) genome chromosomes. Genome, 35: 276-282.
+pp. 63-70. 148. Tomar S. M. S., Menon M. K., Bojan S. and Sinha V.
+135. Priestley R. H.and Bayford P. 1979. Yellow rust of C. 2006. Stable linked genes for rust and powdery
+wheat. U.K. Cereal Pathogen Virulence Survey, 1981 mildew resistance in wheat (Triticum aestivum).
+Annual Report. National Institute of Agricultural Indian J. agric. Sci.,76: 721-725.
+Botany. pp. 18-28. 149. Dyck P. L. 1987. The association of genes for leaf
+136. Johnson R. and Taylor A. J. 1972. Isolates ofPuccinia rust resistance with the chromosome 7D suppressor
+striiformis in England from wheat varieties, Maris of stem rust resistance to common wheat. Genome,
+Beacon and Joss cambier. Nature,238: 105-106. 29: 467-469.
+
+--- PAGE 25 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 153
+150. Singh R. P., Nelson J. C. and Sorrells M. E. 2000. rusts of wheat in north India. IV. Disease management
+MappingYr28 and other genes for resistance to stripe recommendations. Cereal Rusts Bull.,7:15-20.
+rust in wheat . Crop Sci.,40: 1148-1155.
+163. Bahadur P. and Nagarajan S. 1985. Gene
+151. Kota R. Spielmeyer W., McIntosh R. A. and Lagudah deployment for management of stem rust (Puccnia
+E. S. 2006. Fine genetic mapping fails to dissociate graminis Pers. F. sp.tritici Eriks & Henn.) of wheat.
+durable stem rust resistance geneSr2 from pseudo- Indian J. agric. Sci.,55: 219-222.
+black chaff in common wheat (Triticum aestivum L.)
+164. Bahadur P., Singh D. V. and Srivastava K. D. 1994.
+Theor. Appl. Genet.,112: 492-499.
+Management of wheat rusts- a revised strategy for
+152. Mago R., Tabe L., McIntosh R. A., Pretorius Z., Kota gene deployment. Indian Phytopathology,47(1): 41-
+R., Paux E. Wicker T., Breen J., Lagudah E. S., Ellis 47.
+J. G. and Spielmeyer W.2011.A multiple locus on
+165. Wellings C. R. and McIntosh R. A. 1990.Puccinia
+chromosome arm 3BS in wheat confers resistance
+striiformis f.sp. tritici in Australia Vortrage fur
+to stem rust (Sr2), leaf rust (Lr27) and powdery
+Pflanzenzuchtung, 24: 114.
+mildew. Theor. Appl. Genet.,123: 615-623.
+166. Randhawa H. S., Gaudet D. A., Puchalski B. J. and
+153. Brent D., McCallum D., Humphreys G., Somers D.
+Graf R. 2011. New virulence races of stripe rust in
+J., Dakouri A. and Cloutier S.2012.Allelic variation
+Western Canada. Presented at the Ist Canadian
+for leaf rust resistance geneLr34/Yr18 in Canadian
+Wheat Symopsium, Winnipeg, MB, Nov. 30-Dec.2,
+wheat cultivars. Euphytica,183: 261-274.
+2011.
+154. Sybil A. Herrera-Foessel, Singh R. P., Lillemo M.,
+167. Reddy M. S. S. and Rao M. V. 1977. Genetic
+Huerta-Espino J., Bhavani S., Singh S., Lan Caixia,
+classification and control of leaf rust pathogen of
+Calvi-Salazar V. and Lagudah E. S. 2014.Lr67/Yr46
+wheat in India. In: Proc. Ist National Seminar on
+confers adult plant resistance to stem rust and
+Genetics and Wheat Improvement (Ed. AK Gupta),
+powdery mildew in wheat. Theor. Appl. Genet.,127:
+Ludhiana, Feb. 22-23, 1977: pp. 78-85. Oxford &
+781-789.
+IBH Publishing Co.
+155. Rao M. V. 1978. Varietal Improvement. In: Wheat 168. Mishra A. N., Prakasha T. L., Kaushal K. and Dubey
+Research in India 1966-1976 (Ed. P.L. Jaiswal, S.N. V. G.2014. Validation of Lr24 in some released bread
+Tata and R.S. Gupta) Delhi Press, Jhandewalan wheat varieties and its implications in leaf rust
+Estate, New Delhi. pp. 244. resistance breeding and deployment in central India.
+156. Mishra A. N., Kaushal K. and Pandey H. N.2002. Indian Phytopathology, 67(1): 102-103.
+Complementary resistance of bread wheat and 169. Zeller F. J. 1973. 1B/1R wheat-rye chromosome
+durum wheat to stem rust and leaf rust and its role in substitutions and translocations. In: Proc.4th Intl.
+disease management. Cereal Rust and Powdery Wheat Genetics Symp. (Eds. ER Sears and LMS
+Mildew Bulletin [www.crpmb.org/12002/ Sears.) pp. 209-221. Agricultural Experiment Station,
+0906mishra]. University of Missouri: Columbia, Missouri, USA.
+157. Simmonds N. W. 1985. A plant breeder’s perspective 170. Gale M. D. and Miller T. E. 1978. The introduction of
+of duarable resistance. FAO Plant Protection Bull., alien genetic variation in wheat.In: Wheat Breeding-
+33: 13-17. Its Scientific Basis (Ed. FGH Lupton). University
+158. Browning J. A., Simons M. D., Frey K. J. and Murphy Press, Cambridge, UK. pp. 173-206.
+H. C. 1969. Regional deployment for conservation 171. Bartos P. and Bares I. 1971. Leaf and stem rust
+of oat crown rust resistant genes. Spec. Rep.-Iowa resistance of hexaploid wheat cultivars Salzmunder,
+Agric. Home Econ. Exp. Stn.,64: 49-56. Bartweizen and Weique. Euphytica, 20: 435-440.
+159. McIntosh R. A. 1985. Genetical strategies for 172. Bartos P., Valkoun J., Kosner J. and Slovencikova
+diseases control. In Proc. Australian plant pathology V. 1973. Rust resistance of some European cultivars
+Conference, Univ. Auckland, NZ. pp. 39-44. ‘Salzmunder Bartweizen’ and Weique. Euphytica,
+20: 435-440.
+160. Nagarajan S. and Joshi L. M. 1980. Further
+investigations on predicting wheat rust appearance 173. Sawhney R. N., Goel L. B. and Mathur H. C.1982.
+in central and peninsular India. Phytopath. Z., 98: Adult plant response of specific genes resistant to
+84-90. leaf rust against Indian population of leaf rust
+pathogen. Z. Pflanzenzuecht.,89: 222-228.
+161. Joshi L. M. and Nagarajan S. 1977. Regional
+deployment ofLr genes for brown rust management. 174. Nayar S. K., Prashar M., Kumar J., Bhardwaj S. C.
+In: Ist National Seminar on Genetics and Wheat and Bhatnagar R. 1991. Pathotypes of Puccinia
+Improvement (Ed. AK Gupta), Ludhiana, Feb. 22-23, recondite f.sp. tritici virulent for Lr26 (1BL.1RS
+1977: pp. 87-92.Oxford & IBH Publishing Co. translocation) in India. Cereal Res. Commun., 19:
+327-331.
+162. Nagarajan S., Joshi L. M., Srivastava K. D. and
+Singh D. V. 1980. Epidemiology of brown and yellow 175. Rajaram S., Mann C. E., Ortis Ferrara G. and
+
+--- PAGE 26 ---
+154 S. M. S. Tomar et al. [Vol. 74, No. 2
+Muzeeb-Kazi A. 1983. Aaption, stability and high 188. Gough F. J. and Merkle O.G. 1971. Inheritance of
+yield potential of certain 1B/1R CIMMYT wheats. Pp stem and leaf rust resistance in Agent and Agrus
+613-621. In Proc. 6th Wheat Genet. Symp. (Ed. S. cultivars ofTriticum aestivum. Phytopath.,61: 1501-
+Sakamoto), Kyoto, Japan. 1505.
+176. Zeller F. J. and Hasm S. L. K.1983. Broadening the 189. Long D. L. and Kolmer J. A. 1989. A North American
+genetic variability of cultivated wheat by utilizing rye System of nomenclature forPucciniarecondita f. sp.
+In: ‘Proc. 6th Intl. Wheat Genetics Symp. tritici. Phytopath.,79: 525-529.
+c h ro m a tin .
+(Ed. S. Sakamoto.) pp. 161-173., Faculty of
+190. Le Roux J. 1985. First report ofPuccinia graminis f.
+Agriculture, Kyoto University: Japan.
+sp.tritici race with virulence forSr24 in South Africa.
+177. Vilareal R. L., Banuelos O. and Muzeeb-Kazi A. Plant Dis.,78: 640.
+1997. Agronomic performance of released durum
+191. Singh R. P. 1991. Pathogenicity variations ofPuccinia
+wheat (Triticum turgidum L.). Stocks possessing the
+recondita f. sp.tritici in wheat growing areas of Mexico
+chromosome substitution T1BL.1RS. Crop Sci., 37:
+during 1988 and 1989. Plant Dis.,75: 790-794.
+1735-1740.
+192. Tomar S. M. S. and Menon M. K. 1998. Introgression
+178. Pretorius Z. A., Singh R. P., Wagoire W. W. and
+of alien genes for leaf rust resistance into bread wheat
+Payne T. S. 2000. Detection of virulence to wheat
+cultivars. Indian J. agric. Sci.,68(10): 675-681.
+stem rust resistance gene Sr31 inPuccinia graminis
+f.sp. triticiin Uganda. Plant Dis.,84: 203. 193. Samborski. 1985. Wheat leaf rust. In: The Cereal
+Rusts (eds. AP Roelfs & WR Bushnell), Vol. 2,
+179. Jin Y., Sczabo L. J., Pretorius Z. Singh R. P. and
+Diseases, distribution, epidemiology and control.
+Fetch T. 2008. Detection of virulence to resistance
+P.38-56. Orlando, FL, USA, Academic Press.
+gene Sr24 with in race TTKS of Puccinia graminis
+f.sp. tritici.Plant Dis.,92: 923-926. 194. Tomar S. M. S., Menon M. K., Bhawsar R. C. and
+Sivasamy M. 2004. Amar (HW2004) - A rust
+180. Singh R. P. and Huerta-Espino J. 2000. Global
+resistance wheat variety for rainfed conditions of
+monitoring of wheat rusts and assessment of genetic
+central India. Indian Farming ISSN 0019-4786: 13-
+diversity and vulnerability of popular cultivars. In:
+14.
+Research Highlight of CIMMYT Wheat program:
+1999-2000. CIMMYT, Mexico. 195. The T. T., Latter B. D. H., McIntosh R. A., Ellison F.
+W., Breman P. S., Fisher J., Hollamby G. L., Rathjen
+181. Li Z. G., Shang H. S., Yin X. L., Qiang Z. F., Zhao Y. Q.,
+A. J. and Wilson R. E. 1988. Grain yields of near
+Lu H. P., Hong X. W., Song W. X. and Lin S. J. 1984.
+isogenic lines with added genes for stem resistance.
+Studies on the breakdown of Lovrin cultivars to stripe In: Proc. 7th Intern. Wheat Genet. Symp. T.E. Miller
+rust (Puccinia striiformis West.). Scientia Agricultura
+and R. M. D. Koebner (eds.) pp. 901-906, IPSR,
+Sinica,1: 68-74.
+Cambridge, England.
+182. Stubbs R. W. 1985. Stripe rust.In: The cereal rusts.
+196. Sawhney R. N., Nayar S. K., Singh S. D. and Chopra
+Vol. 2. (Eds. AP Roelfs and WR Bushnell),Diseases,
+V. L. 1977. Virulence pattern of the Indian leaf rust
+distribution, epidemiology and control. pp. 61-101.
+races on lines and varieties of wheat with Lr genes.
+Orlando, FL., USA, Academic Press.
+SABRAO J.,9: 13-20.
+183. Negulescu F. and Ionescu-Cojocaru M. 1974. The 197. Shaner G., Roberts J. J. and Finney R. E. 1972. A
+outbreak of a new form of race 77 ofPuccinia recondita culture of Puccinia recondita virulent to the wheat
+f. sp. tritici on wheat cultivar Aurora in Romania in cultivar Transfer. Plant Dis. Reorter.,56: 827-830.
+1973. Cereal Rusts Bull.,2:19-22.
+198. Nayar S. K., Jain S. K., Prashar M., Bhardwaj S.
+184. Johnson R. 1992. Reflections of a plant pathologist C., Kumar S. and Menon M. K. 2003. Appearance of
+on breeding for disease resistance with emphasis new pathotype of Puccinia recondita tritici virulent
+on yellow rust and eye spot of wheat. Plant Pathol., on Lr9 in India. Indian Phtopathology, 56(2): 196-
+41: 239-254. 198.
+185. Kochumadhavan M., Tomar S. M. S. and Nambisan 199. Huerta-Espino J. and Singh R. P. 1994. First report
+P. N. N. 1988.Agropyron –derived specific genes in on virulence in wheat with leaf rust resistance gene
+common wheat and their adult plant response to Lr19 in Mexico. Plant Dis.,78: 640.
+wheat pathogens. Indian J. Genet.,48(3): 383-387.
+200. Sibikeev S. N., Krupnov V. A., Voronina S. A. and
+186. Menon M. K. andTomarS. M. S.2001. Transfer of Elisin V. A. 1996. First report of leaf rust pathotype
+Agropyron elongatum derived genes Sr24 andLr24 virulent to highly effectiveLr genes transferred from
+into some Indian bread wheat cultivars. Wheat Inf. Agropyron species to bread wheat. Plant Breed.,115:
+Serv.,92: 20-24. 276-278.
+187. Sharma H. C. and Gill B. S. 1983. Wide hybridization 201. Singh R. P., Huerta-Espino J., Sharma R. and Joshi
+in wheat. Euphytica,32: 17-31. A. K. 2006. High yielding spring bread wheat
+
+--- PAGE 27 ---
+May, 2014] Wheat rusts in India: Resistance breeding and gene deployment - A review 155
+germplasm for irrigated agro-ecosystem. Challenges 214. Dhaliwal H. S., Singh Harjit and William M. 2002.
+to International Wheat Breeding. International Transfer of rust resistance fromAegilops ovata into
+symposium on Wheat Yield Potential, 20-24 March bread wheat (Triticum aestivum L.) and molecular
+2006. Ciudad Obregon, Sonora, Maxico Abst, pp16. characterisation of resistant derivatives. Euphytica,
+126: 153-159.
+202. Bhardwaj S. C., Prashar M., Kumar S., Jain S. K.
+and Dutta D. 2005. Lr19 Resistance in wheat 215. Dhaliwal H. S., Chhuneja P., Goel R. K., Nayar S. K.,
+becomes susceptible to Puccinia triticina in India. Kaur R. and Singh Harjit. 2001. Introgression of novel
+Plant Dis.,89(12): 1360. sources of rust resistance from wild Triticum and
+Aegilops species into bread and durum wheat
+203. Riley R., Chapman V. and Johnson R. 1968.
+cultivars. Indian J. Plant Genet. Resour., 14: 153-
+Introduction of yellow rust resistance of Aegilops
+155.
+comosa into wheat by genetically-induced
+homoeologous recombination. Nature, 217: 383- 216. Chhuneja P., Kaur S., Garg T., Ghai M., Kaur S.,
+384. Prashar M., Bains N. S., Goel R. K., Keller B.,
+Dhaliwal H. S. and Singh K.2008. Mapping of adult
+204. Huszar A., Bartos P. and Hanzalowa A. 2001.
+plant stripe resistance genes in diploid A genome
+Importance of wheat disease resistance for
+wheat species and their transfer to bread wheat.
+sustainable agriculture. Acta Fytotech Zootech, 4:
+Theor. Appl. Genet.,116: 313-324.
+292-294.
+217. Chunneja, Kumar P. S., Goel R. K., Aghaee-
+205. McIntosh R. A., Wellings C. R. and Park F. R. 1995.
+Sabarzeh M., Prashar M. and Dhaliwal H. S.2008.
+Wheat Rusts: an Atlas of Resistance Genes. CSIRO
+Transfer of leaf rust and stripe rust resistance from
+East Melbourn, Victoria, Australia, pp. 200.
+Aegilops umbellulata Zhuk. to bread wheat (Triticum
+206. Rao V. S., Misra S. C., Bhagwat M. D., Dixit R. N., aestivum L.). Genet. Resour. Crop Evo., DOI 10.1007/
+Honrao B. K., Chavan A. M., Surve V. D., Khade V. s10722-007-9289-3.
+M., Menon M. K., Brahma R. N., Sivasamy M. and
+218. Bains N. S., Singh S. and Dhillon B. S. 2012.
+Tomar S. M. S. 2007. Notification of bread wheat
+Enhanced utilization of plant genetic resources in
+variety MACS6145. Indian J. Genet.,67(3): 305.
+crop improvement programme. Indian J. Plant Genet.
+207. Kumar A. A. and Raghavaiah P. 2004. Effect of the Resour.,25: 52-62.
+leaf rust resistance gene Lr28 on grain yield and
+219. Riar A. K., Kaur S., Dhaliwal H. S., Singh K. and
+bread making quality of wheat. Plant Breed., 123:
+Chhuneja P. 2012. Introgression of leaf rust
+35-38.
+resistance gene from Aegilops caudata to bread
+208. Bhardwaj S. C., Prashar M., Jain S. K., Kumar S., wheat. J. Genet.,91(2): 155-161.
+Sharma Y. P. Sivasamy M. and Kalappanavar I. K.
+220. Vinod,Tomar S. M. S., Singh Renu and Singh B.
+2010. Virulence ofPuccinia triticina on Lr28 and its
+2004. Utilization of wild relatives for wheat
+evolutionary relation to prevalent pathotypes in India.
+improvement. National Symposium on Wheat
+Cereal. Res. Commun.,38: 83-89.
+Improvement for Tropical Areas, Sept. 23-26.Indian
+209. Tomar S. M. S., Joshi B. C., Kochumadhavan M. agricultural Research Institute, RS Wellington and
+and Shrivastava K. D. 1988. Transfer of leaf rust TNAU, Coimbatore,pp. 21-22.
+resistance into bread wheat fromTriticum timopheevi
+221. Vinod,Raghu B. R., Tomar S. M. S., Sharma J. B.,
+Zhuk. Curr. Sci.,57(1): 17-19.
+Sinha Pallavi and Singh Bhanwar. 2009. Exploitation
+210. Tomar S. M. S., Kochumadhavan M. and Nambisan. of wild relatives for disease resistance in wheat. In
+1988. Evaluation and utilization of diploid species of Book of Abstracts. National Seminar on Designing
+wheat for rust resistance. Ann. Wheat Newsletter, crops for the changing climate, October 30-31, 2009,
+34: 53-54. Birsa Agricultural University, Ranchi, pp. 227-228.
+211. Dhakate P. M. 2002. Genetic analysis of leaf rust 222. Kuraparthy V., Chhuneja P., Dhaliwal H. S., Kaur
+and stem rust resistance(s) in interspecific derivatives S., Bowden R. I. and Gill B. S.2007. Characterization
+of wheat (Triticum aestivum L.). Ph.D. Thesis, Indian and mapping of alien introgression from Aegilops
+Agricultural Research Institute, New Delhi. pp. 93. geniculata with novel leaf rust and stripe rust
+resistance genes Lr57 and Yr40 in wheat. Theor.
+212. Raghu B. R. 2008. Genetics of leaf and yellow rust
+Appl. Genet.,114: 1379-1389.
+resistance in interspecific derivatives of wheat
+(Triticum aestivum L.). M.Sc.Thesis, Indian 223. Kuraparthy V., Sood S. and Chhuneja P.2009.
+Agricultural Research Institute, New Delhi pp. 60. Molecular genetic description of the cryptic wheat-
+Aegilops geniculata introgression carrying rust
+213. Aghaee-Sarbarzeh M., Singh Harjit and Dhaliwal
+resistance genes Lr57 and Yr40using wheat ESTs
+H. S.2001. A microsatellite marker linked to leaf rust
+and synteny with rice. Genome,52: 1025-1036.
+resistance transferred from Aegilops triuncialis into
+hexaploid wheat. Plant Breed., 120: 259-261. 224. Kuraparthy V., Sood S., Chhuneja P., Dhaliwal H.
+
+--- PAGE 28 ---
+156 S. M. S. Tomar et al. [Vol. 74, No. 2
+S., Kaur S. Bowden R. L. and Gill B. S.2007b. A pathogen” 14th March, 2010 , IARI Regional Station,
+cryptic wheat-Aegilops triuncialis translocation with Wellington, The Nilgiris. pp. 10-11.
+leaf rust resistance geneLr58. Crop Sci.,47: 1095-
+234. Chhuneja P., Vikal Y., Kaur S., Singh R., Juneja S.,
+2003.
+Bains N. S., Berry O., Sharma A., Cipla A. K.,
+225. Singh Kuldeep, Ghai M., Garg M., Chhuneja P., Kaur Charpe A., Prabhu K. V. and Dhaliwal H. S. 2011.
+P., Schnurbusch T., Keller B. and Dhaliwal H. S. Marker assisted pyramiding of leaf rust resistance
+2007. An integrated molecular linkage map of diploid genes Lr24 and Lr28 in wheat (Triticum aestivum).
+wheat using aTriticum boeoticum xT. monococcum Indian J. agric. Sci.,81(3): 214-218.
+RIL population. Theor. Appl. Genet.,115: 301-312.
+235. Sivasamy M., Vinod, Tiwari, Sushma, Tomar R. S.,
+226. Kumar A., Chhuneja P., Jain S., Kaur S., Balyan H. Singh, Bhanwar, Sharma J. B., Tomar S. M. S. and
+S. and Gupta P. K. 2013. Mapping of main effects of Chand, Suresh. 2009. Introgression of useful linked
+QTLs and epistatic interaction for leaf rust and stripe genes for resistance to stem rust, leaf rust and
+rust using high density ITMI linkage map. Aust. J. powdery mildew and their molecular validation in
+Crop Sci.,7(4): 492-499. wheat. Indian J. Genet.,69: 17-27.
+227. Bhojaraja N. K. 2012. Molecular mapping of leaf 236. Mallick N. 2012. Marker assisted introgression of
+rust resistnce geneLr45 in wheat (Triticum aestivum genes for multiple rust resistance in wheat variety
+L.). Ph.D. Thesis, Indian Agricultural Research HD2932. Ph.D. Thesis, Indian Agricultural Research
+Institute, New Delhi. pp. 73. Institute, New Delhi pp. 70.
+228. Singh A., Pallavi J. K., Gupta Promila and Prabhu 237. Vinod, Sivasamy M., Prashar M., Menon M. K., Sinha
+K. V. 2012. Identificatin of microsatellite markers V. C. andTomar S. M. S. 2006. Evaluation of stripe
+linked to leaf rust resistance gene Lr25 in wheat. J. rust resistance genes and transfer ofYr15 into Indian
+Appl. Genet.,53(1): 19-25. wheats. Indian J. agric Sci.,76(6): 362-366.
+229. Gireesh C., Vinod, Sharma J. B. and Prabhu K. V.
+238. Malik B. S., Sharma R. K., Yadav R., Singh G. P.,
+2014. Inheritance and molecular mapping of leaf rust
+Tiwari V., Sethi A. P. Sharma Rajiv K., Sinha V. C.,
+resistance in Triticum turgidum var. durum cv.
+Jain N., Sivasamy M. and Yadav R. N. 2012.
+Trinakria.Indian J. Genet.,74(1): 10-15.
+Notification of crop varieties and registration of
+230. Gireesh C. 2014. Genetics and molecular mapping germplasm: HD2967, a rust resistant wheat variety
+of rust resistance in wheat. Ph. D. Thesis, Indian for timely sown irrigated conditions. Indian J. Genet.,
+Agricultural Research Institute, New Delhi. 63pp. 72: 101-102.
+231. Revathi P., Tomar S. M. S., Vinod and Singh N. K. 239. Anonymous. 2013. Progress Report of All India
+2010. Marker assisted gene pyramiding of leaf rust Coordinated Wheat & Barley Improvement Project
+resistance genes Lr24, Lr28 along with stripe rust 2012-2013. Project Director’s Report. Ed. Indu
+resistance gene Yr15 in wheat (Triticum aestivum Sharma, Directorate of Wheat Research, Karnal,
+L.). Indian J. Genet.,70(4): 349-354. India. pp. 104.
+232. Kailash Bhawar B., Vinod, Sharma J. B., Singh A. 240. Stokstad E. 2007. Deadly wheat fungus threatens
+K., Sivasamy M., Singh Mona, Prabhu K.V., Tomar world’s breadbaskets. Science, 315: 1786-1787.
+S. M. S. Sharma T. R. and Singh B. 2011. Molecular
+241. Singh R. P., Hodson D. P., Huerta-Espino J., Kinyua
+marker assisted pyramiding of leaf rust resistance
+J. Y., Njau P., Waynera R., Herrera-Foessel S. A.
+genes Lr19 and Lr28 in bread wheat (Triticum
+and Ward R. W. 2008. Will stem rust destroy the
+aestivum L.) variety HD2687. Indian J. Genet.,71(4):
+world’s wheat crop? Advances in Agronomy,98: 271-
+304-311.
+309.
+233. Vinod,Sivasamy M., Sharma J. B., Bhawar Kailash
+B., Sinha Pallavi, Tiwari Sushma, Singh B. and 242. Singh R. P., David P. H., Huerta-Espino J., Jin Y.,
+Tomar S. M. S. 2010. Molecular marker assisted Bhavani S., Njau P., Herrera-Foessel S. A., Singh
+pyramiding of rust resistance genes to counter the P. K., Singh S. and Govindan V. 2011. The
+threat posed by evolution of new virulences in emergence of Ug99 races of stem rust fungus is a
+common wheat.National Seminar on “Checkmating threat to worldwheat production. Annual Rev.
+evolution of race group 77 of wheat leaf rust Phytopathology, 49: 465-481.

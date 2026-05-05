@@ -1,0 +1,884 @@
+--- PAGE 1 ---
+Journal of Cereal Research
+Review Article
+13(2): 136-148
+Homepage: http://epubs.icar.org.in/ejournal/index.php/JWR
+Frontier insect pest management technologies for sustainable rice
+production
+Atanu Seni*
+Odisha University of Agriculture and Technology, All India Co-ordinated Rice Improvement Project, RRTTS,
+Chiplima -768025, Sambalpur, Odisha, India
+Article history: Abstract
+Received: 13 June, 2021
+Although effective management of rice insect-pests can be achieved
+Revised: 29 July, 2021
+Accepted: 12 Aug., 2021 by insecticides but their excessive long term use poses human
+health and environmental risks in addition to effect on non-targets
+organisms. Now-a-days, some pest management practices such as
+Citation: agronomic practices like smart fertilizer and nutrient application,
+Seni A. 2021. Frontier insect pest management real time monitoring and surveillance, ecological engineering through
+technologies for sustainable rice production.
+habitat manipulation, biological control by more effective strain,
+Journal of Cereal Research 13(2):136-148. http://
+doi.org/10.25174/2582-2675/2021/113113 nanotechnology, host plant resistance by RNAi and marker assisted
+selection, have been introduced and adopted to manage rice insect
+pests which are eco-friendly in nature and also promote natural pest
+management. Here, this article intended to discuss the various frontier
+*Corresponding author: pest management technologies which will help for sustainable rice
+E-mail: atanupau@gmail.com
+production.
+Key words: Eco-friendly, ecological engineering, insect resistant,
+© Society for Advancement of Wheat and Barley Research IPM, RNAi, smart agronomic practices
+1. Introduction
+Rice (Oryza sativa L.) is one of the important cereals and grains (Seni and Naik, 2018; Ali et al., 2019; Jasrotia et al.,
+staple foods in the world. More than 60% of the global 2019). Beside insects, other arthropods like rice panicle
+population depends on it for fulfillment of their nutritional mite, Steneotarsonemus spinki Smiley, was also appeared
+requirement (Joshi et al., 2018). In India, it is grown almost as a destructive pest of rice (Seni and Mandal, 2021).
+one-fourth of the total cropped area and providing food to These pests cause hundreds of millions of dollars of losses
+about more than half of the Indian population (Seni and every year and threaten food security in regions where
+Naik, 2020). It grows well under different topographic rice is grown. For this, rice pest management is crucial to
+and hydrologic conditions ranging from rain fed upland achieve rice production in a sustainable manner (Savary
+to lowland as well as in deep water conditions (Seni et et al., 2006). The yield losses varies from one region to
+al., 2019). The production of rice has been found to be another, however range from 1.2 to 2.2 tons/ha due to
+hampered by infestation of various insect pests at different the combined attack of diseases, insects, and weeds in
+growth stages. Insect pests causing significant yield loss Asia (Savary et al., 2012). On the other hand, potential
+over the years are yellow stem borer [Scirpophaga incertulas yield gains of at least 10-20% of the current yields may be
+(Walker)], plant hoppers, both brown plant hopper achieved through effective pest management techniques
+(BPH), Nilaparvata lugens (Stål) and white backed plant (Willocquet et al., 2004; Oerke, 2006; Savary et al., 2012).
+hopper (WBPH), Sogatella furcifera (Horvath), gall midge
+Since 1970s, Integrated Pest Management (IPM) is in
+[Orseolia oryzae (Wood-Mason)], a group of leaf-eating
+practice and it relies on ecologically based management
+caterpillars like rice leaffolder (Cnaphalocrocis medinalis
+that aims to suppression of the pests through a combination
+Güenée) and grain sucking bug complex like earhead
+of techniques such as modification of agronomic practices,
+bug; Leptocoriza oratorius (Fabr.) that feed on developing
+136
+
+--- PAGE 2 ---
+Journal of Cereal Research 13(2): 136-148
+mechanical and physical methods, use of resistant effects such as development of insecticide resistant in
+varieties, biological control and need based insecticide insects, pest resurgence, secondary pest outbreaks besides
+application. However, IPM was not proved successful as environmental pollution and human health hazards.
+it was thought to be at the beginning due to low adoption With this perspective, focus should be shifted to develop
+and unawareness about its usefulness of management modern pest management technologies that are not solely
+technologies and their application in real farm situation. In dependent on insecticides. This will not only increase rice
+addition, inappropriate credit and subsidies, weak public production in sustainable manner but will also improve
+sector and influential agrochemical companies further health and environmental quality.
+lead to the failure of IPM on the ground level (Bentley
+In this direction, many new technologies and strategies
+and Andrews, 1996; Savary et al., 2012). As still now, in
+have been developed to tackle the insect pest menace
+many rice growing areas insect pest control strategies
+in rice without hampering the environmental quality.
+are solely dependent on various synthetic chemicals
+In this article will highlight and discuss those frontier
+which are designed to quickly eradicate insect pests from
+technologies, are presently being used for effective pest
+fields (Savary et al., 2012). However, indiscriminate and
+management in rice aiming towards sustainable rice
+excessive use of agrochemicals has led to many negative
+production.
+Fig. 1: Different components of frontier insect pest management technologies
+2. Frontier insect pest management
+technologies for rice insect pests incurred by them are given in table 1 and 2. Installation
+of light traps is useful for the monitoring and management
+2.1 Pest monitoring and surveillance
+of certain rice insect pests, mainly planthoppers, stem
+Pest monitoring and surveillance is the most important and
+borers, gall midge and leafhopper. Many light traps are
+integral part of Insect pest management programme. It
+operating throughout north-eastern China and Japan to
+helps to know the occurrence of insect pest, developmental
+detect movement of migrating planthoppers (Horgan,
+stage and infestation level at certain intervals. In
+2017). During the spring season in northern hemisphere,
+rice, mainly sampling of 25 plants in 5 clusters on a
+brown and white-backed planthoppers migrate many
+diagonal line of the plot at 7-10 days interval is suitable
+thousand miles from South East Asia to the north east of
+for determining insect pest’s intensity, natural enemy
+Asia. In this context, light traps have been very useful for
+populations and infestation rate (Pasalu et al., 2004). These
+early warning of farmers by ascertain the magnitude, route
+form the base for taking the management decisions by
+and environmental factors that favour those movements
+taking economic thresholds as guidelines. The economic
+(Matsumura, 2001; Cheng, 2009). Likewise, rustic light
+thresholds of common insect pests of rice and yield loss
+traps have been used in Vietnam as a escape strategy
+137
+
+--- PAGE 3 ---
+Frontier insect pest management technologies for sustainable rice production
+whereby farmers decide rice planting dates on the basis However, these lights may harm beneficial insects, and
+of planthopper catch in light traps (Bentley, 2009). In field thus should not be used continuously throughout the rice
+installation light trap, the light should be switched on at growth period (Hong-xing et al., 2017).
+sunset and switched off, after capturing large population.
+Table 1. Economic thresholds of common insect pests of rice
+Pest Economic thresholds Reference
+Stem borer 10% dead hearts or 1 egg mass or 1moth/m2 Pasalu et al., 2004
+BPH and WBPH 10 insects/ hill at veg. whereas 20 insects/hill at later Pasalu et al., 2004
+stage
+Green leaf hopper 2 insects/ hill in tungro endemic areas. 20-30 insects/hill Pasalu et al., 2004
+in other areas
+Gall midge 1 gall/m2 or 10% silver shoot Pasalu et al., 2004
+Leaf folder 2-3 damaged leaves/ hill post active tillering stage Pasalu et al., 2004
+Case worm 1-2 cases/hill Misra and Jena, 2007
+Cutworm 1 damaged tiller/hill or 2 larvae/m2 Prakash et al., 2014
+Earhead bug 1 nymph or adult/hill Prakash et al., 2014
+Rice hispa 2 adults or 2 dead leaf/hill Prakash et al., 2014
+Rice black bug 5 bugs/hill Prakash et al., 2014
+Whorl maggot 25% damage leaves Misra and Jena, 2007
+Table 2. Yield loss caused by major insect pests of rice
+Insect Yield loss Reference
+Yellow stem borer 1-19% in early planted and 38-80% in late Catinding and Heong, 2003
+transplanted crop
+Plant hopper 10- 90% Seni and Naik, 2017
+Gall midge 0.8% of the total production Krishnaiah, 2004
+Leaf folder 10% flag leaf infestation reduces grain yield by 0.13 Murugesan and Chelliah, 1983
+g per tiller and the number of fully filled grains by
+4.5%.
+Earhead bug 10-40% Israel and Rao, 1954
+Rice hispa 20-28%, Yield reduction from 33.72 g/plant at 5% Nath and Dutta, 1997
+infestation to 3.50 g/plant at 70% infestation.
+Rice black bug Ten black bug adults per hill can cause losses of up to http://www.knowledgebank.irri.org/
+35% in some rice. training/fact-sheets/pest-management/
+insects/item/black-bug
+Rice panicle mite 30-90% Seni and Mandal, 2021
+Insect sex pheromones can be used for both monitoring mating disruption can be done by an application of slow
+and management purpose by mating disruption or mass release formulation of pheromones @ 40g a.i./ha and it is
+killing of insect pest populations. Mass trapping of yellow also found that by adopting this techniques starting from
+stem borer can be done by installing of 20 sleeve traps fortnight after planting through multipoint sources could
+per hectare each with 5 mg pheromone impregnated result in season-long control of stem borer and produced
+lures (Pasalu et al., 2004; Misra and Jena, 2007). Whereas, grain yields at par with plots received two sprays of
+138
+
+--- PAGE 4 ---
+Journal of Cereal Research 13(2): 136-148
+conventional insecticides (Pasalu et al., 2004; Misra and • Crop rotation with other non host crop is important to
+Jena, 2007). Verma et al., 2000 tested sex pheromone blend break continuity in insect pest life cycle and population
+build up (Pasalu et al., 2004; Misra and Jena, 2007).
+consisting of 2 components viz., (Z)-11-hexadecenal and
+(Z)-9-hexadecenal @ 3:1 ratio and observed that peak • Providing alleyways of 30 cm width after every 2-3
+metres, is helpful against BPH and WBPH (Misra and
+dead-heart and white-ear appeared 2-3 weeks after the
+Jena, 2007).
+highest male moth captures in pheromone traps. They
+• Stubble destruction by ploughing, irrigation or machine
+further stated that when trap captures 30 and 19 male
+after harvesting is helpful to check the carryover of the
+moths/week then it caused 10% dead hearts and 5% white
+stem borer and gall midge insects (Pasalu et al., 2004;
+ears respectively in field. Beside yellow stem borer, sex
+Misra and Jena, 2007).
+pheromone components of striped stem borer; Chilo
+• Water management like intermittent draining of water
+suppressalis, pink stem borer; Sesamia inferens, leaf folder;
+from the fields is helpful when planthopper population
+C. medinalis, gall midge; O. oryzae and rice hispa; Hispa become abundant (Pasalu et al., 2004; Behera et al., 2013).
+armigera have been identified (Misra and Jena, 2007).
+2.3 Host plant resistance
+However, a lot of efforts and refinement studies are
+Host plant resistance is the most effective, economical and
+necessary in pheromone usages technology which will
+reliable means for plant protection for centuries ((Pasalu
+play an important role in insect pests monitoring and
+et al., 2004). Before the discoveries of molecular markers,
+surveillance in near future.
+conventional breeding programmes helped to get desired
+2.2 Smart agronomic practices
+traits for insect pest management. For this, large scale
+Smart agronomic practices for crop protection are those screenings were done to find rare resistant gene from
+which are helpful to growing crops, and at the same time the wild rice species and landraces (Panda and Khush,
+are useful in pest suppression. Here no large extra cost is 1995). In early period, maximum released resistance rice
+necessary for insect pest management. Many times these varieties was of the ‘vertical’, single gene type, and while
+work very effectively in reducing the multiplication of this had been effective at the releasing time, but evolution
+insect pests. These include: of virulent biotypes has become a major setback to that
+• Early and synchronous rice planting often less attack by strategy. To overcome this problem, the selection of
+various insect pests like yellow stem borer, gall midge, resistance genes needs to be done with a better knowledge
+BPH, WBPH and GLH particularly in wet season and of the virulence composition of the insect pest populations
+produce more yield. At Chiplima, Sambalpur it was
+in the target area and the genetics of plant resistance
+observed that when rice crop was transplanted on 31st
+(Behera et al., 2013). Asian rice gall midge (ARGM), O.
+July, 2020, produced 3.8 t/ha rice grain whereas when
+transplanted in 10th September, 2020, rice yield was 1.76 oryzae is one of the serious insect pests of rice in South
+t/ha (var: MTU 7029, 25 days old seedling, without any and Southeast Asia. Till now, in India seven biotypes has
+plant protection measure).
+been characterized based on their reaction pattern against
+• Application of optimum dosage of nitrogen in 2-3 various groups of rice varieties. It is observed that none
+splits avoids build up of insects such as stem borer, gall of the resistant gene conferred resistance against all the
+midge, leaf folder, BPH and WBPH. Excessive use of
+biotypes of gall midge. So, the varietal resistance can be
+nitrogenous fertilizer has positive effects on development,
+enhanced by combining several resistance genes through
+survival, reproduction of rice insect pests by improving
+their nutritional conditions which ultimately hasten their gene pyramiding (Fujita et al., 2013; Bentur et al., 2021).
+infestation rate (Balasubramanian et al., 1983; Ma and Another serious insect pest of rice in Asian rice growing
+Lee, 1996; de Kraker et al., 2000; Visarto et al., 2001). areas is brown plant hopper (BPH), N. lugens. There are
+Balanced application of N, P, K and other important
+four biotypes of brown plant hopper have been reported
+nutrition elements can improve the plant vigor, and
+from all over the world and in India biotype 4 is present
+increase the resistant ability against various insect pests
+(de Kraker et al., 2000). It is found that application of (Khush and Brar, 1991; Mohanty et al., 2017). Regarding
+silicon can induce rice resistance or tolerance to heat, BPH resistance, so far 38 major resistance genes were
+drought, lodging, stem borer and plant hoppers (Agarie
+identified and three genes mainly bph-5, Bph-6 and bph-7
+et al., 1998; Yang et al., 2014; Hong-xing et al., 2017).
+showed resistance against biotype 4 only (Behera et al.,
+139
+
+--- PAGE 5 ---
+Frontier insect pest management technologies for sustainable rice production
+2013; Bentur et al., 2021). But, rapid gene flow among Li et al. (2015) stated that dsRNAs are stable under diverse
+migratory insects like plant and leafhoppers may reason environmental conditions and can be absorbed by roots
+for high degree of genetic diversity (Behera et al., 2013) of crop plants. Likewise, Kola et al. (2016) observed that
+and causes difficulty to manage them. To overcome this by feeding YSB larvae with dsRNA of cytochrome P450
+problem, uses of molecular techniques are helpful. For this, derivative (CYP6) and amino peptidase N (APN) treated
+scientists first identify the effective resistance genes/QTL cut stems resulted in increased mortality of the insect.
+(quantitative trait loci) from various sources, characterize
+Another molecular approach, CRISPR (Clustered
+them genetically and make reliable tightly linked
+regularly interspaced short palindromic repeats) based
+molecular markers for their introgression through marker-
+genome editing can be promising in near future to develop
+assisted backcross breeding (MABB) into popular rice
+resistant varieties against various insect pests. Genome
+varieties (Chen et al., 2012; Fujita et al., 2013; Horgan, 2017;
+editing can be done by targeting either the host genes or
+Mohanty et al., 2017). Till date many QTLs associated BPH
+genes in insect population by replacement of nucleotides/
+resistance has been identified from various land races and
+domains/motifs or editing of specific bases (Bentur et al.,
+wild rice and mapped in different chromosomes like 1, 2, 3,
+2021). However, more research is necessary to precise
+4, 6, 7, 8, 10 and 12 (Mohanty et al., 2017). Soundararajan
+replacement of bases and making them as a viable strategy.
+et al. (2004) reported the presence of BPH resistance
+It is found that, transfer of genes in rice expressing
+QTLs in chromosomes 1, 2, 6, and 7 in the population
+snowdrop lectin gene, Galanthus nivalis agglutinin (GNA),
+derived from the cross between IR64 and Azucena and
+protease inhibitors and Bt genes such as cry1A(b), cry1A(c)
+among them QTLs on chromosome 7 were associated
+showed resistance against various insect pests particularly
+with seedling resistance, QTLs on chromosome 2 were
+stem borers and both plant and leaf hoppers (Murdock
+associated with antibiosis and QTLs on chromosomes 1,
+and Shade, 2002; Chen et al., 2012). Transfer of soybean
+6, and 7 were associated with tolerance. Likewise, Sun et
+trypsin inhibitor gene and Allium sativum leaf agglutinin
+al. (2005) identified three resistance loci on chromosome 4
+(ASLA) in transgenic rice increase the resistance against
+for BPH resistance in Rathu Heenati. Likewise, Mohanty
+the N. lugens and Nephotettix cincticeps (Lee et al., 1999;
+et al., 2017 identified two QTLs on chromosome 4 for BPH
+Saha et al., 2006). ASLA conferred its action in transgenic
+resistance in Salkathi and successfully transferred to two
+rice lines by affecting NADH quinone oxidoreductase
+elite rice cultivars namely Pusa 44 and Samba Mahsuri.
+(NQO) action which is an important component in the
+Similarly, Yao et al., 2016 identified five QTLs associated
+electron transport chain (Bala et al., 2013). Pradhan et
+with African rice gall midge resistance on chromosome 4
+al., 2016 inserted a vegetative insecticidal protein (vip) in
+in ITA306 x TOS14519 population. So, these QTLs can
+MTU 7029 rice variety and found that the transgenic rice
+be integrated into elite rice varieties to make resistant
+showed resistance against various lepidopteran pests like
+varieties through marker assisted selection.
+yellow stem borer, leaf folder and rice horny caterpillar.
+Currently, research into RNAi technology has gained
+Boddupally et al., 2018 inserted both Cry 1Ac and ASLA
+some attention for controlling of various insect pests in rice
+in rice plant and reported that the transgenic rice showed
+(Yu et al., 2014; Horgan, 2017). RNA interference (RNAi)
+resistance against multiple insect pests including stem
+act through gene silencing mechanism by affecting mRNA
+borer, leaf folder and BPH.
+synthesis at the cellular level triggered by double-stranded
+2.4 Biological control
+RNA (dsRNA). It is observed that by successful delivery
+of dsRNA molecules into insects by ingestion causes the Use of biological control agents to manage crop insect
+target gene silencing (Price and Gatehouse, 2008; Bentur pests is an important tool for integrated pest management.
+et al., 2021), resulting the detrimental effect on physiology The successful use of several parasitoids and predators
+and ultimately causes the mortality of the target insect. Pan has made biological control as a promising alternative
+et al. (2018) used RNAi by injecting specific dsRNAs to to the chemical control. However, they showed their
+knock down 135 CP (chitin and cuticular protein) genes effectiveness only one or a few insect pests mainly yellow
+in BPH and found that 32 CPs are important for their stem borer and leaf folder but not effective against other
+development and egg production. In further development, sporadic pests like gundhi bug, rice hispa, and cutworm
+140
+
+--- PAGE 6 ---
+Journal of Cereal Research 13(2): 136-148
+(Pasalu et al., 2004). In comparison to other crops, use nuclear polyhedrosis virus on leaf folder at 14 days after
+of biocontrol agents through inundative or inoculative spraying was more than 83% (Hong-xing et al., 2017).
+releases in rice ecosystem has provided sporadic success Cnaphalocrocis medinalis granulovirus (CnmeGV), showed
+(Pathak et al., 1996). synergism action with Bt against rice leaf folder (Liu et al.,
+2013). The initial mortality of leaf folder treated by the
+In India in rice ecosystem, inundative releases of natural
+agents consisted of CnmeGV and Bt was 3 day shorter
+enemies have been restricted to mainly egg parasitoids,
+than that solely treated with CnmeGV, the mortality was
+particularly Trichogramma japonicum and T. chilonis, because
+increased by 20.23%, and the persistent time was more
+they are easily multiplied in laboratories. In rice, selection
+than 30 days (Hong-xing et al., 2017). In India, fungal
+and release of appropriate Trichogramma spp. is important
+pathogens mainly Beauveria bassiana was found promising
+for their effectiveness as all Trichogramma spp. found in rice
+against rice hispa (Hazarika and Puzari, 1997), whereas
+ecosystem are not effective in all environmental condition.
+Pandora delphacis was found promising against BPH
+Among various Trichogramma spp., mainly four species
+(Narayanasamy, 1995).
+T. japonicum, T. chilonis, T. ostriniae and T. dendrolimi, are
+commonly observed in rice fields in China (Guo et al., 2.5 Integrated farming system
+2012; Hong-xing et al., 2017). T. dendrolimi performs well
+Despite the traditional rice cultivation, integrated rice
+on parasitizing stem borer eggs at 18 to 26ºC while T.
+farming with animal husbandry such as rice-duck, and
+japonicum performs well at 30 to 34ºC (Yuan et al., 2012).
+rice-fish is an effective mutual benefitted combination
+In India, it is reported that the inundative release of exotic
+because of their healthy co-development (Hong-xing et
+parasitoid, T. japonicum @ 20,000 per acre was effective
+al., 2017). In a rice-duck system, ducks are introduced into
+in reducing stem borer infestation (Pasalu et al., 2004).
+the rice fields to change the microclimate in field, reduce
+Likewise, 4 to 9 times releases of T. japonicum @ 1,00,000
+ineffective tillers, promote to enter more sunlight, gas
+adults/ha starting from 20 to 38 days after transplanting
+exchange, improve soil health and reduce the insect pests
+with an gap of 7-10 days resulted in 4 to 59% reduction in
+(Long et al, 2013; Hong-xing et al., 2017). It is found that,
+leaf damage due to leaf folder (Pasalu et al., 2004). But in
+the rice planthoppers in the fourth and fifth generations
+a field test conducted in China reported that parasitism of
+are reduced by more than 70% in middle rice season and
+yellow stem borer eggs, by T. japonicum was 9% whereas
+more than 50% in late rice season, respectively (Yang
+parasitism by T. chilonis was 15% (Tang et al., 2017). It was
+et al., 2004). Similarly, the rice damage caused by stem
+also evident that Trichogramma species parasitized more
+borer was decreased by 13–47% in middle-season rice and
+new eggs of stem borer (<24 h old) compared to older
+by 62% in late-season rice (Hong-xing et al., 2017). The
+eggs (>24 h old) (Babendreier et al., 2020). Similarly,
+rice-duck system also helped to increase the number of
+they parasitized 1–3 day old leaf folder eggs efficiently,
+bio control agents which ultimately reduce the rice insect
+but the parasitism of 4-day-old eggs was significantly low
+pests. Yang et al., 2004 observed that the spider population
+(Hong-xing et al., 2017).
+in the rice-duck fields was 1.66–2.61 folds higher than that
+Use of microbial pesticides like Bt (Bacillus thuringiensis), of the conventional rice fields. Likewise, the parasitization
+virus, fungi are another useful approach for rice insect pest rates of leaf folder larvae were 53–61% in early-season rice
+management as they are harmless to the humans, natural field with duck and 29–38% in late-season rice field with
+enemies and environment. Nayak et al., 1978 studied the duck (Hong-xing et al., 2017). Similarly, rice fish farming
+effect of Bacillus thuringiensis var. Kurstaki (Thuricide), also help sustainable rice production by decreasing input
+against different stages of rice yellow stem borers, S. costs in terms of fertilizer and insecticide application as
+incertulas and found that Bt had no toxicity effect on egg, fish decreasing insect population by feeding them whereas
+pupae and adult stages of stem borer whereas spraying Bt enhance soil organic matter by their excreta (Ahmed
+@ 1% concentration, at the time of hatching of the larvae, and Garnett, 2011; Rahman, 2016). Although rice duck
+reduced the incidence of dead hearts and white heads and rice fish integrated rice farming system is followed
+by 76.36% and 67.45% respectively under green house in different low lying areas of West Bengal and Assam
+conditions. Likewise, the efficacy of Mamestra brassicae but that should be popularize in other places in India for
+sustainable rice production.
+141
+
+--- PAGE 7 ---
+Frontier insect pest management technologies for sustainable rice production
+2.6 Semio-chemicals from sesame. Similarly, both of these two parasitoids
+significantly parasitized more BPH eggs in the presence
+It is established fact that when plants are attack by
+of sesame flowers (Zhu et al., 2015; Hong-xing et al., 2017).
+arthropod herbivores they emanate volatiles chemicals
+Similarly, it was observed that with presence of sesame
+which attract natural enemies (Bruce and Pickett, 2007).
+flowers, adult longevity of predatory bug Cyrtorhinus
+Some of those herbivore-induced plant volatiles (HIPV)
+lividipennis was extended, which ultimately helped
+have been identified, synthesized, used in slow-release
+increased egg consumption and predation rate (Zhu et al.,
+dispensers or as sprays. It is evident that under field
+2015). Likewise, the fecundity of Trichogramma chilonis, a
+condition, methyl salicylate, cis-3-hexen-1-ol, (Z)-3-
+common egg parasitoid of many Lepidopteran insects, was
+hexenyl acetate and benzaldehyde has resulted in more
+significantly increased by sesame flowers (Hong-xing et
+number of catches of natural enemies (James, 2005; Gurr,
+al., 2017). In India, when flowering plants like marigold,
+2009). Plants attacked by N. lugens produced ethylene 2
+balsam and crops like sesame, sunflower were cultivated
+to 24 hours after infestation along with HIPV as well as
+in rice bund then more numbers of spiders, mirid bug
+activates salicylate signaling pathways which ultimately
+and parasitoids of planthoppers were found in rice fields
+affect the more parasitization by attracting Anagrus
+(Anonymous, 2021). In Bangladesh, growing flowering
+nilaparvatae, a major parasitoid of N. lugens (Gurr, 2009).
+plants such as sesame, marigold, sunflower and cosmos to
+So, the application of such exogenous products on rice
+rice bunds helped in higher abundance of natural enemies
+plants can lead to more attraction of natural enemies which
+in rice fields and were responsible for more parasitism of
+ultimately help in management of insect pests.
+planthopper, yellow stem borer, and rice hispa eggs than
+2.7 Ecological engineering techniques
+the broad-spectrum insecticide treated rice plots (Ali et al.,
+The population size and outbreak frequency of insect 2019). It was observed that yields in ecological engineering
+pests can be effectively managed by habitat diversification strategies adopted rice plots surrounded by sesame and
+through ecological engineering method (Lu et al., 2015; nectar-rich flowering plants with no insecticides applied
+Gurr et al., 2016; Hong-xing et al., 2017). It was observed were at par with rice plots without ecological engineering
+that when rice fields were surrounded with nectar-rich and sprayed three times (Heong, 2011).
+flowering plants, more yields were obtained as well as
+2.8 Botanicals
+higher natural enemies population were recorded in
+Use of botanicals is a novel approach as these are
+fields (Lu et al., 2015). Actually, like other plants, rice
+consider as harmless to the humans and environment.
+lacks floral nectar resources that can be used by natural
+Unlike synthetic pesticides, botanicals do not kill the
+enemies. So, right selection and planting of nectar-rich
+insect pests in field condition but reduce their activity by
+flowering plants or vegetable patches in rice landscapes
+repellency, feeding deterrency, reproductive inhibition
+can provide year-round resource for natural enemies
+and oviposition deterrence (Pasalu et al., 2004). Various
+which not only improve their longevity and reproduction,
+greenhouse and field studies have reported that neem
+but also increasing their biological control efficiency
+formulations are moderately effective against stem borer,
+(Hong-xing et al., 2017). For effective results, flowering
+leaf folder, plant and leafhoppers (Pasalu et al., 2004; Seni
+plants should be planted on the bunds of rice fields
+and Naik, 2019). Neem seed kernel extract @ 0.001-0.4%
+before rice transplanting and new plantings should be
+were found effective to repellent the planthoppers (Misra
+done one month after rice transplanting so as to ensure
+and Jena, 2007). It was also observed that eucalyptus oil
+flowering plants should be available at all rice growing
+@ 1000 ml/ha was found promising against yellow stem
+stages (Lu et al., 2015). In China, growing the flowering
+borer and plant hoppers whereas Cedar wood oil @ 1000
+plant such as Sesamum indicum, Impatiens balsamen,
+ml/ha was against gall midge (Seni, 2019).
+Emilia sonchifolia, Trida procumbens, Tagetes erecta on rice
+field bund improved the biological management of 2.9 Chemical insecticides
+planthoppers (Lu et al., 2015). Y-tube olfactometer assays
+Chemical control is one of the quickest and reliable tools
+indicated that the egg parasitoids Anagrus optabilis and A.
+of decreasing insect pest populations in rice, particularly in
+nilaparvatae were significantly attracted by the volatiles
+emergency situations where there is no suitable alternative.
+142
+
+--- PAGE 8 ---
+Journal of Cereal Research 13(2): 136-148
+Various studies also reported that insect pest outbreaks and 95% mortality with hydrophobic and hydrophilic
+occurred due to the misuse of insecticides (IRRI, 2011; SNP and 70% mortality of the insects was noticed when
+Ali et al., 2019) which ultimately threatening the whole the rice was treated with lipophilic SNP whereas, 100 %
+rice growing areas. Efficacy of chemical control technique mortality was observed in case of ANP. Similarly, Vani
+depends on the right selection of active ingredient, suitable and Brindhaa (2013) reported 100% mortality of rice
+formulation and application methods on the knowledge moth, Corcyra cephalonica when silica nanoparticle was
+of pest life cycle and crop phenology (Pasalu et al., 2004). tested against them.
+Beside this, information regarding the most vulnerable
+2.11 Information technology
+stage of the pest, pest intensity and their effect on yield as
+Proper use of information technology helps rice insect
+well as on natural enemies are also important for economic
+pest management more effectively and economically.
+and successful pest management. Further, knowledge of
+Rice knowledge banks, which were developed and made
+the negative effects of pesticides to the users, consumers
+available through specialist websites, could convey the
+and environment is necessary. Among the insecticide
+knowledge in various aspects of rice production systems
+formulations, granular formulations of chlorantraniliprole
+to farmers as well as other government extension
+0.4 GR @ 10 kg/ha, and fipronil 0.3 GR @ 12 kg/ha are
+workers. Knowledge banks are mainly digital information
+effective against stem borer and leaf folder. Among spray
+repositories with simplified retrieval interfaces which help
+chemicals, in situations where leaf folder and stem borer
+users understand rice crop management, pest problems
+cause problem then cartap hydrochloride 50 SP @ 750 g/
+and, natural enemies as well as other beneficial insects
+ha, fipronil 5 SC @ 1500 ml/ha and rynaxypyr 20 SC@
+(Horgan, 2017). Several national and international
+150 ml/ha are useful (Seni and Naik, 2020). For plant and
+institutes maintain such websites. Several rice knowledge
+leaf hoppers flonicamid 50 WG @ 150 g/ha, pymetrozine
+‘apps’ have been made available to farmers through
+50 WG @ 300 g/ha and triflumezopyrim 10 SC @ 240 ml/
+smartphones (i.e., IRRI Rice Knowledge Bank), while
+ha are very effective (Seni and Naik, 2017; Seni et al., 2019;
+in others, farmers can get various diagnostic support
+Seni and Naik, 2020). Farmers should use insecticides for
+from remote specialists after answering some questions
+management of rice insect pests only as last resort to avoid
+or uploading photographs of potential pests encountered
+economic damage.
+in their fields (i.e., IRRI Crop manager and IRRI Rice
+2.10 Nanotechnology
+doctor). In India, National Centre for Integrated Pest
+Nanotechnology opens up a wide range of opportunities in Management (NCIPM), New Delhi has developed
+agriculture like plant protection through the formulations “e-National Pest reporting and alert system” based on the
+of nano-particle-based pesticides, increase of agricultural information collected directly from the farmer’s fields and
+productivity by using bio-conjugated nanoparticles then data has been processed carefully so that the system
+(encapsulation), nano based biomarkers which can detect can deliver the outcome immediately to the farming
+damaging stage of the pest, nanoparticle-mediated gene community through short messaging service (SMS) in
+or DNA transfer in plants for the development of insect their own language. Likewise, Kisan Call Centers, formed
+resistant varieties. Beside this, nanoparticles can be used by Indian Government deliver extension services to the
+for preparation of various types of biosensor, which would farming community by providing solution to their queries.
+be useful in remote sensing devices required for precision Although such systems are incepted to help sustainable
+farming (Rai and Ingle, 2012). Using nanoparticles and rice production through effective pest management but,
+nanocapsules of pesticides can decrease the environmental main drawback is unavailability of trained staff always
+pollution by reduce the pesticide dose whereas enhance and financial support, and if not regulated properly, they
+the efficacy of the pesticides. Goswami et al. (2010) studied could encourage unnecessary insecticide applications
+the effects of various types of nanoparticles viz. silver (Horgan, 2017). Government and other private support
+nanoparticles (SNP), aluminium oxide (ANP), zinc oxide and proper monitoring for such remote extension activities
+and titanium dioxide for the management of rice weevil, are necessary to deliver effective results.
+Sitophilus oryzae and after 7 days they found that 86%
+143
+
+--- PAGE 9 ---
+Frontier insect pest management technologies for sustainable rice production
+3. Conclusion system, use of pheromones and semio-chemicals, smart
+agronomic practices, resistant varieties are helpful to grow
+Excessive use of synthetic chemicals causes environmental
+rice in sustainable manner. Regarding new techniques in
+pollution, detrimental to natural control agents and
+host plant resistance, QTLs mapping and marker assisted
+insecticidal residue in food grains. For this, some
+selection has great role in development of resistant
+alternative techniques should be promoted to reduce
+varieties but still many efforts are necessary to harness
+the over reliance on chemical pesticides. For this, a
+that technology effectively. While other new techniques
+series of eco-friendly techniques such as conservation
+like RNAi and genome editing have promising role in
+and utilization of indigenous natural enemies through
+insect pests management strategy but, more research still
+ecological engineering, integrated farming like rice duck
+needed to make them as a viable strategy.
+Fig. 2: 1; Yellow stem borer adult, 2; Egg mass of YSB, 3; Plant hopper infested rice plant, 4; Hopper burn symptom,
+5; Silver shoot produced by gall midge, 6; Leaf folder larvae 7; Green leaf hopper, 8; Rice earhead bug
+Conflict of Interest 3. Ali MP, MN Bari, SS Haque, MMM Kabir, S Afrin, F
+Nowrin, MS Islam and DA Landis. 2019. Establishing
+NO
+next-generation pest control services in rice fields:
+Ethical Compliance Statement
+eco-agriculture. Scientific reports 9:10180. https://doi.
+NA org/10.1038/s41598-019-46688-6
+Author contribution statement 4. Anonymous 2021. ICAR-Indian Institute of Rice
+Research progress report, 2020, Vol. 2, Crop
+Conceptualization of research and designing of
+Protection (Entomology and Plant Pathology) All
+experiments, Data collection and analysis, Preparation
+India Coordinated Rice Improvement Project ICAR-
+of manuscript (AS).
+Indian Institute of Rice Research, Rajendranagar,
+4. References
+Hyderabad, India.
+1. Ahmed N and ST Garnett. 2011. Integrated rice-fish
+5. Andow DA and K Hidaka. 1989. Experimental
+farming in Bangladesh: meeting the challenges of food
+natural history of sustainable agriculture: syndromes
+security. Food security DOI 10.1007/s12571-011-0113-8
+of production. Agriculture Ecosystems and Environment
+2. Agarie S, H Uchida, W Agata, F Kubota and PB
+27: 447.
+Kaufman. 1998. Effects of silicon on transpiration
+6. Babendreier D, M Hou, R Tang, F Zhang, T
+and leaf conductance in rice plants (Oryza sativa L.).
+Vongsabouth, KK Win, M Kang, H Peng, K Song, S
+Plant Production Science 1(2): 89–95.
+Annamalai and FG Horgan. 2020. Biological control
+of lepidopteran pests in rice: a multi-nation case study
+144
+
+--- PAGE 10 ---
+Journal of Cereal Research 13(2): 136-148
+from Asia. Journal of Integrated Pest Management 11(1): 17. Cheng J. 2009. Rice planthopper problems and
+5; 1–11. doi: 10.1093/jipm/pmaa002 relevant causes in China. In Heong, K. L. and Hardy,
+B. (eds), Planthoppers: New Threats to the Sustainability
+7. Bala A, Roy A, Behura N, Hess D and S Das. 2013.
+of Intensive Rice Production Systems in Asia, International
+Insight to the mode of action of Allium sativum leaf
+Rice Research Institute, Philippines, pp. 157–78.
+agglutinin (ASAL) expressing in T3 rice lines on
+brown planthopper. American Journal of Plant Science 18. de Kraker J, R Rabbinge, A van Huis, J C van
+4: 400-407. Lenteren and KL Heong. 2000. Impact of nitrogenous-
+fertilization on the population dynamics and
+8. Balasubramanian P, SP Palaniappan and M Gopalan.
+natural control of rice leaffolders (Lep.: Pyralidae).
+1983. The effect of carbfuran and nitrogen on leaf
+International Journal of Pest Management 46(3): 225–235.
+folder incidence. International Rice Research Notes 8(5):
+13–14. 19. Fujita D, A Kohli and FG Horgan. 2013. Rice
+resistance to planthoppers and leafhoppers. Critical
+9. Behera KS, M Jena, U Dhua and A Prakash. 2013.
+Reviews in Plant Sciences 32: 162–191.
+Emerging insect pests and diseases of rice under
+various rice ecosystems. P.K. Shetty, M.R. Hegde and 20. Goswami A, I Roy, S Sengupta and N Debnath. 2010.
+M. Mahadevappa (eds.) Innovations in rice production, Novel applications of solid and liquid formulations of
+National Institute of Advanced Studies, Bangalore, nanoparticles pests and pathogens. Thin Solid Films
+India, pp. 93-116. 519: 1252–1257.
+10. Bentur JS, Sundaram RM, Mangrauthia SK and S 21. Guo Z, CC Ruan, LS Zang, F Zhang and FY Jin. 2012.
+Nair. 2021. Molecular approaches for insect pest Design of specific primer for Trichogramma japonicum
+management in rice. J. Ali and S.H. Wani (eds.) Rice based on rDNA-ITS2 and application of diagnostic
+improvement, Springer, Switzerland, pp. 379-424. primers in identification of four Trichogramma species.
+Chinese Journal of Rice Science 26(1): 123–136.
+11. Bentley J and K Andrews. 1996. Through the
+roadblocks: IPM and central American smallholders. 22. Gurr GM, ZX Lu, XS Zheng, HX Xu, PY Zhu, GH
+Gatekeeper Series No. 56. International Institute for Chen, XM Yao, JA Cheng, ZR Zhu, JL Catindig,
+Environment and Development, London. S Villareal, HV Chien, LQ Cuong, C Channoo, N
+Chengwattana, LP Lan, LH Hai, J Chaiwong, HI
+12. Bentley JW. 2009. Impact of IPM extension for
+Nicol, DJ Perovic, SD Wratten and KL Heong. 2016.
+smallholder farmers in the tropics. In Peshin, R.
+Multi-country evidence that crop diversification
+and Dhawan, A. K. (eds), Integrated Pest Management:
+promotes ecological intensification of agriculture.
+Dissemination And Impact, Springer Science, pp. 333-
+Nature Plants (2): 16014.
+346.
+23. Gurr GM. 2009. Prospects for ecological engineering
+13. Boddupally, S Tamirisa, SR Gundra, DR Vudem and
+for planthopper and other arthropod pests in rice. In
+KV Rao. 2018. Expression of hybrid fusion protein
+Heong, K. L. and Hardy, B. (eds), Planthoppers: New
+(Cry1Ac::ASAL) in transgenic rice plants imparts
+Threats to the Sustainability of Intensive Rice Production
+resistance against multiple insect pests. Scientific
+Systems in Asia, International Rice Research Institute,
+Reports 8: 8458.
+Philippines, pp. 371–388.
+14. Bruce TJA and JA Pickett. 2007. Plant defense
+24. Hazarika LK and KC Puzari. 1997. Field efficacy of
+signaling induced by biotic attacks. Current Opinion
+white muscardine fungus (Beauveria bassiana) on rice
+in Plant Biology 10: 387-392.
+hispa (Dicladispa armigera). Indian Journal of Agriculture
+15. Catinding JLA and HL Heong. 2003. Rice
+Science 67(10): 463-465.
+Doctor©2003, IRRI, Phillipines, pp. 10.
+25. Heong KL. 2011. Ecological Engineering- a strategy
+16. Chen H, MJStout, Q Qian and F Chen. 2012. Genetic,
+to restore biodiversity and ecosystem services for pest
+molecular and genomic basis of rice defense against
+management in rice production. SP-IPM Technical
+insects. Critical Reviews in Plant Sciences 31: 74–91.
+Innovation Briefs, No-15.
+145
+
+--- PAGE 11 ---
+Frontier insect pest management technologies for sustainable rice production
+26. Hong-xing X, Y Ya-jun, L Yan-hui, Z Xu-song, T inhibitor (SKTI) confers resistance to the brown
+Jun-ce, L Feng-xiang, F Qiang and L Zhong-xian. planthopper (Nilaparvata lugens Stål) in transgenic
+2017. Sustainable Management of Rice Insect Pests rice. Molecular Breeding 5(1): 1–9.
+by Non-Chemical-Insecticide Technologies in China.
+37. Li H, Guan R, Guo H and X Miao. 2015. New insights
+Rice Science 24(2): 61-72.
+into an RNAi approach for plant defence against
+27. Horgan FG. 2017. Integrated pest management for piercing-sucking and stem-borer insect pests. Plant
+sustainable rice cultivation: a holistic approach. In: Cell & Environment 38: 2277-2285.
+Sasaki, T. (ed.) Achieving Sustainable Cultivation of
+38. Liu Q, J Xu, Y Wang, CM Li, GJ Han, JH Qi, J Sun
+Rice, Volume 2, Burleigh-Dodds, UK, 309-342.
+and TB Ma. 2013. Synergism of CmGV and Bacillus
+28. Israel P and YS Rao. 1954. Rice bugs. Rice News letter, thuringiensis against larvae of Cnaphalocrocis medinalis
+2(3-4): 139-143. Güenée. Journal of Yangzhou University: Agricultural and
+Life Sciences 34(4): 89–93.
+29. IRRI (International Rice Research Institute), 2011.
+Annual report for 2010, Manila. 39. Long P, H Huang, XL Liao, ZQ Fu, HB Zheng, AW
+Chen and C Chen. 2013. Mechanism and capacities of
+30. James DG. 2005. Further field evaluation of synthetic
+reducing ecological cost through rice-duck cultivation.
+herbivore-induced plant volatiles as attractants for
+Journal of the Science of Food and Agriculture, 93(12):
+beneficial insects. Journal of Chemical Ecology 31: 481-
+2881–2891.
+495.
+40. Lu ZX, PY Zhu, GM Gurr, XS Zheng, GH Chen
+31. Jasrotia P, A Khippal, J Yadav, PL Kashyap, S Kumar
+and KL Heong. 2015. Rice pest management by
+and GP Singh. 2019. Effect of weather variables on the
+ecological engineering: A pioneering attempt in
+incidence of yellow stem borer (Scirpophaga incertulas
+China. In: Heong K L, Cheng J A, Escalada M
+W.) and leaf folder (Cnaphalocrocis medinalis G.) in rice.
+M. Rice Planthoppers: Ecology, Management,
+Journal of Cereal Research 11(3): 247-251.
+Socio Economics and Policy. Hangzhou: Zhejiang
+32. Joshi R, Singh B and A Shukla. 2018. Evaluation
+University Press and Springer: 163–179.
+of elite rice genotypes for physiological and yield
+41. Ma KC and SC Lee. 1996. Occurrence of major
+attributes under aerobic and irrigated conditions in
+rice insect pests at different transplanting times and
+tarai areas of western Himalayan region. Current Plant
+fertilizer levels in paddy field. Korean Journal of Applied
+Biology 13: 45-52.
+Entomology 35(2): 132–136.
+33. Khush GS and DS Brar. 1991. Genetics of resistance
+42. Matsumura M. 2001. The current status of occurrence
+to insects in crop plants. Advances in Agronomy 45:
+and forecasting system of rice planthoppers in Japan.
+223-273.
+Journal of Asia-Pacific Entomology 4: 195-199.
+34. Kola VSR, Renuka P, Padmakumari AP, Mangrauthia
+43. Misra HP and BC Jena. 2007. Integrated pest
+SK, Balachandran SM, Babu R and MS Madhav.
+management in rice. P.C. Jain and M.C. Bhargava
+2016. Silencing of CYP6 and APN genes affects the
+(Eds.) Entomology novel approaches, New India
+growth and development of rice yellow stem borer,
+Publishing Agency, New Delhi, pp. 267-286.
+Scirpophaga incertulas. Frontiers in Physiology 7:20.
+44. Mohanty SK, RS Panda, SL Mohapatra, A Nanda, L
+35. Krishnaiah K. 2004. Rice gall midge, Orseolia oryzae-
+Behera, M Jena, RK Sahu, SC Sahu and T Mohapatra.
+an overview. In: Bennett J, Bentur JS, Pasalu IC,
+2017. Identification of novel quantitative trait loci
+Krishnaiah K (Eds) New approaches to gall midge
+associated with brown planthopper resistance in the
+resistance in rice. Proceedings of the International
+rice landrace Salkathi. Euphytica 213: 38.
+Workshop, 22-24 November 1998, Hyderabad, India.
+IRRI, Los Baños, pp 1-6. 45. Murdock LL and RE Shade. 2002. Lectins and
+protease inhibitors as plant defenses against insects.
+36. Lee SI, SH Lee, JC Koo, HJ Chun, CO Lim, JH Mun,
+Journal of Agricultural and Food Chemistry 50: 6605-6611.
+YH Song and MJ Cho. 1999. Soybean Kunitz trypsin
+146
+
+--- PAGE 12 ---
+Journal of Cereal Research 13(2): 136-148
+46. Murugesan S and S Chelliah. 1983. Rice yield C Chattopadhyay, SN Sushil, AK Sinha, R Asre,
+losses caused by leaffolder damage to the flag leaf. KS Kapoor, K Satyagopal and P Jeyakumar. 2014.
+International Rice Research Newsletter 9(4):18. Integrated Pest Management for Rice. NCIPM, New
+Delhi, pp. 43.
+47. Nayak P, PS Rao and SY Padmanabhant. 1978. Effect
+of thuricide on rice stem borers. Proceedings of Indian 57. Price DR and JA Gatehouse. 2008. RNAi-mediated
+Academy of Science (Animal Sciences) 87B(3): 59-62. crop protection against insects. Trends in Biotechnology
+26: 393-400.
+48. Narayanasamy P. 1995. Mycoinsecticide: A novel
+biopesticide in Indian scenario. Biotechnology and 58. Rahman MA. 2016. Integration of aquaculture with
+Development Review January-June 15-20. rice farming: a way to increase farm productivity,
+food security, livelihood improvement and better
+49. Nath RK and BC Dutta. 1997. Assessment of yield loss
+environment. 6th Int’l Conference on Agriculture,
+due to rice hispa, Dicladispa armigera (Oliv.). Journal
+Environment and Biological Sciences Dec. 21-22, 2016
+of the Agricultural Science 10(2): 268-270.
+Kuala Lumpur (Malaysia). Pp. 149-151.
+50. Oerke EC. 2006. Crop losses to pests. Journal of
+59. Rai M and A Ingle. 2012. Role of nanotechnology
+Agricultural Science 144: 31e43.
+in agriculture with special reference to management
+51. Pan PL, Ye YX, Lou YH, Lu JB, Cheng C, Shen Y,
+of insect pests. Applied Microbiology and Biotechnology
+Moussian B and CX Zhang. 2018. A comprehensive
+94: 287–293.
+omics analysis and functional survey of cuticular
+60. Saha P, P Majumder, I Dutta, T Ray, SC Roy and S
+proteins in the brown planthopper. Proceedings of the
+Das. 2006. Transgenic rice expressing Allium sativum
+National Academy of Sciences of the USA 115:5175.
+leaf lectin with enhanced resistance against sap-
+52. Panda N and GS Khush. 1995. Host Plant Resistance
+sucking insect pests. Planta 223: 1329-1343.
+to Insects. CAB International, Wallingford.
+61. Savary S, PS Teng, L Willocquet, FWJ Nutter. 2006.
+53. Pasalu IC, B Mishra, NV Krishnaiah and G Katti.
+Quantification and modeling of crop losses: a review
+2004. Integrated Pest Management in Rice in
+of purposes. Annual Review of Phytopathology 44:
+India: Status and Prospects. In: Integrated Pest
+89e112.
+Management in Indian Agriculture (eds.) Birthal, PS
+62. Savary S, F Horgan, L Willocquet and KL Heong.
+and O. P. Sharma. Proceedings 11. National centre
+2012. A review of principles for sustainable pest
+for agricultural economics and policy research and
+management in rice. Crop Protection 32: 54e63.
+National centre for integrated pest management, New
+delhi, India. Pp. 25-50. 63. Seni A and BS Naik. 2018. Influence of different
+abiotic factors on the incidence of major insect pests
+54. Pathak MD, S Jayaraj, YRJV Rao, KVSR Kameshwar
+of rice (Oryza sativa L.). Journal of Agrometeorology 20(3):
+Rao and SK Mukhopadhyay. 1996. Integrated
+256-258.
+pest management in rice (abst.) Paper presented
+at the international symposium on rainfed rice for 64. Seni A. 2019. Impact of certain essential oils and
+sustainable food security held at central rice research insecticides against major insect pests and natural
+institute, Cuttack-753006, Sept. 23-25, 259-300. enemies in rice. Journal of Cereal Research 11(3): 252-
+256.
+55. Pradhan S, A Chakraborty, N Sikdar, S Chakraborty,
+J Bhattacharyya, J Mitra, A Manna, S Gupta and SK 65. Seni A and BS Naik. 2019. Evaluation of some
+Sen. 2016. Marker-free transgenic rice expressing botanicals and insecticides against stem borer,
+the vegetative insecticidal protein (Vip) of Bacillus plant hoppers and natural enemies in rice. Journal of
+thuringiensis shows broad insecticidal properties. Entomological Research 43(4): 439-443.
+Planta 244: 789–804
+66. Seni A, R Pal and BS Naik. 2019. Compatibility of
+56. Prakash A, JS Bentur, MS Prasad, RK Tanwar, OP some newer insecticides and fungicides against major
+Sharma, S Bhagat, M Sehgal, SP Singh, M Singh, pests of rice. Pesticide Research Journal 31(2): 259-265.
+147
+
+--- PAGE 13 ---
+Frontier insect pest management technologies for sustainable rice production
+67. Seni A and BS Naik. 2020. Evaluation of some 76. Willocquet L, FA Elazegui, NP Castilla, L Fernandez,
+insecticide modules against major insect pests and KS Fischer, S Peng, PS Teng, RK Srivastava, HM
+their natural enemies in rice, Oryza sativa L. Journal Singh, D Zhu and S Savary. 2004. Research priorities
+of Entomological Research 44(3): 343-347. for rice disease and pest management in tropical Asia:
+a simulation analysis of yield losses and management
+68. Seni A and D Mandal. 2021. Steneotarsonemus spinki
+efficiencies. Phytopathology 94: 672e682.
+Smiley (Acari: Tarsonemidae), a hidden arthropod
+pest posing current threat in rice production. In: 77. Yang GQ, WF Hu, ZF Zhu, LQ Ge and JC Wu. 2014.
+Oryza sativa: production, cultivation and uses, H. Effects of foliar spraying of silicon and phosphorus
+N. Kearns (Ed.). Nova Science publishers, Inc. New on rice (Oryza sativa) plants and their resistance to
+York. Pp. 173-192. the white-backed planthopper, Sogatella furcifera
+69. Seni A and BS Naik. 2017. Evaluation of some (Hemiptera: Delphacidae). Acta Entomologica Sinica
+insecticides against brown plant hopper, Nilaparvata 57(8): 927–934.
+lugens (Stal) in Rice, Oryza sativa L. International Journal 78. Yang ZP, XY Liu, H Huang, DZ Liu, LD Hu, W Su
+of Bio-resource and Stress Management 8: 268-71. and SQ Tan. 2004. A study on the influence of rice-
+70. Soundararajan R, Kadirvel P, Gunathilagaraj K and duck intergrowth on spider, rice diseases, insect and
+M Maheswaran. 2004. Mapping of quantitative trait weeds in rice-duck complex ecosystem. Acta Ecologica
+loci associated with resistance to brown plant hopper Sinica 24(12): 2756–2760.
+in rice by means of a doubled haploid population. 79. Yao N, CR Lee, K Semagn, M Sow, F Nwilene,
+Crop Science 44: 2214-2220. O Kolade, R Bocco, O Oyetunji, TM Olds and
+71. Sun L, Su C, Wang C, Zhai H and J Wan. 2005. MN Ndjiondjop. 2016. QTL mapping in three
+Mapping of a major resistance gene to the brown rice populations uncovers major genomic regions
+planthopper in the rice cultivar Rathu Heenati. associated with African rice gall midge resistance.
+Breeding Science 55: 391-396. PLoS ONE 11(8): e0160749. doi:10.1371/journal.
+pone.0160749
+72. Tang R, D Babendreier, F Zhang, M Kang, K Song
+and ML Hou. 2017. Assessment of Trichogramma 80. Yuan XH, LW Song, JJ Zhang, LS Zang, L Zhu, CC
+japonicum and T. chilonis as potential biological control Ruan and GZ Sun. 2012. Performance of four Chinese
+agents of yellow stem borer (Scirpophaga incertulas Trichogramma species as biocontrol agents of the rice
+Walker) in rice. Insects 8(1): 19. striped stem borer, Chilo suppressalis, under various
+temperature and humidity regimes. Journal of Pest
+73. Vani C and U Brindhaa. 2013. Silica nanoparticles
+Science 85(4): 497–504.
+as nanocides against Corcyra cephalonica (s.), the
+stored grain pest. International Journal of Pharmacy and 81. Yu R, Xu X, Liang Y, Tian H, Pan Z, Jin S, Wang N
+Biological Science 4(3):1108–1118 and W Zhang. 2014. The insect ecdysone receptor is
+74. Verma NRG, Krishnaiah K, IC Pasalu and DDR a good potential target for RNAi based pest control.
+Reddy. 2000. Monitoring of rice yellow stem borer, International Journal of Biological Sciences 10: 1171-1180.
+Scirpophaga incertulas Walker using pheromone 82. Zhu PY, GW Wang, XS Zheng, JC Tian, ZX Lu,
+traps and thermal summations. Indian Journal of Plant KL Heong, HX Xu, GH Chen, YJ Yang and GM
+Protection 28(1): 84-93. Gurr. 2015. Selective enhancement of parasitoids of
+75. Visarto P, MP Zalucki, HJ Nesbitt and GC Jahn. rice Lepidoptera pests by sesame (Sesamum indicum)
+2001. Effect of fertilizer, pesticide treatment and plant flowers. Bio Control 60(2): 157–167.
+variety on the realized fecundity and survival rates
+of brown planthopper, Nilaparvata lugens, generating
+outbreaks in Cambodia. Journal of Asia-Pacific
+Entomology 4(1): 75–84.
+148

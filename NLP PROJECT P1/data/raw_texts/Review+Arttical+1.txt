@@ -1,0 +1,359 @@
+--- PAGE 1 ---
+Journal of Wheat Research
+Review Article
+8(1):1-5
+Homepage: http://epubs.icar.org.in/ejournal/index.php/JWR
+Wheat blast disease - An overview
+Mahender Singh Saharan, Subhash Chander Bhardwaj*1, Ravish Chatrath, Pradeep Sharma,
+Apurba Kumar Choudhary2 and Raj Kumar Gupta
+ICAR-Indian Institute of Wheat and Barley Research, Karnal-132001 Haryana, India
+1 ICAR-Indian Institute of Wheat and Barley Research, Regional Station, Flowerdale, Shimla-171002, Himachal Pradesh, India
+2Uttar Banga Krishi Viswavidyalaya, Coochbehar - 736001, West Bengal, India
+Article history Abstract
+Received: 08 June, 2016 Wheat is synonym to global food security and nutrition to a major
+Revised : 18 June, 2016
+part of population in developing countries. With intensive cultivation
+Accepted: 20 June, 2016
+practices, varied genotypes and climatic changes, various biotic
+and abiotic constraints have emerged. Rusts and blight have been a
+constant threat to wheat cultivation and constant efforts to contain
+Citation
+these are going on globally. However, in 1985, a pathogen which was
+Saharan MS, SC Bhardwaj, R Chatrath, a major fungal foe of rice called blast was identified in Parana state
+P Sharma, AK Choudhary and RK of Brazil on wheat. As name indicates blast causes enormous loss to
+Gupta. 2016. Wheat blast disease - An
+wheat production. Wheat blast has also been reported from Uruguay,
+overview Journal of Wheat Research
+Paraguay, some parts of Argentina. Slowly it has spread to other
+8(1):1-5
+South American countries. The biggest shock for wheat cultivation
+was occurrence of blast on wheat in Bangladesh during February
+2016. It is a caution and warning for wheat cultivation in tropical and
+sub-tropical areas in the world. Till now wheat blast has not been
+*Corresponding author
+reported from any part of India. A summarized account of the disease
+Email: scbfdl@hotmail.com
+caused by Magnaporthe oryzae pathotype in Triticum, epidemiology and
+other aspects are reviewed in this publication.
+Keywords: Wheat blast, Pyricularia species, epidemiology, control
+@ Society for Advancement of Wheat Research
+1. Introduction where they don’t grow wheat because of the disease
+(Callaway, 2016). Later on it was observed in Bolivia,
+Wheat forms the base of global food security, providing
+Paraguay, Argentina and Uruguay. The disease is also
+20% of protein and calories of majority of the population
+known to occur on Triticale, barley and black oats. Spike
+in developing countries. Wheat is cultivated in the world
+infection is commonly seen and many times it occurs
+over a large area and under varied climatic conditions
+in combination with Fusarium species. Wheat blast
+ranging from sub tropical to temperate. However, this
+was spotted in Kentucky in 2011, however, vigorous
+widespread cultivation of wheat has always attracted a
+surveillance helped to stop its spread in United States of
+number of constraints and resulted in the emergence
+America (Callaway, 2016). The disease can cause losses
+of various biotic and abiotic constraints. Among these,
+to the tune of 40% (Kohli et al., 2011) to 100% (Goulart
+blast is one of the very devastating diseases of wheat. It
+and Paiva, 1990; Goulart et al.1992). Recently occurrence
+is called variably as leaf blast, collar rot node blast, spike
+of wheat blast in Bangladesh (Callaway, 2016; Malaker et
+blast or rotten neck blast depending on the portion of
+al., 2016) has rung alarm bells for many wheat growing
+wheat infected.
+nations. Wheat blast is mainly a disease of spike, however,
+Wheat blast or brusone do trigo caused by fungus Pyricularia it can produce lesions on all above ground parts under hot
+was first identified in the state of Parana, Brazil in 1985 and humid conditions. Depending on the point of infection
+(Igarashi et al., 1986) and caused a large scale destruction on rachis, it can cause breaking or drying of spike. Recent
+of wheat. A 2009 outbreak in wheat cost Brazil one-third observations have revealed that many lines derived from
+of that year’s crop. There are regions in South America CIMMYT material Milan carry high level of resistance
+(Kohli et al., 2011).
+1
+
+--- PAGE 2 ---
+Journal of Wheat Research
+2. Distribution 5. Symptomatology
+Wheat blast has remained restricted to South American Wheat blast infects all above ground parts of plant (Fig1a).
+countries, Brazil, Bolivia, Paraguay, Argentina and The most conspicuous symptom is head/spike infection
+(Fig.1b). Head infection can be easily confused with
+Uruguay (Kohli et al., 2011). However in April 2016, it was
+Fusarium head blight. Head infection can occur on the
+observed in Bangladesh (Callaway, 2016; Malaker et al.,
+glumes, awns and rachis. Infected glumes support elliptical
+2016). It has been now observed in 15% of wheat area in
+lesions with reddish brown to dark grey margins and white
+Bangladesh. Areas in the districts of Kushtia, Meherpur,
+to light brown centre. Blackening of the rachis, lower
+Chuadanga, Jhenaidah, Jessore, Barisal, Bhola and several
+nodes, shriveling of grains, low test weight has also been
+others (Malaker et al., 2016). There were report that wheat
+observed (Malaker et al., 2016). The pathogen is known
+production was affected in 15000 hectares with resultant to produce non host specific toxin pyricularin (Agrios,
+fall in production by 20%. Standing wheat crop was burnt 2005). Depending on the place of infection on the head,
+in some areas. Based on the molecular characteristics,
+wheat blast absolute from Bangladesh was found similar
+to that of Brazil (Malaker et al., 2016).
+3. Production losses
+The production losses caused by Pyricularia blast can vary
+from very low to 100% (Goulart and Paiva, 1990; Goulart
+et al.1992). The disease can occur on all above ground
+parts. Highest loss occurs when fungal infection occurs at
+the base of the rachis restricting the development of grains
+and killing of spike (Kohli et al., 2011). First epidemic
+in Paraguay caused more than 70% losses (Viedma and
+Morel, 2002). Infection in low lands of Santa Cruz region
+of Bolivia in 1996 resulted in 80% yield reduction in Fig. 1a Blast infected wheat field in Bangladesh in 2016
+wheat (Barca and Toledo,1996). Government owned blast
+infected fields were burnt in Bangladesh (Callaway,2016).
+4. Causal organism of wheat blast
+Initially the causal fungus of wheat blast was thought
+to be Pyricularia oryzae (telemorph Magnoporthe oryzae).
+Some authors named it as Triticum isolate of Pyricularia
+oryzae. Sprague (1950) applied the name P. oryzae for rice
+isolates and P. grisea for other cereal grasses. Kohli et al.
+(2011) preferred name as Pyricularia grisea (Kooke) Sacc.
+[telemorph Magnoporthe grisea (Herbert) Barr]. Using
+a multilocus phylogenetic analysis, Couch and Kuhn
+(2002) described M. oryzae distinct from M. grisea and used
+former for isolates of rice, whereas later for perennial Fig. 1b Blast infected wheat spikes in Bangladesh in 2016
+rye grass, wheat, millets and other grasses of agricultural
+drying of partial or full ear head takes place. Symptoms on
+importance. Recently Castroagudin et al. (2016) conducted
+heads can vary from elliptic lesions and bleached centers,
+phylogenetic assays using 10 housekeeping loci for 128
+spike bleaching, sterility and empty grains depending
+isolates of P. oryzae from sympatric populations of grasses
+on time of infection. Since infection on spike blocks the
+growing in or near wheat fields. The analyses categorized
+translocation of photosynthates and nutrients to spike,
+isolates into three clades. Clade 1 comprised isolates
+therefore, results in partial or total spike sterility. Grain fills
+associated with P. oryzae from rice. Clade 2 isolates
+can occur in case of late infections but it may lead to seed
+belonged exclusively to wheat previously described as
+borne inoculum to the next crop. On leaves lesions vary in
+P. oryzae pathotype Triticum. Clade 3 contained isolates
+shape and size depending on the stage of plants. As plants
+obtained from wheat as well as other Poaceae hosts.
+grow older, lesions are less frequent. Lesions with white
+Clade 3 is distinct from P. oryzae and represents a new
+centre and of reddish brown margin on upper side, dark
+species P. graminis tritici. They claimed it to be the cause
+grey on the underside of the leaf can be observed on both
+of wheat blast in Bangladesh. It appears to be a logical
+young and old infected leaves. Infection on seedlings can
+nomenclature of pathogen.
+2
+
+--- PAGE 3 ---
+Wheat blast overview
+be very damaging under high temperature and humidity intensity of 85% was observed. In other words, sprinkler
+and can lead to total plant death (Igarashi, 1990). irrigation may expose the plants to blast as was observed
+for Fusarium head scab of wheat. Global temperature rise
+6. Disease cycle and spread
+and EI nino may predispose wheat to blast.
+Wheat and rye grass isolates of Pyricularia exhibit almost
+8. Source of inoculum
+same disease cycle as that of rice. The characteristic feature
+of this disease is the pyriform conidia Fig. 2 that gives rise Seed has been shown as a primary/initial source of
+inoculum (Goulart and Paiva, 1990), however, it plays a
+minor role in epidemiology. Majority of the spike infection
+comes from the air borne conidia from various secondary
+hosts (Prabhu et al., 1992; Urashima et al., 1993). Several
+grass weeds, Cenchrus echinatus, Eleusine indica, Digitaria
+sanguinalis, Brachiaria plantaginea, Echinocloa crusgalli,
+Pennisetum setosum, Hyparrhenia rufa and Rhynchelytrum
+roseum are known to harbor Pyricularia species, however,
+their role in the epidemiology of wheat blast is not very
+clear (Prabhu et al., 1992). Infection on Pyricularia on
+triticale was reported by Mehta and Baier (1998) and black
+oats (Mehta et al., 2006).
+Prabhu et al. (1992) reported that all of the P. grisea isolates
+from rice, wheat and grass weeds were pathogenic to
+Fig. 2 Two septate pyriform conidia of Pyricularia on wheat
+wheat and barley cultivars but none of the 10 isolates from
+to the disease. Conidium has three cells, with each having wheat and 7 from grass could infect rice. Host specificity
+single nucleus per cell. Isolates can be purified through among P. grisea isolates has been reported (Mehta and
+single conidium. Presence of melamin in the appresoria, Baier, 1998).
+arms the conidia to build up a very high pressure
+9. Indian scenario
+essential to puncture the outer plant surface and gain
+access to the host tissues. Presence of a free film of water
+India has wheat area under varied climatic conditions. So
+is essential during the infection process. After entry into
+far wheat blast has not been sighted anywhere in India.
+host, the fungus colonizes for 4 days without any visible
+All India Co-ordinated Wheat and Barley Improvement
+appearance. Thereafter, conidia are released and process
+Project under the auspices of ICAR-Indian Institute of
+is facilitated by water. In other words disease outbreak
+Wheat and Barley Research, Karnal with a network of
+is hard to predict as by the time first visible symptoms,
+centers and co-operators all over India is very vigilant
+appear, blast is already established (Anonymous, 2013).
+and equipped to tackle the issue. A network for rapid
+Young and expanding leaves are more susceptible to
+action against wheat disease outbreak such as wheat rusts
+spores of rice blast fungus. Conidia have been detected
+is already in place. Moreover, major wheat producing
+up to 1000 meter (Urashima et al., 2007) away from the
+area reels under low temperature whereas central and
+fields. Seed is the primary sources of inoculum to new
+peninsular India have dry arid climate. Proper diagnosis
+areas (Greer and Webster, 2001). However, possibility of
+of disease is very important as sometimes wheat blast
+a grass strain jumping to wheat can also cause wheat blast
+symptoms resemble with Fusarium head blight and boron
+(Callaway, 2016).
+deficiency. So familiarization of the researchers / extension
+staff on symptoms of the disease would be taken up. An
+7. Epidemiology
+action plan is ready to be followed. Special teams would
+According to Kohli et al. (2011), most severe blast undertake periodic and regular surveys to bordering
+years coincide with wet years (El Nino phenomenon) Bangladesh. Taking a proactive approach a set of 40 lines
+characterized by several days of continuous rains and of wheat have been sent to CIMMYT for evaluation in
+average temperatures between 18-20oC during the Brazil and Bolivia.
+flowering stage of the crop followed by sunny host
+10. Management of wheat blast
+and humid days. Cardoso et al. (2008) observed under
+controlled conditions highest blast intensity at 30oC which
+Wheat blast control is a very tactful mechanism. A strict
+increased with duration of wetting period and lowest at
+quarantine needs to be followed by not allowing any wheat
+25oC with a wetting period of less than 10h. However, seed material from the disease prone areas. Crop rotations
+with increasing wetting period of 40h at 25oC blast by skipping wheat for one season will also reduce the blast
+3
+
+--- PAGE 4 ---
+Journal of Wheat Research
+incidence. Apart from genetic resistance and fungicide not for ears. They found epoxiconazole+ pyraclostrobin
+application at heading on crop in tropical and sub tropical and tebuconazole+ trifloxystrobin to reduce the disease
+areas has helped in blast management. There is a need to considerably. Cruz (2013) stated two fungicide active
+destroy the auxiliary grass hosts also. ingredients as tebuconozole and metconazole. But he
+opined that fungicides are not effective under warm, rainy
+10.1 Avoidance
+weather at heading stage.
+Wheat seed from blast infected areas should not be used
+Acknowledgement
+for sowing. Whenever there is prolonged precipitation
+a watch has to be kept for the blast. Sprinkler system of Authors gratefully acknowledge Dr. P.K. Malaker, Chief
+irrigation can predispose wheat to blast, hence be avoided. Scientific Officer, Wheat Research Centre, BARI Dinajpur-
+5200, Bangladesh for sparing and permitting the use of
+10.2 Host resistance
+photographs in this publication. Authors are indebted to
+Complete to date genetic bases of resistance to blast is Dr. S. Nagarajan, former Chairperson, PPV&FRA, Govt.
+not very clear due to tricky and variable pathogen. Host of India, New Delhi for his guidance on wheat blast disease.
+resistance to blast is obscure, however, Brazilian wheat We are also grateful to Dr. J. S. Sandhu, Deputy Director
+cultivars BR18, IPR85, CD113 have shown moderate General (Crop Science), Dr. I.S. Solanki (AGD, FFC) and
+level of host resistance. Derivative accessions of CIMMYT Dr. P.K. Chakrabarty (ADG, PP&B) ICAR, New Delhi and
+line Milan have also been shown to possess a high level of Dr. A. K. Joshi, Country Representative, CIMMYT, India
+resistance (Kohli et al., 2011). Cruz et al. (2012) found that for their active support in devising strategy for new biotic
+among the wheat cultivars tested, a continuum in severity threat of wheat in South Asia.
+to head blast was observed; cultivars Everest and Karl
+References
+92 were highly susceptible with more than 90% disease
+severity, however, Postrock, JackPot, Overley, Jagalene, 1. Agrios GN. 2005. Plant Pathology. Elsevier Academic
+Jagger, and Santa Fe showed less than 3% infection. Press.525 B Street, Suite 1900, San Diego, California
+Limited information is available on the identification of 92101-4495, USA.952PP.
+quantitative trait loci (QTL) and linked markers associated
+2. Araki Y, M Sugihara, H Sawada, M Masuko. 2005.
+with blast resistance. Recently a partially blast resistant rice
+Monitoring of the sensitivity of Magnaporthe grisea
+variety Pongsu Seribu 2 was mapped with QTLs linked to
+to metominostrobin 2001–2003: No emergence of
+resistance genes. QTL linked to the blast resistance was
+resistant strains and no mutations at codon 143 or 129
+identified and cloned (Fatah et al.,2014).
+of the cytochrome b gene Journal of Pesticide Science
+10.3 Chemical application 30: 203–208.
+Systematic and convincing work on chemical control 3. Anonymous. 2013. Recovery Plan for wheat blast
+of wheat blast has not been done. However, it is well caused by Magnaporthe oryzae triticum pathotype.
+known in rice blast to use tricyclazole 75WP @2g/kg National Plant Disease Recovery System (NPDRS)
+or carbendazim 50WP 1g/kg seed for controlling seed USDA.33 PP.
+inoculum. Initial infections can also be controlled by
+4. Barea G and J Toledo.1996. Identificación y
+using need based sprays of carbendazim 50WP @1g/L
+zonificación de piricularia o bruzone (Pyricularia
+or tricyclazole 75WP 0.6g/L or Propiconazole 25EC/
+oryzae) en el cultivo del trigo en el dpto. de Santa Cruz.
+carpropamid 30SC 1ml/L or Isoprothiolane 40EC 2g/L
+In: CIAT. Informe Técnico. Proyecto de Investigación
+as and when infection is noticed during at spike initiation
+Trigo, Santa Cruz, 76–86.
+or at flowering depending on the situation. Spray at
+flowering has been effective in controlling. 5. Callaway E. 2016. Devastating wheat fungus appears
+in Asia for first time. Nature 532:421-422.
+Fungicides inhibiting melanin production in appresoria
+have been found effective for the control of blast as 6. Couch BC and LM Kohn. 2002. A multilocus gene
+sprays or even as seed treatment. Application of silicon genealogy concordant with host preference indicates
+containing basic ground granulated blast furnace slag segregation of a new species, Magnaporthe oryzae, from
+has been found to reduce blast (Agrios, 2005). Among M.grisea. Mycologia 94: 683–693.
+chemicals strobilurins have been found effective. Araki 7. Castroagudín VL, SI Moreira, DAS Pereira, SS
+et al. (2005), however, observed resistance to strobilurins Moreira, PC Brunner, JLN Macie, PW Crous,
+in rye grass isolate of Pyricularia. A need to use fungicides BA McDonald, E Alves, PC Ceresini. 2016.
+with different modes of action or alternative use of Pyricularia graminis-tritici sp. nov., a new Pyricularia
+chemicals would be useful. According to Rocha et al. species causing wheat blast.doi: http://dx.doi.
+(2014) control of wheat blast can be effective for leaves but org/10.1101/051151.
+4
+
+--- PAGE 5 ---
+Wheat blast overview
+8. Cruz MFA .2013. Wheat blast: quantitative pathway 16. Igarashi S, C Utimada, L Igarashi , A Kazuma and R
+analyses for the Triticum pathotype of Magnaporthe Lopes. 1986. Pyricularia sp. em trigo. I. Ocorrência
+oryzae and phenotypic reaction of U.S. wheat de Pyricularia sp. no Estado do Paranà. Fitopatologia
+cultivars. Ph. D. thesis submitted to Department of Brasileira 11:351-352.
+Plant Pathology, College of Agriculture, Kansas State
+17. Kohli, M, Y Mehta, E Guzman, L Viedma and L
+University, Manhattan and Kansas. 124PP.
+Cubilla. 2011. Pyricularia blast – A threat to wheat
+9. Cruz CD , WW Bockus, JP Stack , X Tang, B Valent, cultivation. Czech J. Genet. Plant Breed. 47:130-134.
+KF Pedley and GL Peterson. 2012. Preliminary
+18. Malaker P K, NCD Verma, TP Tiwari, WJ Collis, E
+assessment of resistance among U.S. wheat cultivars
+Duveiller, PK Singh, AK Joshi, RP Singh, HJ Braun,
+to the Triticum pathotype of Magnaporthe oryzae. Plant
+GL Peterson, KF Pedley, ML Ferma, B Valent. 2016.
+Disease 96:1501-1505.
+First report of wheat blast caused by Magnoporthe
+10. Cardoso CA, A De, EM Reis, EN Moeira. 2008. oryzae pathotype triticum in Bangladesh. Plant Disease
+Desenvolvimento de sistema de previsão de brusone http://dx.doi.org/10.1094/PDIS-05-16-0666-PDN
+causada por Pyricularia grisea. Summa Phytopathologica
+19. Mehta YR and A Baier. 1998. Variação patogênica
+34: 216–221.
+entre isolados de Magnaporthe grisea atacando triticale
+11. Fatah T, MY Rafii, HA Rahim, S Meon, M Azhar and e trigo no estado do Paraná. Summa Phytopathologica
+MA Latif. 2014. Cloning and analysis of QTL linked 24: 119–125.
+to blast disease resistance in Malaysian rice variety
+20. Mehta YR, MP Nunes and JC Oliveira. 2006.
+Pongsu Seribu 2. International Journal Agriculture
+Occurrência de brusone em aveia no Estado do
+Biology 16: 395–400
+Paraná. In: Resultados Experimentais. XXVI
+12. Goulart A , F Paiva and A Mesquita. 1990. Ocorrência Reunião da Comissão Brasileira de Pesquisa de Aveia,
+da brusone (Pyricularia oryzae) do trigo (Triticum 4–6 de abril, FAPA, Guarapuava, Paraná, 55–57.
+aestivum) em Matto Grosso do Sul. Fitopatologia
+21. Prabhu AS, MC Filippi, N Castro.1992. Pathogenic
+Brasileira 15:112-114.
+variation among isolates of Pyricularia grisea infecting
+13. Goulart A, F Paiva, and N Mesquita. 1992. Perdas en rice, wheat, and grasses in Brazil. Tropical Pest
+trigo (Triticumaestivum) causadas por Pyricularia oryzae. Management 38: 367–371.
+Fitopatologia Brasileira 17:115-117.
+22. Sprague R. 1950. Diseases of Cereals and Grasses in
+14. Greer CA and RK Webster. 2001. Occurrence, North America. Ronald Press, New York, USA. 538PP.
+distribution, epidemiology, cultivar reaction, and
+23. Urashima A, S Igarashi and H Kato. 1993. Host range,
+management of rice blast disease in California. Plant
+mating type and fertility of Pyricularia grisea from
+Disease 85: 1096-1102.
+wheat in Brazil. Plant Dis. 77:1211-1216.
+15. Igarashi S. 1990. Update on wheat blast (Pyricularia
+24. Urashima A, S Leite and R Galbieri. 2007. Efficiencia
+oryzae) in Brazil. Pages 480-483 in: Proc. Int. Conf.-
+da disseminacão aérea em Pyricularia grisea. Summa
+Wheat Non traditional Warm Areas. D. Saunders,
+Phytopathologica 33:275-279.
+ed. Mexico, D.F.
+25. Viedma L. 2005. Wheat blast occurrence in Paraguay.
+Phytopathology (Abstr.) 95: 152.
+5
