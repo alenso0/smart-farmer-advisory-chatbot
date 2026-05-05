@@ -1,0 +1,4 @@
+google-generativeai
+langdetect
+python-dotenv
+pytest
