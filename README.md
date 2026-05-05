@@ -60,8 +60,8 @@ The result is grounded, actionable advice for crop health, pest management, irri
 - Python 3.10+
 - Embeddings: `intfloat/multilingual-e5-base`
 - Vector DB: FAISS
-- Primary LLMs: Gemini 1.5 Flash
-- Fallback LLM: *working*
+- Primary LLMs: gpt-4.1-mini
+- Fallback LLM: Gemini 1.5 Flash
 - PDF Parsing: `pdfplumber`
 - Language Detection: `langdetect`
 - Weather API: OpenWeatherMap
