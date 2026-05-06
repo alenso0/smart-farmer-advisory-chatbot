@@ -108,6 +108,13 @@ The result is grounded, actionable advice for crop health, pest management, irri
 
 ---
 
+## Setup instructions 
+- You need openweather API and openAI API and gemini API
+- Create a virutal environment (python -m venv "env_name")
+- Install the library (pip install -r requirements.txt)
+- run streamlit UI (streamlit run app.py)
+
+
 ## Scope Boundaries
 
 ### In Scope
